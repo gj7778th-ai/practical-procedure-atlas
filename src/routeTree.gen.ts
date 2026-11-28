@@ -10,33 +10,141 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BookmarksRouteImport } from './routes/bookmarks'
+import { Route as RevisionRouteImport } from './routes/revision'
+import { Route as ProceduresIndexRouteImport } from './routes/procedures.index'
+import { Route as ProceduresSlugRouteImport } from './routes/procedures.$slug'
+import { Route as ToolsIndexRouteImport } from './routes/tools.index'
+import { Route as ToolsAntibioticsRouteImport } from './routes/tools.antibiotics'
+import { Route as ToolsLaCalculatorRouteImport } from './routes/tools.la-calculator'
+import { Route as ToolsMarginsRouteImport } from './routes/tools.margins'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BookmarksRoute = BookmarksRouteImport.update({
+  id: '/bookmarks',
+  path: '/bookmarks',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RevisionRoute = RevisionRouteImport.update({
+  id: '/revision',
+  path: '/revision',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProceduresIndexRoute = ProceduresIndexRouteImport.update({
+  id: '/procedures/',
+  path: '/procedures/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProceduresSlugRoute = ProceduresSlugRouteImport.update({
+  id: '/procedures/$slug',
+  path: '/procedures/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsIndexRoute = ToolsIndexRouteImport.update({
+  id: '/tools/',
+  path: '/tools/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsAntibioticsRoute = ToolsAntibioticsRouteImport.update({
+  id: '/tools/antibiotics',
+  path: '/tools/antibiotics',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsLaCalculatorRoute = ToolsLaCalculatorRouteImport.update({
+  id: '/tools/la-calculator',
+  path: '/tools/la-calculator',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsMarginsRoute = ToolsMarginsRouteImport.update({
+  id: '/tools/margins',
+  path: '/tools/margins',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/bookmarks': typeof BookmarksRoute
+  '/revision': typeof RevisionRoute
+  '/procedures/$slug': typeof ProceduresSlugRoute
+  '/tools/antibiotics': typeof ToolsAntibioticsRoute
+  '/tools/la-calculator': typeof ToolsLaCalculatorRoute
+  '/tools/margins': typeof ToolsMarginsRoute
+  '/procedures/': typeof ProceduresIndexRoute
+  '/tools/': typeof ToolsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/bookmarks': typeof BookmarksRoute
+  '/revision': typeof RevisionRoute
+  '/procedures/$slug': typeof ProceduresSlugRoute
+  '/tools/antibiotics': typeof ToolsAntibioticsRoute
+  '/tools/la-calculator': typeof ToolsLaCalculatorRoute
+  '/tools/margins': typeof ToolsMarginsRoute
+  '/procedures': typeof ProceduresIndexRoute
+  '/tools': typeof ToolsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/bookmarks': typeof BookmarksRoute
+  '/revision': typeof RevisionRoute
+  '/procedures/$slug': typeof ProceduresSlugRoute
+  '/tools/antibiotics': typeof ToolsAntibioticsRoute
+  '/tools/la-calculator': typeof ToolsLaCalculatorRoute
+  '/tools/margins': typeof ToolsMarginsRoute
+  '/procedures/': typeof ProceduresIndexRoute
+  '/tools/': typeof ToolsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/bookmarks'
+    | '/revision'
+    | '/procedures/$slug'
+    | '/tools/antibiotics'
+    | '/tools/la-calculator'
+    | '/tools/margins'
+    | '/procedures/'
+    | '/tools/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/bookmarks'
+    | '/revision'
+    | '/procedures/$slug'
+    | '/tools/antibiotics'
+    | '/tools/la-calculator'
+    | '/tools/margins'
+    | '/procedures'
+    | '/tools'
+  id:
+    | '__root__'
+    | '/'
+    | '/bookmarks'
+    | '/revision'
+    | '/procedures/$slug'
+    | '/tools/antibiotics'
+    | '/tools/la-calculator'
+    | '/tools/margins'
+    | '/procedures/'
+    | '/tools/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BookmarksRoute: typeof BookmarksRoute
+  RevisionRoute: typeof RevisionRoute
+  ProceduresSlugRoute: typeof ProceduresSlugRoute
+  ToolsAntibioticsRoute: typeof ToolsAntibioticsRoute
+  ToolsLaCalculatorRoute: typeof ToolsLaCalculatorRoute
+  ToolsMarginsRoute: typeof ToolsMarginsRoute
+  ProceduresIndexRoute: typeof ProceduresIndexRoute
+  ToolsIndexRoute: typeof ToolsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +156,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/bookmarks': {
+      id: '/bookmarks'
+      path: '/bookmarks'
+      fullPath: '/bookmarks'
+      preLoaderRoute: typeof BookmarksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/revision': {
+      id: '/revision'
+      path: '/revision'
+      fullPath: '/revision'
+      preLoaderRoute: typeof RevisionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/procedures/': {
+      id: '/procedures/'
+      path: '/procedures'
+      fullPath: '/procedures/'
+      preLoaderRoute: typeof ProceduresIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/procedures/$slug': {
+      id: '/procedures/$slug'
+      path: '/procedures/$slug'
+      fullPath: '/procedures/$slug'
+      preLoaderRoute: typeof ProceduresSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/': {
+      id: '/tools/'
+      path: '/tools'
+      fullPath: '/tools/'
+      preLoaderRoute: typeof ToolsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/antibiotics': {
+      id: '/tools/antibiotics'
+      path: '/tools/antibiotics'
+      fullPath: '/tools/antibiotics'
+      preLoaderRoute: typeof ToolsAntibioticsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/la-calculator': {
+      id: '/tools/la-calculator'
+      path: '/tools/la-calculator'
+      fullPath: '/tools/la-calculator'
+      preLoaderRoute: typeof ToolsLaCalculatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/margins': {
+      id: '/tools/margins'
+      path: '/tools/margins'
+      fullPath: '/tools/margins'
+      preLoaderRoute: typeof ToolsMarginsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BookmarksRoute: BookmarksRoute,
+  RevisionRoute: RevisionRoute,
+  ProceduresSlugRoute: ProceduresSlugRoute,
+  ToolsAntibioticsRoute: ToolsAntibioticsRoute,
+  ToolsLaCalculatorRoute: ToolsLaCalculatorRoute,
+  ToolsMarginsRoute: ToolsMarginsRoute,
+  ProceduresIndexRoute: ProceduresIndexRoute,
+  ToolsIndexRoute: ToolsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
