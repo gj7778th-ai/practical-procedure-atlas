@@ -8,6 +8,7 @@ import plate04 from "@/assets/plates/plate_04.webp.asset.json";
 import plate05 from "@/assets/plates/plate_05.webp.asset.json";
 import plate06 from "@/assets/plates/plate_06.webp.asset.json";
 import plate07 from "@/assets/plates/plate_07.webp.asset.json";
+import plate08 from "@/assets/plates/plate_08_cricothyroidotomy.png.asset.json";
 import src1 from "@/assets/sources/procedures_001-030_source_companion.pdf.asset.json";
 import src2 from "@/assets/sources/volume_2_source_companion.pdf.asset.json";
 import src3 from "@/assets/sources/colourful_revision_notes.pdf.asset.json";
@@ -33,6 +34,7 @@ export const PLATES: Record<string, { url: string; title: string }> = {
   "05": { url: plate05.url, title: "Plate 05 — Special anatomical sites" },
   "06": { url: plate06.url, title: "Plate 06 — Grafts and complex closures" },
   "07": { url: plate07.url, title: "Plate 07 — Diagnostic biopsies and margins" },
+  "08": { url: plate08.url, title: "Plate 08 — Emergency cricothyroidotomy: steps, equipment and complications" },
 };
 
 export const SOURCE_FILES: Record<string, { url: string; title: string }> = {
