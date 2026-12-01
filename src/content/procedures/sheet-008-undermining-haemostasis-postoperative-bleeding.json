@@ -1,0 +1,32 @@
+{
+ "sections": [
+  {
+   "heading": "Key points",
+   "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- Undermining frees the wound edges so they meet with less tension.\n- Good haemostasis prevents haematoma, infection and wound breakdown.\n- Do it in layers: plan, anaesthetic with adrenaline, patience, pressure, then heat or ties.\n\n![Undermining and haemostasis](/__l5e/assets-v1/8874ae46-28cd-4bac-8cbf-3b16b1a1a30a/fundamentals-08.svg)"
+  },
+  {
+   "heading": "Undermining",
+   "md": "- Work just below the dermis in the fat, with the blade or blunt scissors spread and cut.\n- The correct plane depends on the site; know the danger zones (for example the temple, the point of the neck, the jaw artery crossing, the inner canthus) and keep out of them.\n- Preserve the dermal blood supply; do not over-undermine at the tip of a flap."
+  },
+  {
+   "heading": "Haemostasis ladder",
+   "md": "1. Adrenaline: wait about 15 minutes.\n2. Pressure: hold firm continuous pressure for at least 10 minutes without looking.\n3. Bipolar diathermy or ball-tip cautery for visible points; avoid burning flap edges.\n4. Clamp and ligate if diathermy is unavailable.\n5. Punch or small holes often need a stitch to find and close the vessel."
+  },
+  {
+   "heading": "After the operation",
+   "md": "- Most re-bleeding appears within the first 48 hours; adrenaline wearing off can unmask bleeding at about 6 hours.\n- Advise the patient: lie down, raise the site, press firmly for at least 15 minutes, and call if bleeding does not stop.\n- Therapeutic anticoagulation is generally not stopped for skin surgery; risk is higher with warfarin and with aspirin or NSAIDs, so plan accordingly."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Closing over an unsecured bleeding point.\n- Using cautery on flap margins.\n- Too little pressure for too short a time.\n- Missing a tense haematoma: drain or aspirate promptly."
+  }
+ ],
+ "checklist": [
+  "Danger zones identified",
+  "Adrenaline given and waited",
+  "Firm pressure applied",
+  "Bleeding points secured",
+  "Wound dry before closure",
+  "Bleeding advice given to patient"
+ ]
+}

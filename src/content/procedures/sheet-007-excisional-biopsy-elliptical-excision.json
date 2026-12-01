@@ -1,1 +1,40 @@
-{"sections": [{"heading": "Geometric Rules of the Surgical Ellipse", "md": "- **Apical Angle:** Must be **30 degrees or less**. An angle > 30° causes severe tissue redundancy (\"dog-ears\" / standing cones) at each pole upon closure.\n- **Length-to-Width Ratio:** Must be at least **3:1 to 4:1** (Length = 3 to 4 times the width of the defect including margins).\n- **Incision Plane:** Scalpel blade held strictly perpendicular (90°) to the skin surface. Angling the blade creates bevelled edges that cause scar depression and inversion.\n- **Depth:** Excision must extend cleanly through the dermis into the superficial subcutaneous fat across the entire specimen bed."}, {"heading": "Standard Oncological Excision Margins", "md": "- **Nodular Basal Cell Carcinoma (< 20 mm):** 3 to 4 mm clear peripheral margin.\n- **Infiltrative, Morphoeic, Sclerosing BCC:** 5 to 10 mm clear margin (or Mohs micrographic surgery).\n- **Cutaneous Squamous Cell Carcinoma (Low-risk, trunk/limbs):** 4 to 6 mm clear margin.\n- **High-Risk SCC (Lips, ears, scalp, diameter > 20 mm, poorly differentiated):** 6 to 10 mm clear margin.\n- **Melanoma in situ (Lentigo Maligna):** 5 to 10 mm clinical margin.\n- **Invasive Melanoma (pT1a, < 0.8 mm):** 10 mm (1 cm) wide local excision.\n- **Invasive Melanoma (pT1b–pT2, 0.8–2.0 mm):** 10 to 20 mm margin.\n- **Invasive Melanoma (> 2.0 mm Breslow depth):** 20 mm (2 cm) margin."}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Key points",
+   "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- A long, thin ellipse (diamond) closes in a line without dog-ears.\n- Length at least three times the width; four times if the tip angle is near 30°.\n- Orient every malignant specimen with a marker suture and record it on the request form.\n\n![Elliptical excision](/__l5e/assets-v1/52d0e4f3-6e0c-4c4d-b260-4be633cad026/fundamentals-07.svg)"
+  },
+  {
+   "heading": "Step by step",
+   "md": "1. Mark the lesion, the margin you plan and the ellipse along the skin lines.\n2. Anaesthetise and wait for adrenaline.\n3. Cut with the blade angled slightly outward through skin and fat.\n4. Lift the specimen with a hook or forceps by one end; avoid crushing the tissue.\n5. Place a marker stitch at the agreed site.\n6. Undermine as needed, achieve haemostasis, close in layers.\n7. Dress and give written aftercare."
+  },
+  {
+   "heading": "Tips",
+   "md": "- When in doubt, lengthen the ellipse; it lowers mid-wound tension.\n- A straight line heals better than a flap, so use a flap only when an ellipse will not do.\n- A crescentic (unequal) excision can be closed by adjusting suture spacing."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- A short, fat ellipse that leaves standing cones of skin.\n- No marker suture, which makes re-excision a guessing game.\n- Margins chosen without a plan for the lesion type."
+  },
+  {
+   "heading": "Stop and rethink",
+   "md": "- Margins cannot be cleared or closure will distort a free margin: plan a flap or refer."
+  },
+  {
+   "heading": "Earlier handbook text — Geometric Rules of the Surgical Ellipse",
+   "md": "- **Apical Angle:** Must be **30 degrees or less**. An angle > 30° causes severe tissue redundancy (\"dog-ears\" / standing cones) at each pole upon closure.\n- **Length-to-Width Ratio:** Must be at least **3:1 to 4:1** (Length = 3 to 4 times the width of the defect including margins).\n- **Incision Plane:** Scalpel blade held strictly perpendicular (90°) to the skin surface. Angling the blade creates bevelled edges that cause scar depression and inversion.\n- **Depth:** Excision must extend cleanly through the dermis into the superficial subcutaneous fat across the entire specimen bed."
+  },
+  {
+   "heading": "Earlier handbook text — Standard Oncological Excision Margins",
+   "md": "- **Nodular Basal Cell Carcinoma (< 20 mm):** 3 to 4 mm clear peripheral margin.\n- **Infiltrative, Morphoeic, Sclerosing BCC:** 5 to 10 mm clear margin (or Mohs micrographic surgery).\n- **Cutaneous Squamous Cell Carcinoma (Low-risk, trunk/limbs):** 4 to 6 mm clear margin.\n- **High-Risk SCC (Lips, ears, scalp, diameter > 20 mm, poorly differentiated):** 6 to 10 mm clear margin.\n- **Melanoma in situ (Lentigo Maligna):** 5 to 10 mm clinical margin.\n- **Invasive Melanoma (pT1a, < 0.8 mm):** 10 mm (1 cm) wide local excision.\n- **Invasive Melanoma (pT1b–pT2, 0.8–2.0 mm):** 10 to 20 mm margin.\n- **Invasive Melanoma (> 2.0 mm Breslow depth):** 20 mm (2 cm) margin."
+  }
+ ],
+ "checklist": [
+  "Design marked along skin lines",
+  "Length at least 3 to 4 times width",
+  "Margins planned for the lesion type",
+  "Marker suture placed and recorded",
+  "Specimen labelled",
+  "Layered closure planned"
+ ]
+}

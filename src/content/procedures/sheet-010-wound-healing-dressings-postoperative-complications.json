@@ -1,1 +1,40 @@
-{"sections": [{"heading": "Triad of Wound Care", "md": "1. **Moist Wound Healing:** Wounds kept covered with paraffin ointment (e.g. white soft paraffin) under an occlusive dressing re-epithelialise 40% faster than wounds left open to air.\n2. **Dead Space Obliteration:** Prevent seroma and haematoma by layered dermal suturing and pressure bolster dressings.\n3. **Immobilisation:** Limit movement of skin around joints or facial animation for 7 to 10 days."}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Key points",
+   "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- Healing runs through four overlapping phases. Your job is to give the wound ideal conditions: low tension, clean, moist and protected.\n- In fit patients most wounds heal under a simple dressing.\n\n![Healing phases](/__l5e/assets-v1/adbec51b-1f60-40c8-8a1a-1b3079299409/fundamentals-10.svg)"
+  },
+  {
+   "heading": "Dressings and aftercare",
+   "md": "- Non-adherent layer, absorbent pad, light compression where bleeding risk exists.\n- Skin strips and paper tape give support after suture removal.\n- A moist environment speeds repair and reduces inflammation.\n- Give written advice: keep dry for the stated period, elevate, avoid strain, avoid sun on the scar, and what to look for."
+  },
+  {
+   "heading": "Complications",
+   "md": "| Problem | Cause | Response |\n|---|---|---|\n| Haematoma | Poor haemostasis | Drain or aspirate promptly |\n| Infection | Contamination, tension, poor perfusion | Open and drain if pus; swab; antibiotics if indicated |\n| Dehiscence | Tension, weak support, infection | Within 48 h clean and re-suture; later, let it heal by secondary intention |\n| Hypertrophic or keloid scar | Tension, site, skin type | Early treatment; refer persistent cases |\n| Nerve or flap compromise | Anatomy, over-tension | Reassess early; refer |"
+  },
+  {
+   "heading": "Suture removal",
+   "md": "- Remove as early as is safe (see timings in Sheet 004) and support with strips.\n- Late removal leaves track marks; too early risks dehiscence."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Ignoring a tense, painful swelling.\n- Closing an infected cavity.\n- Leaving stitches on beyond need.\n- No written aftercare."
+  },
+  {
+   "heading": "Red flags for the patient",
+   "md": "Spreading redness, pus, fever, escalating pain, wound edges parting, dusky or cold skin or flap, bleeding that will not stop."
+  },
+  {
+   "heading": "Earlier handbook text — Triad of Wound Care",
+   "md": "1. **Moist Wound Healing:** Wounds kept covered with paraffin ointment (e.g. white soft paraffin) under an occlusive dressing re-epithelialise 40% faster than wounds left open to air.\n2. **Dead Space Obliteration:** Prevent seroma and haematoma by layered dermal suturing and pressure bolster dressings.\n3. **Immobilisation:** Limit movement of skin around joints or facial animation for 7 to 10 days."
+  }
+ ],
+ "checklist": [
+  "Dressing suited to the wound",
+  "Written aftercare given",
+  "Bleeding advice given",
+  "Review and suture removal date set",
+  "Infection and flap warning signs explained",
+  "Pathology follow-up arranged"
+ ]
+}

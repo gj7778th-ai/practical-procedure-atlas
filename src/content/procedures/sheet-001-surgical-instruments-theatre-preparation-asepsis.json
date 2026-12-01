@@ -1,1 +1,45 @@
-{"sections": [{"heading": "Procedure Classification", "md": "| Parameter | Description |\n| :--- | :--- |\n| **Category** | Surgical fundamentals & theatre safety |\n| **Difficulty** | Core competency |\n| **Standard Tray** | Scalpel handle #3, Adson-Brown/toothed forceps, Stevens tenotomy scissors, Mayo Hegar/Derf needle holder, fine skin hooks, bipolar diathermy |\n| **Sterilisation** | Autoclaved steam or single-use sterile disposables |\n| **Objective** | Zero surgical site infection, atraumatic tissue handling, and sharp dissection |"}, {"heading": "The Standard Minor Surgery Set", "md": "1. **Scalpel Handle (No. 3):** Fitted with No. 15 (standard facial/body) or No. 15C (extra fine tips for delicate facial/eyelid work).\n2. **Tissue Forceps:** Fine Adson toothed forceps (1x2 teeth) or Adson-Brown micro-toothed. *Golden Rule:* Never crush the skin edges with flat forceps; use teeth to grasp minimal dermis or hook tissue.\n3. **Dissecting Scissors:** Stevens tenotomy scissors (curved, blunt-tipped) for precise undermining in subcutaneous fat; Iris scissors for fine suture cutting.\n4. **Needle Holders:** Derf needle holder (smooth or cross-serrated tungsten carbide jaws for 5-0 and 6-0 needles); Mayo-Hegar for heavy 3-0/4-0 needles on back/scalp.\n5. **Skin Hooks (Gillies / Joseph):** Unilateral or bilateral fine skin hooks. Essential for atraumatic flap elevation without compromising the subdermal microvasculature.\n6. **Haemostasis:** Bipolar diathermy forceps (minimises lateral thermal necrosis compared to monopolar cautery)."}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Key points",
+   "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- A small, well-chosen set does almost everything: scalpel handle and blade, fine toothed forceps, needle holder, fine scissors.\n- Keep artery clamps, non-toothed forceps, skin hooks, dressing scissors and a marker pen on standby.\n- Match the instrument to the job: a small needle needs a small, fine-jawed holder.\n\n![Core instruments](/__l5e/assets-v1/ff2b35c3-568e-471f-b66f-b33ee735b964/fundamentals-01.svg)"
+  },
+  {
+   "heading": "Set-up before the patient is anaesthetised",
+   "md": "- Prepared surface: a pre-packed sterile pack (base towel, drape, blade, gauze) is convenient; improvise only in an emergency.\n- Lay out: local anaesthetic, syringes and needles, skin prep (alcohol–chlorhexidine), saline for prep around eyes and ears, fenestrated drape, full range of sutures, gauze, dressings, ointment, kidney dish for used instruments.\n- Hand hygiene, sterile gloves, gown or clean scrubs as your setting requires.\n- Mark the lesion and incision lines before anaesthetic distorts the skin."
+  },
+  {
+   "heading": "Step by step",
+   "md": "1. Check patient, site, consent and any anticoagulant or allergy history.\n2. Prepare the trolley and open sterile items without touching their contents.\n3. Clean the skin; allow the antiseptic to dry; drape with a window over the site.\n4. Load the blade onto the handle with an instrument, not your fingers.\n5. Hold the needle just behind its point, at right angles to the holder jaws, and no further than two-thirds along its curve so you do not bend its hollow end.\n6. Pass sharps in a tray, not hand to hand. Count needles and blades at the end.\n7. Put used instruments into the kidney dish for immediate cleaning and sterilising."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Buy the best instruments you can afford; they last and perform consistently.\n- Gripping the thread with the holder can weaken it substantially, so grasp only the needle.\n- Choose a holder length and jaw size to suit the needle: about 13 cm for fine facial work."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Using an oversized holder on a small needle crushes or bends it.\n- Touching a sterile surface with a non-sterile glove.\n- Leaving the blade or a loose needle on the drape.\n- Forgetting to dispose of sharps at the point of use."
+  },
+  {
+   "heading": "Stop and rethink",
+   "md": "- Sterility is breached: replace the item or glove before continuing.\n- Equipment missing mid-procedure: do not improvise inside an open wound; pause and restock."
+  },
+  {
+   "heading": "Earlier handbook text — Procedure Classification",
+   "md": "| Parameter | Description |\n| :--- | :--- |\n| **Category** | Surgical fundamentals & theatre safety |\n| **Difficulty** | Core competency |\n| **Standard Tray** | Scalpel handle #3, Adson-Brown/toothed forceps, Stevens tenotomy scissors, Mayo Hegar/Derf needle holder, fine skin hooks, bipolar diathermy |\n| **Sterilisation** | Autoclaved steam or single-use sterile disposables |\n| **Objective** | Zero surgical site infection, atraumatic tissue handling, and sharp dissection |"
+  },
+  {
+   "heading": "Earlier handbook text — The Standard Minor Surgery Set",
+   "md": "1. **Scalpel Handle (No. 3):** Fitted with No. 15 (standard facial/body) or No. 15C (extra fine tips for delicate facial/eyelid work).\n2. **Tissue Forceps:** Fine Adson toothed forceps (1x2 teeth) or Adson-Brown micro-toothed. *Golden Rule:* Never crush the skin edges with flat forceps; use teeth to grasp minimal dermis or hook tissue.\n3. **Dissecting Scissors:** Stevens tenotomy scissors (curved, blunt-tipped) for precise undermining in subcutaneous fat; Iris scissors for fine suture cutting.\n4. **Needle Holders:** Derf needle holder (smooth or cross-serrated tungsten carbide jaws for 5-0 and 6-0 needles); Mayo-Hegar for heavy 3-0/4-0 needles on back/scalp.\n5. **Skin Hooks (Gillies / Joseph):** Unilateral or bilateral fine skin hooks. Essential for atraumatic flap elevation without compromising the subdermal microvasculature.\n6. **Haemostasis:** Bipolar diathermy forceps (minimises lateral thermal necrosis compared to monopolar cautery)."
+  }
+ ],
+ "checklist": [
+  "Patient, site, consent, allergies and anticoagulants checked",
+  "Set-up complete before anaesthesia",
+  "Skin prepared and allowed to dry",
+  "Draped with sterile window",
+  "Blade loaded safely",
+  "Sharps and needle count at end",
+  "Instruments cleaned and processed"
+ ]
+}

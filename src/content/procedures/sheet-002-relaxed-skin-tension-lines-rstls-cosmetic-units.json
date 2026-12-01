@@ -1,1 +1,43 @@
-{"sections": [{"heading": "Biomechanics of Skin Tension", "md": "- **Langer Lines:** Originally mapped on cadavers; follow static collagen bundles.\n- **Relaxed Skin Tension Lines (RSTLs):** Dynamic lines of minimal skin tension produced by the contraction of underlying musculature and skin folding during motion.\n- **The Pinch Test:** Gently pinch skin in two perpendicular directions. The axis that pinches with minimal resistance and forms natural folds represents the RSTL."}, {"heading": "Facial Aesthetic Units", "md": "- Forehead, Temples, Eyelids, Nose (dorsum, sidewalls, tip, alae), Cheeks, Lips (cutaneous & vermilion), Chin, and Neck.\n- *Reconstructive Rule:* Always align surgical scars within or parallel to aesthetic unit boundaries (e.g. melolabial fold, preauricular crease, vermilion border, mental crease)."}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Key points",
+   "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- Incisions placed along the lines of least tension heal with narrower scars.\n- Tension cannot be abolished, only controlled and shared across the wound.\n- Where possible, place the scar on a border between cosmetic units; elsewhere, in a wrinkle line.\n\n![Skin lines](/__l5e/assets-v1/7dacf219-b058-434a-9b6b-4a60658fd43e/fundamentals-02.svg)"
+  },
+  {
+   "heading": "How to find the lines in practice",
+   "md": "1. Pinch the skin between thumb and finger in several directions. Place the incision along the axis where you can gather the most skin.\n2. Ask the patient to grimace, raise the arms, purse the lips or turn the head; the creases that appear are the working lines.\n3. Mark the design with the patient seated or standing in their usual posture, before any local is injected.\n4. Check the design again after anaesthetic; swelling can hide the marks, so keep them fine and dry."
+  },
+  {
+   "heading": "Site notes",
+   "md": "- **Face:** six aesthetic units (forehead, eye and brow, nose, lips, chin, cheeks). Stay inside a unit or use the border between two.\n- **Lip:** mark the vermilion border on each side of the planned cut before adrenaline, because it becomes harder to see afterwards.\n- **Back:** thick dermis and high tension. Lateral to the midline follow the ribs; at the midline decide between a vertical and a horizontal design according to laxity.\n- **Breast:** mark with the patient sitting and the breast unsupported.\n- **Limbs:** usually the long axis of the limb, adjusted for joints."
+  },
+  {
+   "heading": "Tips",
+   "md": "- A gentle curve is often less conspicuous than a straight line.\n- Standard line charts are guides only; the patient's own movement lines are better.\n- A longer, thinner ellipse that follows the line often beats a flap."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Marking with the patient lying flat, which hides the true tension.\n- Drawing a perfect ellipse across the lines because it looks neat.\n- Letting the scar cross a cosmetic border when it could sit on it."
+  },
+  {
+   "heading": "Stop and rethink",
+   "md": "- The best-looking design needs more tissue than the area holds: plan a flap or graft, or refer."
+  },
+  {
+   "heading": "Earlier handbook text — Biomechanics of Skin Tension",
+   "md": "- **Langer Lines:** Originally mapped on cadavers; follow static collagen bundles.\n- **Relaxed Skin Tension Lines (RSTLs):** Dynamic lines of minimal skin tension produced by the contraction of underlying musculature and skin folding during motion.\n- **The Pinch Test:** Gently pinch skin in two perpendicular directions. The axis that pinches with minimal resistance and forms natural folds represents the RSTL."
+  },
+  {
+   "heading": "Earlier handbook text — Facial Aesthetic Units",
+   "md": "- Forehead, Temples, Eyelids, Nose (dorsum, sidewalls, tip, alae), Cheeks, Lips (cutaneous & vermilion), Chin, and Neck.\n- *Reconstructive Rule:* Always align surgical scars within or parallel to aesthetic unit boundaries (e.g. melolabial fold, preauricular crease, vermilion border, mental crease)."
+  }
+ ],
+ "checklist": [
+  "Pinch test done in several directions",
+  "Patient posture and grimace checked",
+  "Design drawn before anaesthetic",
+  "Scar on a unit border or wrinkle line where possible",
+  "Vermilion or eyelid margin marked if relevant"
+ ]
+}

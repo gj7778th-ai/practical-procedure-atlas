@@ -1,0 +1,40 @@
+{
+ "sections": [
+  {
+   "heading": "Key points",
+   "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- The aim is the minimum support that lets the wound heal, with edges slightly everted.\n- Needle enters and leaves the skin at 90°, so tension is spread through the full skin thickness.\n\n![Suture patterns](/__l5e/assets-v1/07b1a0fe-5e56-45de-86c0-2ad81e4ce402/fundamentals-05.svg)"
+  },
+  {
+   "heading": "Simple interrupted",
+   "md": "1. Enter the skin at 90°, rotating the holder along the curve of the needle.\n2. Free the needle, regrip it, and bring it out the other side with an equal bite.\n3. Tie so the edges just meet, not strangle.\n4. Place the first suture at the middle, then halve the gaps; this spreads any mismatch and shows tension early. Alternate stitches can be removed if infection appears."
+  },
+  {
+   "heading": "Vertical mattress (everts and relieves tension)",
+   "md": "- First pass: wide and deep, about 5–10 mm from the edge, through dermis or subcutis.\n- Return pass: shallow, about 2–3 mm from the edge, at the same level on each side.\n- Tie gently; check for eversion."
+  },
+  {
+   "heading": "Buried dermal",
+   "md": "- Enter deep and exit superficial on the first side; enter superficial and exit deep on the second, so the knot sits below.\n- Keep bites equal and in the same plane on both sides.\n- Fine skin sutures or strips are still needed to close the surface."
+  },
+  {
+   "heading": "Running and subcuticular",
+   "md": "- Fast and knotless, but weaker, and a tight pull can strangle the blood supply; individual stitches cannot be removed if infection occurs.\n- Reserve for low-tension lines."
+  },
+  {
+   "heading": "Knots",
+   "md": "- Surgeon’s knot: a double first throw adds friction; follow with single throws, alternating direction so the knot lies square.\n- A reef (square) knot has both strands exiting on the same side; a granny knot does not and is less secure.\n- The first throw sets the direction of the ends. Pull the ends across the wound, not along it.\n- If the edges already meet, tie the first throw loosely and the next ones securely.\n- Synthetic threads slip, so use enough throws."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Tying too tight; wound swells and the stitches cut in.\n- Unequal bites that pull the wound into a step.\n- Dog-ears left behind: adjust spacing or lengthen the ellipse.\n- Knots left on the wound surface where they leave marks."
+  }
+ ],
+ "checklist": [
+  "90° entry and exit",
+  "Equal bites both sides",
+  "Edges slightly everted",
+  "Square knots with enough throws",
+  "Dog-ears assessed",
+  "Suture count recorded"
+ ]
+}

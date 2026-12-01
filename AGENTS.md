@@ -6,3 +6,4 @@
 - Bookmarks, recently viewed and checklist ticks are device-only (localStorage via `useLocalStore`, server snapshot = fallback) to avoid hydration mismatch.
 - LA dose limits in `src/lib/la-dose.ts` follow handbook Sheet 003; covered by `src/test/la-dose.test.ts`.
 - SAFPM chapters (`safpm-NNN-*`) came from the user's app_patch_safpm pack; where a handbook `chapter-NNN` page already existed, SAFPM text was appended to it (headings prefixed "SAFPM text —") instead of duplicating the page.
+- The SA modify pack (Dec 2026) replaced raw SAFPM bodies with its standard-heading version and added a "Check for Australian practice" section listing flagged dose/SA sentences; chapters already merged into `chapter-NNN` pages were skipped. Fundamentals sheets 001–010 put new text first and keep prior text under "Earlier handbook text —" headings (never drop text). Diagrams are asset pointers in `src/assets/diagrams`.

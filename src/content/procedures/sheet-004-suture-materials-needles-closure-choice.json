@@ -1,0 +1,31 @@
+{
+ "sections": [
+  {
+   "heading": "Key points",
+   "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- The ideal suture is inert, strong and easy to handle. None is perfect, so master a small range.\n- Choose material, size and needle by site and tension, then plan when to remove it.\n\n![Suture and needle anatomy](/__l5e/assets-v1/9e86a9ab-2e99-479b-9faf-dbc526c6868d/fundamentals-04.svg)"
+  },
+  {
+   "heading": "Material choice",
+   "md": "- **Non-absorbable monofilament (nylon, polypropylene):** skin closure. Polypropylene tends to be stronger than nylon at baseline.\n- **Absorbable braided (polyglactin 910):** deep dermal and subcutaneous sutures.\n- **Absorbable monofilament (poliglecaprone 25):** often the strongest absorbable, good for subcuticular work.\n- **Slowly absorbable (polydioxanone):** deep tissue needing longer support.\n- **Chromic gut:** selected mucosal work.\n- Studies of superficial closures suggest comparable cosmetic outcomes between fine absorbable and non-absorbable skin sutures."
+  },
+  {
+   "heading": "Size and removal (approximate)",
+   "md": "| Site | Size | Removal |\n|---|---|---|\n| Face | 5-0 or 6-0 | 3–5 days |\n| Earlobe | 5-0 or 6-0 | 5–7 days |\n| Scalp | 3-0 or 4-0 | 7–10 days |\n| Trunk | 3-0 or 4-0 | 10–14 days |\n| Upper limb | 4-0 or 5-0 | 7–10 days |\n| Lower limb | 3-0 or 4-0 | 10–14 days |\n| Hand and foot | 4-0 or 5-0 | 10–14 days |\n| Palm and sole | 3-0 or 4-0 | 14–21 days |\n\nTiming depends on tension and healing. Remove as early as the wound allows, and support with skin strips."
+  },
+  {
+   "heading": "Needles",
+   "md": "- Skin needles are triangular in cross-section so they cut: conventional cutting or, more usually, reverse cutting, which is stronger and resists bending.\n- Lengths: about 13 mm for fine facial work, 16 mm for small wounds and small deep sutures, 19 mm for most skin closure, 25 mm only for large scalp wounds.\n- Read the packet: material, diameter, needle size and shape, thread length (about 45 cm), expiry date."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Gripping the suture with the holder, which weakens it.\n- Using a heavy suture on a delicate site, leaving a visible track.\n- Using a rapidly dissolving suture where long support is needed.\n- Forgetting a removal plan for non-absorbable stitches."
+  }
+ ],
+ "checklist": [
+  "Site, tension and depth assessed",
+  "Material and size matched to site",
+  "Needle type and length chosen",
+  "Pack details checked",
+  "Removal day and strips planned"
+ ]
+}

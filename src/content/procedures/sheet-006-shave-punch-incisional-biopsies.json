@@ -1,1 +1,36 @@
-{"sections": [{"heading": "Procedure Selection Matrix", "md": "| Method | Indications | Contraindications | Technique Pearls |\n| :--- | :--- | :--- | :--- |\n| **Punch Biopsy (3–4 mm)** | Inflammatory dermatoses, suspected BCC/SCC, annular rash | Pigmented lesions suspected of melanoma (unless small) | Twirl between thumb & index finger; stretch skin perpendicular to RSTL before punching to yield an ellipse |\n| **Shave / Saucerisation** | Seborrhoeic keratosis, superficial BCC, actinic keratosis | Suspected invasive melanoma (risks transecting Breslow depth) | Flex #15 blade or Dermablade into a curve; scoop beneath base of lesion |\n| **Incisional Biopsy** | Large tumours (>2 cm) where complete excision is impractical | Lesions where complete excision is straightforward | Sample the thickest palpable edge including transition to normal skin |"}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Key points",
+   "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- Choose the biopsy to answer the question: inflammatory rash or tumour type, or full removal.\n- Do not sample a suspicious pigmented lesion by shave or punch: excise it with margins.\n\n![Biopsy methods](/__l5e/assets-v1/b16e5cff-ec25-410b-a5ab-cd6b3091b3b2/fundamentals-06.svg)"
+  },
+  {
+   "heading": "Punch biopsy",
+   "md": "1. Mark the site; choose a representative area, including the edge of a rash or tumour where relevant.\n2. Anaesthetise.\n3. Stretch the skin at right angles to the lines of tension.\n4. Press and rotate the punch down to fat; lift the core with fine forceps, avoiding crushing, and snip its base.\n5. Control bleeding; close with a suture if needed, which is often necessary because small holes hide the bleeding point.\n- Punches range from 2 to 8 mm; 4 mm is a practical minimum for histology."
+  },
+  {
+   "heading": "Shave and incisional",
+   "md": "- Shave: superficial lesions only, with a flexible blade or scalpel held flat.\n- Incisional: a wedge from the most informative part of a larger lesion.\n- Note that a small bread-loaf slice examines only a fraction of a margin, so a biopsy does not clear a tumour."
+  },
+  {
+   "heading": "Specimen handling",
+   "md": "- Fix promptly in the correct medium.\n- Label with identifiers, site and laterality; give clinical details and a differential on the form.\n- Record every specimen in a log and use a returned receipt system so none is lost."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Punching a pigmented lesion.\n- Choosing a crushed or necrotic area.\n- Closing over bleeding without finding the source.\n- Unlabelled or unlogged specimens."
+  },
+  {
+   "heading": "Earlier handbook text — Procedure Selection Matrix",
+   "md": "| Method | Indications | Contraindications | Technique Pearls |\n| :--- | :--- | :--- | :--- |\n| **Punch Biopsy (3–4 mm)** | Inflammatory dermatoses, suspected BCC/SCC, annular rash | Pigmented lesions suspected of melanoma (unless small) | Twirl between thumb & index finger; stretch skin perpendicular to RSTL before punching to yield an ellipse |\n| **Shave / Saucerisation** | Seborrhoeic keratosis, superficial BCC, actinic keratosis | Suspected invasive melanoma (risks transecting Breslow depth) | Flex #15 blade or Dermablade into a curve; scoop beneath base of lesion |\n| **Incisional Biopsy** | Large tumours (>2 cm) where complete excision is impractical | Lesions where complete excision is straightforward | Sample the thickest palpable edge including transition to normal skin |"
+  }
+ ],
+ "checklist": [
+  "Right biopsy type for the question",
+  "Representative site marked",
+  "Anaesthesia and skin stretch right",
+  "Specimen not crushed",
+  "Haemostasis and closure",
+  "Labelled, logged and sent"
+ ]
+}
