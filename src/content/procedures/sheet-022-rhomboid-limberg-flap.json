@@ -1,1 +1,55 @@
-{"sections": [{"heading": "Flap Classification", "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Geometrical transposition flap |\n| **Difficulty** | Advanced |\n| **Blood supply** | Subdermal / subcutaneous pedicle along base |\n| **Movement** | 60-degree transposition into rhombic defect |\n| **Final scar** | Geometrical hexagonal/rhomboid scar |\n| **Primary objective** | Mathematically precise tension redistribution for rhombic wounds |\n\n```\nSURGICAL GEOMETRY (LIMBERG 60°/120°):\n               B\n              /             /            A / (X)\\ C   Rhombus: Angles at B & D = 60°\n            \\    /              Angles at A & C = 120°\n             \\  /\n              \\/\n              D---------E   Line DE is an extension of short diagonal BD (DE = BD)\n                                                   \\  Line EF is parallel to CD (EF = CD)\n                           F\n```"}, {"heading": "Mathematical Geometry & Design Rules", "md": "1. **The Defect:** Convert the circular or irregular defect into a rhombus with two 60-degree acute angles (points B and D) and two 120-degree obtuse angles (points A and C). All 4 sides must be of equal length ($L$).\n2. **Short Diagonal:** The line connecting B and D is the short diagonal.\n3. **Flap Incision Line 1 (DE):** Extend the short diagonal BD outward past point D by a distance exactly equal to the length of a side ($DE = L$).\n4. **Flap Incision Line 2 (EF):** From point E, draw a line EF parallel to one of the adjacent sides of the rhombus (CD), with length equal to $L$ ($EF = L$).\n5. **Selection of Flap:** For any given rhombus, four potential Limberg flaps can be designed. Select the flap whose donor site (closure of line DE to DC) lies along the axis of maximal skin laxity."}, {"heading": "Indications and Patient Selection", "md": "- Malar cheek, temple, lower back, buttocks, and neck.\n- Ideal when a rigid defect can be converted into a 60°/120° rhombus and adjacent laxity is perpendicular to the short diagonal."}, {"heading": "Contraindications and Precautions", "md": "- Do not use if all four sides are not strictly equal; geometric discrepancies cause intense wound bunching.\n- Avoid on the central nose or tight lower legs where donor closure (E to D) would create intolerable tension.\n- Beware of rotating across facial nerve branches (e.g. frontal branch on temple)."}, {"heading": "Equipment", "md": "- Surgical marking pen and steel ruler / fine callipers (mandatory for exact millimeter measurements).\n- No. 15 scalpel blade.\n- Skin hooks and fine dissecting scissors.\n- 4-0 / 5-0 absorbable deep dermal sutures; 5-0 / 6-0 monofilament epidermal sutures."}, {"heading": "Surgical Technique", "md": "1. **Step 1 — Geometric Marking:** Measure defect. Mark 60°/120° rhombus. Measure side length $L$. Extend short diagonal to mark $DE = L$. Draw $EF = L$ parallel to adjacent side.\n2. **Step 2 — Incision:** Incise precisely along all markings down to subcutaneous fat.\n3. **Step 3 — Undermining:** Undermine the flap completely and undermine widely around the donor site and primary defect bed.\n4. **Step 4 — Transposition:** Transpose the flap into the rhombic defect using skin hooks. Point E moves to point B; point F moves to point A.\n5. **Step 5 — Donor Site Closure:** The donor defect closes linearly: edge DE is sutured to edge DC. This is the **line of maximal tension**.\n6. **Step 6 — Suture Inset:** Place buried deep dermal sutures at the key tension points, then complete skin closure with interrupted monofilament."}, {"heading": "Key Suture Placement", "md": "- **Key Suture #1 (Maximal Tension):** Placed across the secondary defect closure between points D and E.\n- **Key Suture #2:** Tip suture securing point E into recipient angle B."}, {"heading": "Advantages and Disadvantages", "md": "| Advantages | Disadvantages |\n| :--- | :--- |\n| Mathematically predictable outcome | Requires excision of normal skin to create 60°/120° rhombus |\n| Predictable vector of maximal closing tension | Leaves complex, geometric, angular scars |\n| Four available flap options for each rhombus | Unforgiving if mathematical angles are measured incorrectly |"}, {"heading": "Complications and Management", "md": "| Complication | Cause | Action |\n| :--- | :--- | :--- |\n| **High tension at donor line (DE-DC)** | Underestimated donor site tightness | Undermine deeper and wider; convert to small skin graft if blanching persists |\n| **Tip necrosis at point E** | Excessive tension or strangulating tip suture | Half-buried corner stitch; avoid grabbing tip with toothed forceps |\n| **Trapdoor deformity** | Scar contraction lifting the rhomboid island | Steroid injection; surgical flattening after 6 months |"}, {"heading": "References", "md": "- Helena Rosengren. *Transposition Flaps: The Limberg & Modified Rhomboid*, UQ Teaching Modules.\n- Limberg AA. *The Planning of Local Plastic Operations on the Body Surface: Theory and Practice.*"}], "checklist": ["1. Rhombus drawn with precise 60° and 120° angles", "2. All four sides verified of identical length ($L$)", "3. Extension line $DE = L$ aligned with short diagonal", "4. Line $EF = L$ parallel to side of rhombus", "5. Direction of maximal skin laxity verified along line of donor closure", "6. Undermining plane maintained uniformly in subcutaneous fat", "7. Donor site closed primarily without distorting adjacent free margins", "8. Half-buried corner stitch placed at flap tip E", "9. Capillary refill < 2s verified"]}
+{
+ "sections": [
+  {
+   "heading": "Flap Classification",
+   "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Geometrical transposition flap |\n| **Difficulty** | Advanced |\n| **Blood supply** | Subdermal / subcutaneous pedicle along base |\n| **Movement** | 60-degree transposition into rhombic defect |\n| **Final scar** | Geometrical hexagonal/rhomboid scar |\n| **Primary objective** | Mathematically precise tension redistribution for rhombic wounds |\n\n```\nSURGICAL GEOMETRY (LIMBERG 60°/120°):\n B\n / / A / (X)\\ C Rhombus: Angles at B & D = 60°\n \\ / Angles at A & C = 120°\n \\ /\n \\/\n D---------E Line DE is an extension of short diagonal BD (DE = BD)\n \\ Line EF is parallel to CD (EF = CD)\n F\n```"
+  },
+  {
+   "heading": "Mathematical Geometry & Design Rules",
+   "md": "1. **The Defect:** Convert the circular or irregular defect into a rhombus with two 60-degree acute angles (points B and D) and two 120-degree obtuse angles (points A and C). All 4 sides must be of equal length ($L$).\n2. **Short Diagonal:** The line connecting B and D is the short diagonal.\n3. **Flap Incision Line 1 (DE):** Extend the short diagonal BD outward past point D by a distance exactly equal to the length of a side ($DE = L$).\n4. **Flap Incision Line 2 (EF):** From point E, draw a line EF parallel to one of the adjacent sides of the rhombus (CD), with length equal to $L$ ($EF = L$).\n5. **Selection of Flap:** For any given rhombus, four potential Limberg flaps can be designed. Select the flap whose donor site (closure of line DE to DC) lies along the axis of maximal skin laxity."
+  },
+  {
+   "heading": "Indications and Patient Selection",
+   "md": "- Malar cheek, temple, lower back, buttocks, and neck.\n- Ideal when a rigid defect can be converted into a 60°/120° rhombus and adjacent laxity is perpendicular to the short diagonal."
+  },
+  {
+   "heading": "Contraindications and Precautions",
+   "md": "- Do not use if all four sides are not strictly equal; geometric discrepancies cause intense wound bunching.\n- Avoid on the central nose or tight lower legs where donor closure (E to D) would create intolerable tension.\n- Beware of rotating across facial nerve branches (e.g. frontal branch on temple)."
+  },
+  {
+   "heading": "Equipment",
+   "md": "- Surgical marking pen and steel ruler / fine callipers (mandatory for exact millimeter measurements).\n- No. 15 scalpel blade.\n- Skin hooks and fine dissecting scissors.\n- 4-0 / 5-0 absorbable deep dermal sutures; 5-0 / 6-0 monofilament epidermal sutures."
+  },
+  {
+   "heading": "Surgical Technique",
+   "md": "1. **Step 1 — Geometric Marking:** Measure defect. Mark 60°/120° rhombus. Measure side length $L$. Extend short diagonal to mark $DE = L$. Draw $EF = L$ parallel to adjacent side.\n2. **Step 2 — Incision:** Incise precisely along all markings down to subcutaneous fat.\n3. **Step 3 — Undermining:** Undermine the flap completely and undermine widely around the donor site and primary defect bed.\n4. **Step 4 — Transposition:** Transpose the flap into the rhombic defect using skin hooks. Point E moves to point B; point F moves to point A.\n5. **Step 5 — Donor Site Closure:** The donor defect closes linearly: edge DE is sutured to edge DC. This is the **line of maximal tension**.\n6. **Step 6 — Suture Inset:** Place buried deep dermal sutures at the key tension points, then complete skin closure with interrupted monofilament."
+  },
+  {
+   "heading": "Key Suture Placement",
+   "md": "- **Key Suture #1 (Maximal Tension):** Placed across the secondary defect closure between points D and E.\n- **Key Suture #2:** Tip suture securing point E into recipient angle B."
+  },
+  {
+   "heading": "Advantages and Disadvantages",
+   "md": "| Advantages | Disadvantages |\n| :--- | :--- |\n| Mathematically predictable outcome | Requires excision of normal skin to create 60°/120° rhombus |\n| Predictable vector of maximal closing tension | Leaves complex, geometric, angular scars |\n| Four available flap options for each rhombus | Unforgiving if mathematical angles are measured incorrectly |"
+  },
+  {
+   "heading": "Complications and Management",
+   "md": "| Complication | Cause | Action |\n| :--- | :--- | :--- |\n| **High tension at donor line (DE-DC)** | Underestimated donor site tightness | Undermine deeper and wider; convert to small skin graft if blanching persists |\n| **Tip necrosis at point E** | Excessive tension or strangulating tip suture | Half-buried corner stitch; avoid grabbing tip with toothed forceps |\n| **Trapdoor deformity** | Scar contraction lifting the rhomboid island | Steroid injection; surgical flattening after 6 months |"
+  },
+  {
+   "heading": "References",
+   "md": "- Helena Rosengren. *Transposition Flaps: The Limberg & Modified Rhomboid*, UQ Teaching Modules.\n- Limberg AA. *The Planning of Local Plastic Operations on the Body Surface: Theory and Practice.*"
+  }
+ ],
+ "checklist": [
+  "1. Rhombus drawn with precise 60° and 120° angles",
+  "2. All four sides verified of identical length ($L$)",
+  "3. Extension line $DE = L$ aligned with short diagonal",
+  "4. Line $EF = L$ parallel to side of rhombus",
+  "5. Direction of maximal skin laxity verified along line of donor closure",
+  "6. Undermining plane maintained uniformly in subcutaneous fat",
+  "7. Donor site closed primarily without distorting adjacent free margins",
+  "8. Half-buried corner stitch placed at flap tip E",
+  "9. Capillary refill < 2s verified"
+ ]
+}

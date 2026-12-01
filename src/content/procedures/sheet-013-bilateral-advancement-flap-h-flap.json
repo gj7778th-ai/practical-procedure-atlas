@@ -1,1 +1,60 @@
-{"sections": [{"heading": "Flap Classification", "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Opposed linear bilateral advancement |\n| **Difficulty** | Intermediate to Advanced |\n| **Blood supply** | Dual broad opposing subcutaneous bases |\n| **Movement** | Bilateral advancement from opposite sides |\n| **Final scar** | \"H\" configuration (central transverse line with two parallel lateral bars) |\n| **Primary objective** | Closure of large square or rectangular defects without pulling distant tissue |\n\n```\nSURGICAL GEOMETRY:\n      +-----------------+\n      |     Flap 1      |  (Advancing Downward ▼)\n      +--------+--------+\n      |        |        |\n      |   (X) Defect    |  Primary Square/Rectangular Defect\n      |        |        |\n      +--------+--------+\n      |     Flap 2      |  (Advancing Upward ▲)\n      +-----------------+\n```"}, {"heading": "Principle", "md": "The H-flap (opposing bilateral advancement flap) closes a rectangular or square defect by advancing two opposing rectangular flaps toward each other, meeting in the center of the wound. It distributes closing tension equally between two opposite sides."}, {"heading": "Indications and Patient Selection", "md": "- Large central defects of the forehead, lumbosacral region, or anterior neck where tissue laxity exists on two opposing sides.\n- Ideal when advancing tissue from one side alone would cross the midline or displace an anatomical landmark (e.g., both eyebrows or midline forehead)."}, {"heading": "Contraindications and Precautions", "md": "- Insufficient tissue laxity along the advancement axis.\n- Creates two long parallel lateral scars; avoid placing perpendicular to facial RSTLs unless scars fall naturally into vertical expression lines.\n- Vascular compromise if flap base width is narrower than its length (aspect ratio must remain ≥ 1:1)."}, {"heading": "Equipment", "md": "- Standard minor skin surgery pack.\n- No. 15 scalpel blade.\n- Skin hooks for flap tip handling.\n- Fine curved dissecting scissors.\n- 3-0 / 4-0 absorbable sutures for trunk/scalp; 5-0 absorbable for forehead.\n- 4-0 / 5-0 monofilament non-absorbable sutures for skin closure."}, {"heading": "Surgical Technique", "md": "1. **Step 1 — Marking:** Square the defect. Mark parallel release incisions extending outward from the four corners of the defect in opposite directions.\n2. **Step 2 — Incision:** Incise through dermis down to subcutaneous fat (or subgaleal on the forehead/scalp).\n3. **Step 3 — Undermining:** Perform deep, uniform undermining under both rectangular flaps and laterally beyond the incision lines.\n4. **Step 4 — Burow's Excision:** As the flaps advance toward each other, excise Burow's triangles at the outer corners of each flap to prevent standing cones.\n5. **Step 5 — Midline Inset:** Advance Flap 1 and Flap 2 until their leading edges meet in the center of the defect.\n6. **Step 6 — Suture Sequence:** Place buried deep dermal sutures uniting the two leading edges in the center. Close the central transverse seam first, followed by the parallel lateral limbs."}, {"heading": "Key Suture Placement", "md": "- Key suture is placed at the exact center of the advancing edges, sharing tension between the two broad pedicles.\n- Inverted dermal mattress sutures along the central line provide wound edge eversion and relieve tension on the epidermal layer."}, {"heading": "Rule of Halves & Dog-Ear Management", "md": "- Four Burow's triangles are typically excised at the four outer corners of the \"H\" to allow smooth advancement and prevent standing cones."}, {"heading": "Advantages and Disadvantages", "md": "| Advantages | Disadvantages |\n| :--- | :--- |\n| Distributes high closing tension equally across two pedicles | Produces an extensive \"H\" scar with multiple incision lines |\n| Closes large defects that would fail with single advancement | High risk of tissue puckering at the four base corners |\n| Prevents asymmetrical deviation of facial structures | Requires bilateral undermining and longer operating time |"}, {"heading": "Complications and Management", "md": "| Complication | Signs & Symptoms | Intervention |\n| :--- | :--- | :--- |\n| **Central edge dehiscence** | Separation at central seam | Re-approximate with vertical mattress sutures; reduce physical activity |\n| **Flap tip necrosis** | Darkening/eschar at leading corners | Debride conservatively once demarcation occurs; heal by secondary intention |\n| **Sub-flap seroma/haematoma** | Fluctuance beneath broad flaps | Needle aspiration under sterile technique; apply firm pressure dressing |"}, {"heading": "References", "md": "- Helena Rosengren. *Bilateral Advancement Flap Teaching Notes*, University of Queensland.\n- *Bailey & Love's Short Practice of Surgery* (26th Ed.), Chapter 4: Principles of Skin Flaps."}], "checklist": ["1. Defect squared off cleanly", "2. Four parallel incisions mapped symmetrically", "3. Undermining plane verified (subcutaneous or subgaleal)", "4. Bilateral mobilisation tested with skin hooks before suturing", "5. Corner dog-ears excised cleanly as Burow's triangles", "6. Central tension-sharing deep suture secured", "7. Inverted interrupted dermal sutures placed along central transverse line", "8. Four lateral limb segments closed with interrupted monofilament", "9. Capillary refill tested across all four flap quadrants", "10. Pressure dressing applied to obliterate dead space"]}
+{
+ "sections": [
+  {
+   "heading": "Flap Classification",
+   "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Opposed linear bilateral advancement |\n| **Difficulty** | Intermediate to Advanced |\n| **Blood supply** | Dual broad opposing subcutaneous bases |\n| **Movement** | Bilateral advancement from opposite sides |\n| **Final scar** | \"H\" configuration (central transverse line with two parallel lateral bars) |\n| **Primary objective** | Closure of large square or rectangular defects without pulling distant tissue |\n\n```\nSURGICAL GEOMETRY:\n +-----------------+\n | Flap 1 | (Advancing Downward ▼)\n +--------+--------+\n | | |\n | (X) Defect | Primary Square/Rectangular Defect\n | | |\n +--------+--------+\n | Flap 2 | (Advancing Upward ▲)\n +-----------------+\n```"
+  },
+  {
+   "heading": "Principle",
+   "md": "The H-flap (opposing bilateral advancement flap) closes a rectangular or square defect by advancing two opposing rectangular flaps toward each other, meeting in the center of the wound. It distributes closing tension equally between two opposite sides."
+  },
+  {
+   "heading": "Indications and Patient Selection",
+   "md": "- Large central defects of the forehead, lumbosacral region, or anterior neck where tissue laxity exists on two opposing sides.\n- Ideal when advancing tissue from one side alone would cross the midline or displace an anatomical landmark (e.g., both eyebrows or midline forehead)."
+  },
+  {
+   "heading": "Contraindications and Precautions",
+   "md": "- Insufficient tissue laxity along the advancement axis.\n- Creates two long parallel lateral scars; avoid placing perpendicular to facial RSTLs unless scars fall naturally into vertical expression lines.\n- Vascular compromise if flap base width is narrower than its length (aspect ratio must remain ≥ 1:1)."
+  },
+  {
+   "heading": "Equipment",
+   "md": "- Standard minor skin surgery pack.\n- No. 15 scalpel blade.\n- Skin hooks for flap tip handling.\n- Fine curved dissecting scissors.\n- 3-0 / 4-0 absorbable sutures for trunk/scalp; 5-0 absorbable for forehead.\n- 4-0 / 5-0 monofilament non-absorbable sutures for skin closure."
+  },
+  {
+   "heading": "Surgical Technique",
+   "md": "1. **Step 1 — Marking:** Square the defect. Mark parallel release incisions extending outward from the four corners of the defect in opposite directions.\n2. **Step 2 — Incision:** Incise through dermis down to subcutaneous fat (or subgaleal on the forehead/scalp).\n3. **Step 3 — Undermining:** Perform deep, uniform undermining under both rectangular flaps and laterally beyond the incision lines.\n4. **Step 4 — Burow's Excision:** As the flaps advance toward each other, excise Burow's triangles at the outer corners of each flap to prevent standing cones.\n5. **Step 5 — Midline Inset:** Advance Flap 1 and Flap 2 until their leading edges meet in the center of the defect.\n6. **Step 6 — Suture Sequence:** Place buried deep dermal sutures uniting the two leading edges in the center. Close the central transverse seam first, followed by the parallel lateral limbs."
+  },
+  {
+   "heading": "Key Suture Placement",
+   "md": "- Key suture is placed at the exact center of the advancing edges, sharing tension between the two broad pedicles.\n- Inverted dermal mattress sutures along the central line provide wound edge eversion and relieve tension on the epidermal layer."
+  },
+  {
+   "heading": "Rule of Halves & Dog-Ear Management",
+   "md": "- Four Burow's triangles are typically excised at the four outer corners of the \"H\" to allow smooth advancement and prevent standing cones."
+  },
+  {
+   "heading": "Advantages and Disadvantages",
+   "md": "| Advantages | Disadvantages |\n| :--- | :--- |\n| Distributes high closing tension equally across two pedicles | Produces an extensive \"H\" scar with multiple incision lines |\n| Closes large defects that would fail with single advancement | High risk of tissue puckering at the four base corners |\n| Prevents asymmetrical deviation of facial structures | Requires bilateral undermining and longer operating time |"
+  },
+  {
+   "heading": "Complications and Management",
+   "md": "| Complication | Signs & Symptoms | Intervention |\n| :--- | :--- | :--- |\n| **Central edge dehiscence** | Separation at central seam | Re-approximate with vertical mattress sutures; reduce physical activity |\n| **Flap tip necrosis** | Darkening/eschar at leading corners | Debride conservatively once demarcation occurs; heal by secondary intention |\n| **Sub-flap seroma/haematoma** | Fluctuance beneath broad flaps | Needle aspiration under sterile technique; apply firm pressure dressing |"
+  },
+  {
+   "heading": "References",
+   "md": "- Helena Rosengren. *Bilateral Advancement Flap Teaching Notes*, University of Queensland.\n- *Bailey & Love's Short Practice of Surgery* (26th Ed.), Chapter 4: Principles of Skin Flaps."
+  }
+ ],
+ "checklist": [
+  "1. Defect squared off cleanly",
+  "2. Four parallel incisions mapped symmetrically",
+  "3. Undermining plane verified (subcutaneous or subgaleal)",
+  "4. Bilateral mobilisation tested with skin hooks before suturing",
+  "5. Corner dog-ears excised cleanly as Burow's triangles",
+  "6. Central tension-sharing deep suture secured",
+  "7. Inverted interrupted dermal sutures placed along central transverse line",
+  "8. Four lateral limb segments closed with interrupted monofilament",
+  "9. Capillary refill tested across all four flap quadrants",
+  "10. Pressure dressing applied to obliterate dead space"
+ ]
+}

@@ -1,1 +1,13 @@
-{"sections": [{"heading": "Flap Classification", "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Geometrical transposition (any-angle rhombus) |\n| **Difficulty** | Advanced |\n| **Blood supply** | Broad subcutaneous vascular base |\n| **Movement** | Bisector-line transposition |\n| **Final scar** | Polygonal geometric scar |\n| **Primary objective** | Closure of rhomboid defects with acute angles other than 60° |"}, {"heading": "Principle & Design", "md": "While the Limberg flap is strictly restricted to 60°/120° rhomboids, the Dufourmentel flap can close a rhombus of **any** acute angle (e.g. 70°, 80°, 90°).\n- **Line 1:** Extend the short diagonal.\n- **Line 2:** Extend one side of the rhombus.\n- **Flap Line:** Bisect the angle between Line 1 and Line 2. The first incision of the flap is made along this bisector line with length $L$.\n- The second incision is drawn parallel to the long diagonal of the rhombus.\n- This creates a wider pedicle base with superior vascular perfusion compared to Limberg."}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Flap Classification",
+   "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Geometrical transposition (any-angle rhombus) |\n| **Difficulty** | Advanced |\n| **Blood supply** | Broad subcutaneous vascular base |\n| **Movement** | Bisector-line transposition |\n| **Final scar** | Polygonal geometric scar |\n| **Primary objective** | Closure of rhomboid defects with acute angles other than 60° |"
+  },
+  {
+   "heading": "Principle & Design",
+   "md": "While the Limberg flap is strictly restricted to 60°/120° rhomboids, the Dufourmentel flap can close a rhombus of **any** acute angle (e.g. 70°, 80°, 90°).\n- **Line 1:** Extend the short diagonal.\n- **Line 2:** Extend one side of the rhombus.\n- **Flap Line:** Bisect the angle between Line 1 and Line 2. The first incision of the flap is made along this bisector line with length $L$.\n- The second incision is drawn parallel to the long diagonal of the rhombus.\n- This creates a wider pedicle base with superior vascular perfusion compared to Limberg."
+  }
+ ],
+ "checklist": []
+}

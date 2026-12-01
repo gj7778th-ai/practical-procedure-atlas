@@ -1,1 +1,13 @@
-{"sections": [{"heading": "Flap Classification", "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Long-axis finger transposition |\n| **Difficulty** | Intermediate |\n| **Blood supply** | Narrow random subcutaneous pedicle |\n| **Movement** | 90° to 120° transposition |\n| **Final scar** | Linear donor scar + circular recipient inset |\n| **Primary objective** | Helical rim, earlobe, and medial canthal reconstruction |"}, {"heading": "Principle & Technique", "md": "A narrow, elongated finger of skin (resembling a banner or pennant) is elevated from an area of laxity (e.g. postauricular sulcus or nasolabial crease) and transposed into an adjacent defect. Excellent for non-weight-bearing rim repairs."}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Flap Classification",
+   "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Long-axis finger transposition |\n| **Difficulty** | Intermediate |\n| **Blood supply** | Narrow random subcutaneous pedicle |\n| **Movement** | 90° to 120° transposition |\n| **Final scar** | Linear donor scar + circular recipient inset |\n| **Primary objective** | Helical rim, earlobe, and medial canthal reconstruction |"
+  },
+  {
+   "heading": "Principle & Technique",
+   "md": "A narrow, elongated finger of skin (resembling a banner or pennant) is elevated from an area of laxity (e.g. postauricular sulcus or nasolabial crease) and transposed into an adjacent defect. Excellent for non-weight-bearing rim repairs."
+  }
+ ],
+ "checklist": []
+}

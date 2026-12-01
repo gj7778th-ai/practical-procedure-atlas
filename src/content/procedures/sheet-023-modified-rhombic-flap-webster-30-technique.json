@@ -1,1 +1,13 @@
-{"sections": [{"heading": "Flap Classification", "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Modified acute-angle transposition |\n| **Difficulty** | Advanced |\n| **Blood supply** | Subdermal / subcutaneous pedicle |\n| **Movement** | 30-degree transposition with M-plasty base |\n| **Final scar** | Reduced-angle geometric scar |\n| **Primary objective** | Preserve tissue by narrowing defect angle from 60° to 30° |"}, {"heading": "Principle & Geometry", "md": "Webster modified the classical Limberg flap by designing a defect with a 30-degree acute angle instead of 60 degrees. This significantly reduces the amount of normal tissue that must be sacrificed to create the rhombus. Because the flap has a narrower 30-degree tip, an M-plasty or small Burow's triangle is often combined at the base to prevent standing cones."}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Flap Classification",
+   "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Modified acute-angle transposition |\n| **Difficulty** | Advanced |\n| **Blood supply** | Subdermal / subcutaneous pedicle |\n| **Movement** | 30-degree transposition with M-plasty base |\n| **Final scar** | Reduced-angle geometric scar |\n| **Primary objective** | Preserve tissue by narrowing defect angle from 60° to 30° |"
+  },
+  {
+   "heading": "Principle & Geometry",
+   "md": "Webster modified the classical Limberg flap by designing a defect with a 30-degree acute angle instead of 60 degrees. This significantly reduces the amount of normal tissue that must be sacrificed to create the rhombus. Because the flap has a narrower 30-degree tip, an M-plasty or small Burow's triangle is often combined at the base to prevent standing cones."
+  }
+ ],
+ "checklist": []
+}

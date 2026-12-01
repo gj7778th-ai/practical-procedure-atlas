@@ -115,7 +115,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "Agent  Concentration  Onset  Duration (Plain)  Duration (+ Adrenaline)  Max Dose (Plain)  Max Dose (+ Adrenaline) \n :---  :---  :---  :---  :---  :---  :--- \n Lignocaine (Lidocaine)  1% (10 mg/mL) or 2% (20 mg/mL)  1–3 min  60–90 min  120–2",
+  "summary": "Agent Concentration Onset Duration (Plain) Duration (+ Adrenaline) Max Dose (Plain) Max Dose (+ Adrenaline) \n :--- :--- :--- :--- :--- :--- :--- \n Lignocaine (Lidocaine) 1% (10 mg/mL) or 2% (20 mg/mL) 1–3 min 60–90 min 120–2",
   "plates": [
    "01",
    "07"
@@ -184,7 +184,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "Method  Indications  Contraindications  Technique Pearls \n :---  :---  :---  :--- \n Punch Biopsy (3–4 mm)  Inflammatory dermatoses, suspected BCC/SCC, annular rash  Pigmented lesions suspected of melanoma (unless small)  Twirl between thumb",
+  "summary": "Method Indications Contraindications Technique Pearls \n :--- :--- :--- :--- \n Punch Biopsy (3–4 mm) Inflammatory dermatoses, suspected BCC/SCC, annular rash Pigmented lesions suspected of melanoma (unless small) Twirl between thumb",
   "plates": [
    "01",
    "07"
@@ -1071,7 +1071,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": "Advanced",
-  "summary": "Parameter  Description \n :---  :--- \n Flap classification  Geometrical transposition flap \n Difficulty  Advanced \n Blood supply  Subdermal / subcutaneous pedicle along base \n Movement  60-degree transposition into rhombic defect \n Final sca",
+  "summary": "Parameter Description \n :--- :--- \n Flap classification Geometrical transposition flap \n Difficulty Advanced \n Blood supply Subdermal / subcutaneous pedicle along base \n Movement 60-degree transposition into rhombic defect \n Final sca",
   "plates": [
    "04"
   ],
@@ -1477,7 +1477,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": "Expert",
-  "summary": "Parameter  Description \n :---  :--- \n Flap classification  Multi-paddle transposition \n Difficulty  Expert \n Blood supply  Segmental subcutaneous pedicles \n Movement  Interlocking transposition \n Final scar  Interdigitating scar network \n P",
+  "summary": "Parameter Description \n :--- :--- \n Flap classification Multi-paddle transposition \n Difficulty Expert \n Blood supply Segmental subcutaneous pedicles \n Movement Interlocking transposition \n Final scar Interdigitating scar network \n P",
   "plates": [
    "04"
   ],
@@ -1752,7 +1752,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": "Advanced",
-  "summary": "Parameter  Description \n :---  :--- \n Flap classification  Broken geometric scar conversion \n Difficulty  Advanced \n Blood supply  Labial arterial arcade \n Movement  Interdigitating triangular advancement \n Final scar  Zigzag W-scar along c",
+  "summary": "Parameter Description \n :--- :--- \n Flap classification Broken geometric scar conversion \n Difficulty Advanced \n Blood supply Labial arterial arcade \n Movement Interdigitating triangular advancement \n Final scar Zigzag W-scar along c",
   "plates": [
    "05"
   ],
@@ -1795,7 +1795,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "Parameter  Description \n :---  :--- \n Category  Free epidermal-dermal tissue transfer \n Graft Depth  Epidermis + variable thickness of upper papillary/reticular dermis (0.2–0.4 mm) \n Donor Sites  Anterolateral thigh, buttocks, medial arm \n ",
+  "summary": "Parameter Description \n :--- :--- \n Category Free epidermal-dermal tissue transfer \n Graft Depth Epidermis + variable thickness of upper papillary/reticular dermis (0.2–0.4 mm) \n Donor Sites Anterolateral thigh, buttocks, medial arm \n ",
   "plates": [
    "06"
   ],
@@ -1868,7 +1868,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "Parameter  Description \n :---  :--- \n Category  Free composite full-thickness transfer \n Graft Depth  Epidermis + full thickness of dermis (all adnexal structures included) \n Donor Sites  Preauricular, postauricular, supraclavicular fossa, ",
+  "summary": "Parameter Description \n :--- :--- \n Category Free composite full-thickness transfer \n Graft Depth Epidermis + full thickness of dermis (all adnexal structures included) \n Donor Sites Preauricular, postauricular, supraclavicular fossa, ",
   "plates": [
    "06"
   ],
@@ -1945,7 +1945,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": "Advanced",
-  "summary": "Parameter  Description \n :---  :--- \n Flap classification  Interchanging triangular transposition \n Difficulty  Advanced \n Blood supply  Random subdermal plexus of both triangular limbs \n Movement  90° interposition of two opposing 60° tria",
+  "summary": "Parameter Description \n :--- :--- \n Flap classification Interchanging triangular transposition \n Difficulty Advanced \n Blood supply Random subdermal plexus of both triangular limbs \n Movement 90° interposition of two opposing 60° tria",
   "plates": [
    "06"
   ],
@@ -2094,7 +2094,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "Clinical Parameter  Normal Healthy Flap  Arterial Insufficiency  Venous Congestion \n :---  :---  :---  :--- \n Surface Colour  Pink / natural match  Pale, white, waxy, mottled  Violaceous, purple, dark dusky blue \n Capillary Refill  1 to 2 s",
+  "summary": "Clinical Parameter Normal Healthy Flap Arterial Insufficiency Venous Congestion \n :--- :--- :--- :--- \n Surface Colour Pink / natural match Pale, white, waxy, mottled Violaceous, purple, dark dusky blue \n Capillary Refill 1 to 2 s",
   "plates": [
    "06"
   ],
@@ -2142,7 +2142,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "(Source: South African Family Practice Manual, Chapter 046 & Bailey & Love)",
+  "summary": "(Source: Family Practice Manual, Chapter 046 & Bailey & Love)",
   "plates": [],
   "slug": "sheet-036-sebaceous-epidermoid-cyst-excision",
   "keywords": "absorbable adhering adhesions adrenaline african against anaesthesia anaesthetic antibiotics apply around assessment avoid bailey block blunt buried capsule cavity central chapter circumferential close closure complete completely complication compresses curette curved cutting deferring definitive deliver delivery dermal dermis description design dissection drainage during elective ellipse elliptical enclosing ensure entire enucleation epidermis epidermoid epithelial epithelium excision express family fibrous field fluctuant forceps foreign-body fragments gently granulomatous grasp haemostats hallmark incise incision infection infiltrate infiltration inflamed inflammation intact interrupted irrigate keratin-filled lignocaine lined lining local manage manual marked minimal mobility monofilament obliterate overlying palpate parallel parameter pathology pearly pilar practice pre-procedure punctum puncture recurrence remain resolves retained rstls rupture ruptures saline scissors sebum sharp should small source south space spreading squamous sterile stevens stratified strictly subcutaneous suppurative surface surgical sutures teasing tenotomy thoroughly through toothed traction undergo until upward using visualized weeks while white within without wound",
@@ -2218,7 +2218,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "(Source: South African Family Practice Manual, Chapter 048)",
+  "summary": "(Source: Family Practice Manual, Chapter 048)",
   "plates": [],
   "slug": "sheet-037-ingrowing-toenail-partial-nail-avulsion-chemical-phenolisati",
   "keywords": "adjacent adrenaline advancing affected african alcohol anaesthesia application applicator apply avulsion bandage beneath beyond blade block blocks blood bloodless blunt bundles capillary chapter chemical cleanly complete completely compression copiously cotton-tipped create curettage curette cycles debris definitive depositing digital directly distal elevator eponychium extracting family field finger flush gauze gently germinal glove granulation grasp haemostat hypergranulation inactivated infection inject instantly intact isopropyl lateral lignocaine liquefied longitudinal manual matricectomy matrix minutes nail-cutting neurovascular neutralisation never non-adherent outward paraffin partial pathophysiology periungual phenol phenolisation pierces plain plate practice proximal recurrence refill release remove resection residual rotate saline scissor scissors secondary seconds separated separation silicone slide source south sterile straight strip sulcus swirl tissue total tourniquet toward treated treatment triggering tubular under using verify wedge",
@@ -2350,7 +2350,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "(Source: South African Family Practice Manual, Chapter 045)",
+  "summary": "(Source: Family Practice Manual, Chapter 045)",
   "plates": [],
   "slug": "sheet-039-cryotherapy-electrotherapy-curettage",
   "keywords": "actinic african blanch bleeding cells chapter coagulate contact cotton curettage curette cycle cycles dermal destroy direct directions double electrodessication family followed freeze freeze-thaw gristle indicated keratosis lesion light limbs manual nodular orthogonal practice repeat residual seborrhoeic seconds selected sequential sharp single small source south spray superficial technique timed triple trunk tumor until verruca viral well-defined",
@@ -2371,7 +2371,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "(Source: South African Family Practice Manual, Chapter 042)",
+  "summary": "(Source: Family Practice Manual, Chapter 042)",
   "plates": [],
   "slug": "sheet-040-epistaxis-management-chemical-cautery",
   "keywords": "active adrenaline african along anaesthesia anterior antibiotic bilateral bleeding bridge cartilaginous cauterise cautery cavity centrally chapter chemical clots continuously cophenylcaine cotton critical danger decongestion evacuate examination expand expandable family feeding firmly first floor forward gently having hours hydrate illumination induces insert inspect kiesselbach leans leave lignocaine little lubricated manual merocel method minutes nasal necrosis never nitrate ointment packing patient perforation peripherally permanent persists pinches place pledget plexus portion practice prominent releasing saline seconds septal septum sides silver simultaneously soaked source south speculum sponge topical touch triage trotter under vessel vessels without",
@@ -2412,7 +2412,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "(Source: South African Family Practice Manual, Chapter 047 & Champions for Skin Integrity)",
+  "summary": "(Source: Family Practice Manual, Chapter 047 & Champions for Skin Integrity)",
   "plates": [],
   "slug": "sheet-041-chronic-venous-ulcer-compression-bandaging-protocols",
   "keywords": "absorb absorbable acute african ankle ankle-brachial applied applying arterial bandage before below champions chapter cohesive compression contraindicated cotton crepe crest determine disease doppler elastic exudate family figure-of-eight flexible gangrene graduating guidance index integrity ischemia layer light maintaining malleoli manual mixed orthopedic padding practice pressure preventing prominences providing reduced severe slippage smooth source south specialist spiral stretch strictly sub-bandage sustained therapeutic tibial total tuberosity ultrasound under venous",
@@ -2463,7 +2463,7 @@
   "kind": "sheet",
   "source": "Skin Surgery Master Handbook",
   "difficulty": null,
-  "summary": "(Source: South African Family Practice Manual, Chapter 096)",
+  "summary": "(Source: Family Practice Manual, Chapter 096)",
   "plates": [],
   "slug": "sheet-042-percutaneous-foreign-body-removal",
   "keywords": "african along anaesthesia apply avoid chapter clean digital directly exploration extending family fingers forceps foreign fragmenting glass grasp gravel high-frequency immunisation incision incisions items lighting local localization longitudinal manual metal mosquito never non-radiopaque objects penetrations plain plastic practice prophylaxis puncture radiography radiopaque removal rstls small source south splinter status tetanus thorns tourniquet traumatic ultrasound under verify visualize wound",
@@ -3111,7 +3111,7 @@
   "kind": "notes",
   "source": "Australian Family Practice drafts",
   "difficulty": null,
-  "summary": "CLINICAL & SURGICAL PROCEDURES  PAEDIATRICS  003 — Suprapubic bladder aspiration in infants Objective: obtain a reliable urine specimen directly from the bladder for culture.  Figure 003.1. Replacement simulated illustration, based on sour",
+  "summary": "CLINICAL & SURGICAL PROCEDURES PAEDIATRICS 003 — Suprapubic bladder aspiration in infants Objective: obtain a reliable urine specimen directly from the bladder for culture. Figure 003.1. Replacement simulated illustration, based on sour",
   "plates": [],
   "sourcePdf": {
    "file": "procedures_001-030_source_companion",
@@ -3229,7 +3229,7 @@
   "kind": "notes",
   "source": "Australian Family Practice drafts",
   "difficulty": null,
-  "summary": "Purpose  Emergency vascular access in a newborn when rapid peripheral access cannot be established. This is a trained neonatal clinician procedure.  Equipment and technique principles  Prepare a dedicated umbilical catheter, sterile field, ",
+  "summary": "Purpose Emergency vascular access in a newborn when rapid peripheral access cannot be established. This is a trained neonatal clinician procedure. Equipment and technique principles Prepare a dedicated umbilical catheter, sterile field, ",
   "plates": [],
   "sourcePdf": {
    "file": "procedures_001-030_source_companion",
@@ -3290,7 +3290,7 @@
   "kind": "notes",
   "source": "Australian Family Practice drafts",
   "difficulty": null,
-  "summary": "Lumbar puncture in adults Source-based notes  Printed pages 82–84. Diagnostic CSF sampling is used in suspected CNS infection and selected neurological conditions; therapeutic LP requires a defined indication.  Original Figures 20.1–20.2 —",
+  "summary": "Lumbar puncture in adults Source-based notes Printed pages 82–84. Diagnostic CSF sampling is used in suspected CNS infection and selected neurological conditions; therapeutic LP requires a defined indication. Original Figures 20.1–20.2 —",
   "plates": [],
   "sourcePdf": {
    "file": "procedures_001-030_source_companion",
@@ -3313,7 +3313,7 @@
   "kind": "notes",
   "source": "Australian Family Practice drafts",
   "difficulty": null,
-  "summary": "Diabetic foot examination Source-based notes  Printed page 85. Inspect footwear, skin, nails, interdigital spaces, callus, deformity and previous ulceration or amputation. Palpate temperature, oedema and pedal pulses; assess protective sen",
+  "summary": "Diabetic foot examination Source-based notes Printed page 85. Inspect footwear, skin, nails, interdigital spaces, callus, deformity and previous ulceration or amputation. Palpate temperature, oedema and pedal pulses; assess protective sen",
   "plates": [],
   "sourcePdf": {
    "file": "procedures_001-030_source_companion",
@@ -3336,7 +3336,7 @@
   "kind": "notes",
   "source": "Australian Family Practice drafts",
   "difficulty": null,
-  "summary": "Inhalers and spacers Core clinical skills - Demonstrate the actual prescribed device and ask the patient to repeat the technique.  - For a pressurised MDI: remove cap, check mouthpiece, shake if required, breathe out, seal lips, actuate onc",
+  "summary": "Inhalers and spacers Core clinical skills - Demonstrate the actual prescribed device and ask the patient to repeat the technique. - For a pressurised MDI: remove cap, check mouthpiece, shake if required, breathe out, seal lips, actuate onc",
   "plates": [],
   "sourcePdf": {
    "file": "procedures_001-030_source_companion",
@@ -3359,7 +3359,7 @@
   "kind": "notes",
   "source": "Australian Family Practice drafts",
   "difficulty": null,
-  "summary": "Office spirometry Core clinical skills - Measure FEV1, FVC and FEV1/FVC; inspect flow-volume and volume-time curves.  - Seat the patient upright, explain the manoeuvre, apply a nose clip and obtain a tight mouthpiece seal.  - Obtain maximal",
+  "summary": "Office spirometry Core clinical skills - Measure FEV1, FVC and FEV1/FVC; inspect flow-volume and volume-time curves. - Seat the patient upright, explain the manoeuvre, apply a nose clip and obtain a tight mouthpiece seal. - Obtain maximal",
   "plates": [],
   "sourcePdf": {
    "file": "procedures_001-030_source_companion",
@@ -3382,7 +3382,7 @@
   "kind": "notes",
   "source": "Australian Family Practice drafts",
   "difficulty": null,
-  "summary": "Peak expiratory flow Core clinical skills - Reset the marker, inhale fully, seal lips and blow as hard and fast as possible.  - Repeat three times and record the highest acceptable reading in L/min.  - Compare with the individual personal b",
+  "summary": "Peak expiratory flow Core clinical skills - Reset the marker, inhale fully, seal lips and blow as hard and fast as possible. - Repeat three times and record the highest acceptable reading in L/min. - Compare with the individual personal b",
   "plates": [],
   "sourcePdf": {
    "file": "procedures_001-030_source_companion",
@@ -3405,7 +3405,7 @@
   "kind": "notes",
   "source": "Australian Family Practice drafts",
   "difficulty": null,
-  "summary": "Chest radiograph interpretation Core clinical skills - Confirm identity, date, projection and clinical question; compare prior imaging.  - Assess rotation, inspiration and exposure before interpreting abnormalities.  - Review airway, bones ",
+  "summary": "Chest radiograph interpretation Core clinical skills - Confirm identity, date, projection and clinical question; compare prior imaging. - Assess rotation, inspiration and exposure before interpreting abnormalities. - Review airway, bones ",
   "plates": [],
   "sourcePdf": {
    "file": "procedures_001-030_source_companion",
@@ -3989,12 +3989,12 @@
   "hasChecklist": true
  },
  {
-  "code": "SAFPM 006",
+  "code": "FPM 006",
   "num": 6,
   "title": "Get intravenous access in a child",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Common sites are as follows:\n\n• Veins on the back of the hand or top of the foot.",
   "plates": [],
@@ -4004,12 +4004,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 007",
+  "code": "FPM 007",
   "num": 7,
   "title": "Establish an intraosseous infusion in a child",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You can give almost all parenteral fluids and drugs required in an emergency using this route.",
   "plates": [],
@@ -4019,12 +4019,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 010",
+  "code": "FPM 010",
   "num": 10,
   "title": "Do a skin test for tuberculosis in a child",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "There are several kinds of tuberculin skin tests, the most reliable of which is the Mantoux method.",
   "plates": [],
@@ -4034,12 +4034,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 011",
+  "code": "FPM 011",
   "num": 11,
   "title": "Assess and manage child abuse",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You, and every other professional, need to become an advocate for the child’s biopsychosocial wellbeing and future.",
   "plates": [],
@@ -4049,12 +4049,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 013",
+  "code": "FPM 013",
   "num": 13,
   "title": "Do a well newborn check",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You need to do an Apgar score on the baby at one, five and 10 minutes after birth.",
   "plates": [],
@@ -4064,12 +4064,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 015",
+  "code": "FPM 015",
   "num": 15,
   "title": "Resuscitate a newborn",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Hannes Steinberg\n\nResuscitation is a series of actions taken to establish normal breathing, heart rate, colour, tone and response in a baby with abnormal vital signs.",
   "plates": [],
@@ -4079,12 +4079,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 016",
+  "code": "FPM 016",
   "num": 16,
   "title": "Insert an umbilical vein catheter",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You need the following:\n\n• Clean examination gloves\n\n• Sterile gloves\n\n• A sterile umbilical catheter or ordinary gastric tube –  If the baby weighs less than 1,5 kg, use a 3,5 F catheter.",
   "plates": [],
@@ -4094,12 +4094,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 018",
+  "code": "FPM 018",
   "num": 18,
   "title": "Manage phototherapy",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Haroon Saloojee\n\nThe aim of phototherapy and exchange transfusion is to avoid kernicterus.",
   "plates": [],
@@ -4109,12 +4109,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 019",
+  "code": "FPM 019",
   "num": 19,
   "title": "Perform a brief, appropriate neurological examination",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Common neurological symptoms are headache, seizures, weakness and sensory disturbance.",
   "plates": [],
@@ -4124,12 +4124,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 021",
+  "code": "FPM 021",
   "num": 21,
   "title": "Examine the feet of patients with diabetes",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Palpation On palpating the patient’s feet, check the following:\n\n• Warm feet may be due to infection, increased blood flow from sympathetic denervation or acute Charcot foot.",
   "plates": [],
@@ -4139,12 +4139,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 022",
+  "code": "FPM 022",
   "num": 22,
   "title": "Record an electrocardiogram",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "In this way, you minimise the potential artefacts of muscle tremor.",
   "plates": [],
@@ -4154,12 +4154,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 024",
+  "code": "FPM 024",
   "num": 24,
   "title": "Do an exercise electrocardiogram test",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You can also find it useful for assessing effort tolerance and prognosis.",
   "plates": [],
@@ -4169,12 +4169,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 029",
+  "code": "FPM 029",
   "num": 29,
   "title": "Do a pleural tap",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You would perform a pleural tap to obtain pleural fluid for diagnostic purposes, and occasionally to relieve the patient’s symptoms when there is a massive pleural effusion.",
   "plates": [],
@@ -4184,12 +4184,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 031",
+  "code": "FPM 031",
   "num": 31,
   "title": "Nebulise a patient",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Home-based nebulisers Generally, nebulisers are over-prescribed.",
   "plates": [],
@@ -4199,12 +4199,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 032",
+  "code": "FPM 032",
   "num": 32,
   "title": "Take blood samples in adults",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Health workers undertaking phlebotomy need to be trained in procedures specific to the type of specimen they collect.",
   "plates": [],
@@ -4214,12 +4214,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 034",
+  "code": "FPM 034",
   "num": 34,
   "title": "Examine the eye",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Of the various tests and methods of eye examination, the measurement of visual acuity, pupillary reflexes and ophthalmoscopy are the most important.",
   "plates": [],
@@ -4229,12 +4229,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 035",
+  "code": "FPM 035",
   "num": 35,
   "title": "Treat the eye",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "A basic knowledge of the following simple procedures will be invaluable.",
   "plates": [],
@@ -4244,12 +4244,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 038",
+  "code": "FPM 038",
   "num": 38,
   "title": "Examine and treat the ear",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "External ear When examining the external ear, you need to observe the size, shape and position of the pinna.",
   "plates": [],
@@ -4259,12 +4259,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 071",
+  "code": "FPM 071",
   "num": 71,
   "title": "Do a manual vacuum aspiration",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "When performing MVA on the awake patient, you need to provide emotional support and encouragement.",
   "plates": [],
@@ -4274,12 +4274,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 072",
+  "code": "FPM 072",
   "num": 72,
   "title": "Do a laparotomy for ectopic pregnancy",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "However, laparotomy is still the preferred technique in cases of ruptured ectopic pregnancy where the patient is haemodynamically unstable.",
   "plates": [],
@@ -4289,12 +4289,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 073",
+  "code": "FPM 073",
   "num": 73,
   "title": "Do culdocentesis",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Claire van Deventer & Mustapha Makinde\n\nCuldocentesis used to be performed for diagnosing fluid in the pouch of Douglas.",
   "plates": [],
@@ -4304,12 +4304,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 074",
+  "code": "FPM 074",
   "num": 74,
   "title": "Treat a Bartholin’s cyst or abscess",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Bartholin’s cyst or abscess\n\nBartholin’s glands are located at the base of the labia minora, with the ducts that drain the glands opening on the mucosa near the entrance to the vagina.",
   "plates": [],
@@ -4319,12 +4319,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 075",
+  "code": "FPM 075",
   "num": 75,
   "title": "Do an endometrial biopsy",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You would use it in conjunction with transvaginal ultrasound measurement of endometrial thickness.",
   "plates": [],
@@ -4334,12 +4334,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 076",
+  "code": "FPM 076",
   "num": 76,
   "title": "Do a paracervical block",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You would perform this procedure to anaesthetise the cervix when it needs to be dilated for an outpatient procedure such as TOP or an endometrial biopsy.",
   "plates": [],
@@ -4349,12 +4349,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 077",
+  "code": "FPM 077",
   "num": 77,
   "title": "Take care of a sexually assaulted woman",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Triage and resuscitation Measure the patient’s vital signs and assess her for medical emergencies to ensure prompt treatment.",
   "plates": [],
@@ -4364,12 +4364,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 078",
+  "code": "FPM 078",
   "num": 78,
   "title": "Intubate a patient and manage the airway",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "This situation may be caused by trauma such as bilateral jaw fractures, laryngeal fractures, severe bleeding, haematoma or swelling of the upper airway.",
   "plates": [],
@@ -4379,12 +4379,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 079",
+  "code": "FPM 079",
   "num": 79,
   "title": "Do a cricothyroidotomy",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "This situation may be caused by trauma such as bilateral jaw fractures, laryngeal fractures, severe bleeding, haematoma or swelling of the upper airway.",
   "plates": [
@@ -4396,12 +4396,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 080",
+  "code": "FPM 080",
   "num": 80,
   "title": "Insert an intercostal drain",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "This is usually the nipple level, or fifth intercostal\n\nspace, just anterior to the midaxillary line on the affected side (Advanced trauma life support (ATLS) student course manual, 2004).",
   "plates": [],
@@ -4411,12 +4411,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 081",
+  "code": "FPM 081",
   "num": 81,
   "title": "Relieve a tension pneumothorax",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "More air is trapped with every inspiratory breath and the negative pleural pressure becomes increasingly positive.",
   "plates": [],
@@ -4426,12 +4426,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 082",
+  "code": "FPM 082",
   "num": 82,
   "title": "Insert a peripheral line",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "To insert a peripheral line, you need to follow this procedure:\n\n• Select an appropriate site.",
   "plates": [],
@@ -4441,12 +4441,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 083",
+  "code": "FPM 083",
   "num": 83,
   "title": "Relieve a cardiac tamponade",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Pending drainage, you can take appropriate resuscitative measures such as intubation, intravascular fluid expansion, blood pressure support and so on.",
   "plates": [],
@@ -4456,12 +4456,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 084",
+  "code": "FPM 084",
   "num": 84,
   "title": "Do a primary survey",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Dries Engelbrecht &\n\nWhen you follow this procedure, you follow a step-by-step C-ABCDE process.",
   "plates": [],
@@ -4471,12 +4471,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 085",
+  "code": "FPM 085",
   "num": 85,
   "title": "Do a secondary survey",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "History You can obtain your patient’s history from your patient, ideally, or from his family and/or paramedics.",
   "plates": [],
@@ -4486,12 +4486,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 086",
+  "code": "FPM 086",
   "num": 86,
   "title": "Insert a nasogastric tube",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You would insert a nasogastric (NG) tube in patients requiring stomach decompression, feeding and to facilitate clinical diagnosis.",
   "plates": [],
@@ -4501,12 +4501,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 087",
+  "code": "FPM 087",
   "num": 87,
   "title": "Give a blood transfusion",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "All blood products carry a risk of adverse effects, ranging from sensitisation (to donor cells or proteins) to transmission of disease, including HIV infection.",
   "plates": [],
@@ -4516,12 +4516,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 088",
+  "code": "FPM 088",
   "num": 88,
   "title": "Measure the Glasgow Coma Scale",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Glasgow Coma Scale\n\nA coma is a state in which the patient is unrousable and unresponsive.",
   "plates": [],
@@ -4531,12 +4531,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 089",
+  "code": "FPM 089",
   "num": 89,
   "title": "Insert a central venous line",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You need to reach the superior vena cava percutaneously via the cephalic, subclavian, internal or external jugular vein.",
   "plates": [],
@@ -4546,12 +4546,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 098",
+  "code": "FPM 098",
   "num": 98,
   "title": "Establish an intraosseous infusion in an adult",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "In a shocked patient, after trying three times or for two minutes, consider inserting an intraosseous (IO) cannula as a temporising measure to gain intravenous access and expand intravascular volume.",
   "plates": [],
@@ -4561,12 +4561,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 099",
+  "code": "FPM 099",
   "num": 99,
   "title": "Cleanse and irrigate wounds",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "This process might be time consuming but it is essential to remove all contaminants and devitalised tissue before closure.",
   "plates": [],
@@ -4576,12 +4576,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 100",
+  "code": "FPM 100",
   "num": 100,
   "title": "Do a rapid musculoskeletal screening examination",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You can then focus\n\non any abnormalities that you picked up during this initial screening.",
   "plates": [],
@@ -4591,12 +4591,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 101",
+  "code": "FPM 101",
   "num": 101,
   "title": "Examine for and inject a painful shoulder",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "If your patient is able to do this without experiencing pain, there is no shoulder disease and the pain is referred – most commonly from the neck, rarely but possibly from the diaphragm.",
   "plates": [],
@@ -4606,12 +4606,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 102",
+  "code": "FPM 102",
   "num": 102,
   "title": "Examine for and inject tennis elbow and golfer’s elbow",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "The patient complains of elbow pain that is aggravated, for example, when he opens a door, wrings out washing, drives a car or does gardening.",
   "plates": [],
@@ -4621,12 +4621,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 103",
+  "code": "FPM 103",
   "num": 103,
   "title": "Examine for and inject De Quervain’s tenosynovitis",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "De Quervain’s tenosynovitis Mosedi Namane\n\nor physiotherapy), you can inject a steroid into the tendon sheath.",
   "plates": [],
@@ -4636,12 +4636,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 104",
+  "code": "FPM 104",
   "num": 104,
   "title": "Examine for and inject carpal tunnel syndrome",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "The symptoms are usually worse at night, and pain can be referred up the arm.",
   "plates": [],
@@ -4651,12 +4651,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 105",
+  "code": "FPM 105",
   "num": 105,
   "title": "Examine and assess low back pain",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "As a family physician, you may develop a false sense of security and miss serious pathology or waste time and resources in over-assessing the majority of patients.",
   "plates": [],
@@ -4666,12 +4666,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 106",
+  "code": "FPM 106",
   "num": 106,
   "title": "Measure shortening of the legs",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "The shortening may be caused by pathology affecting the femur or tibia (e.g.",
   "plates": [],
@@ -4681,12 +4681,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 107",
+  "code": "FPM 107",
   "num": 107,
   "title": "Diagnose and inject trochanteric bursitis",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Your patient complains of pain over the lateral aspect of the hip extending down the thigh.",
   "plates": [],
@@ -4696,12 +4696,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 108",
+  "code": "FPM 108",
   "num": 108,
   "title": "Examine, aspirate and inject an inflamed knee",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "You can also demonstrate fluid in the joint by doing a patella tap or by milking fluid from one side of the joint to the other.",
   "plates": [],
@@ -4711,12 +4711,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 109",
+  "code": "FPM 109",
   "num": 109,
   "title": "Assess an injured ankle",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Dawie van Velden\n\nLigament injuries of the ankle are the most common of all sports injuries that we see in general practice.",
   "plates": [],
@@ -4726,12 +4726,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 111",
+  "code": "FPM 111",
   "num": 111,
   "title": "Apply plaster casts and splints",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Casts are the basis of fracture management and provide superior immobilisation, but are more prone to complications.",
   "plates": [],
@@ -4741,12 +4741,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 112",
+  "code": "FPM 112",
   "num": 112,
   "title": "Apply traction",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Paul Kapp\n\nTraction may be used for the alignment and reduction of fractures, especially in children.",
   "plates": [],
@@ -4756,12 +4756,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 113",
+  "code": "FPM 113",
   "num": 113,
   "title": "Do closed reduction of common limb fractures",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Metacarpal neck fractures Exclude any lacerations, as they may be highly contaminated and require antibiotics.",
   "plates": [],
@@ -4771,12 +4771,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 114",
+  "code": "FPM 114",
   "num": 114,
   "title": "Reduce dislocations of the shoulder, elbow and hip",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Usually this results from a fall on an outstretched arm and may be accompanied by additional injuries.",
   "plates": [],
@@ -4786,12 +4786,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 115",
+  "code": "FPM 115",
   "num": 115,
   "title": "Aspirate or excise ganglia",
   "section": "orthopaedics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Most commonly they are found on the dorsal wrist and fingers, although they may also be seen on the volar wrist, the knee, foot, ankle and elbow.",
   "plates": [],
@@ -4801,12 +4801,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 116",
+  "code": "FPM 116",
   "num": 116,
   "title": "Do a vasectomy",
   "section": "surgery-gp",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "It can take up to eight weeks for the patient to become completely sterile.",
   "plates": [],
@@ -4816,12 +4816,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 117",
+  "code": "FPM 117",
   "num": 117,
   "title": "Do a circumcision",
   "section": "surgery-gp",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "However, circumcised men must continue to use condoms during intercourse.",
   "plates": [],
@@ -4831,12 +4831,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 118",
+  "code": "FPM 118",
   "num": 118,
   "title": "Manage haemorrhoids and perianal haematomas",
   "section": "surgery-gp",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "It can be extremely painful at first, but it frequently settles and shrinks to a small skin tag.",
   "plates": [],
@@ -4846,12 +4846,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 121",
+  "code": "FPM 121",
   "num": 121,
   "title": "Do fine-needle aspiration biopsy, a core needle biopsy and excision biopsy",
   "section": "surgery-gp",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "This is appropriate for superficial masses, such as tender breast nodules (which may be cystic) and lymph nodes, when excision biopsy is not appropriate.",
   "plates": [],
@@ -4861,12 +4861,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 122",
+  "code": "FPM 122",
   "num": 122,
   "title": "Insert a urinary catheter",
   "section": "surgery-gp",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Any bleeding from the urethra after trauma may be a sign of urethral disruption.",
   "plates": [],
@@ -4876,12 +4876,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 123",
+  "code": "FPM 123",
   "num": 123,
   "title": "Do proctoscopy and sigmoidoscopy",
   "section": "surgery-gp",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "The advantage of proctoscopy is that it enables you to view the whole of the anal canal and biopsy any lesions that you felt during the rectal examination.",
   "plates": [],
@@ -4891,12 +4891,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 124",
+  "code": "FPM 124",
   "num": 124,
   "title": "Reduce a paraphimosis",
   "section": "surgery-gp",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "The patient’s penile foreskin is retracted, swollen and painful.",
   "plates": [],
@@ -4906,12 +4906,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 125",
+  "code": "FPM 125",
   "num": 125,
   "title": "Perform a ring block of the penis",
   "section": "surgery-gp",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Infiltration of these nerves at the base of the penis usually leads to complete anaesthesia.",
   "plates": [],
@@ -4921,12 +4921,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 126",
+  "code": "FPM 126",
   "num": 126,
   "title": "Debride a wound",
   "section": "surgery-gp",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Mergan Naidoo\n\nDebridement is a process by which necrotic (devitalised) tissue or foreign bodies are removed from and around a wound to expose healthy tissue.",
   "plates": [],
@@ -4936,12 +4936,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 128",
+  "code": "FPM 128",
   "num": 128,
   "title": "Drain or remove a hydrocoele",
   "section": "surgery-gp",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "The condition is caused by inflammation of the epididymis or testes or by lymphatic or venous obstruction in the spermatic cord.",
   "plates": [],
@@ -4951,12 +4951,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 130",
+  "code": "FPM 130",
   "num": 130,
   "title": "Administer oxygen",
   "section": "anaesthetics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Yet the overzealous use of this drug should be limited to the prevention and correction of hypoxia.",
   "plates": [],
@@ -4966,12 +4966,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 131",
+  "code": "FPM 131",
   "num": 131,
   "title": "Check the anaesthetic machine",
   "section": "anaesthetics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Familiarise yourself with the machine you have to use, and perform the following check before each operating session (see Figures 131.1 to 131.4).",
   "plates": [],
@@ -4981,12 +4981,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 132",
+  "code": "FPM 132",
   "num": 132,
   "title": "Administer general anaesthesia",
   "section": "anaesthetics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "All other drugs are prepared as needed for each individual case.",
   "plates": [],
@@ -4996,12 +4996,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 133",
+  "code": "FPM 133",
   "num": 133,
   "title": "Do inhalational induction",
   "section": "anaesthetics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Inhalational induction is more commonly used in children, but sometimes in adults.",
   "plates": [],
@@ -5011,12 +5011,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 136",
+  "code": "FPM 136",
   "num": 136,
   "title": "Administer and reverse muscle relaxants",
   "section": "anaesthetics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "All the other relaxants fall under this category, which means that they compete with acetylcholine for the same receptor.",
   "plates": [],
@@ -5026,12 +5026,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 138",
+  "code": "FPM 138",
   "num": 138,
   "title": "Administer a spinal anaesthetic",
   "section": "anaesthetics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Aspirin is not contraindicated (Allman & Wilson, 2011: 1059, 1060).",
   "plates": [],
@@ -5041,12 +5041,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 139",
+  "code": "FPM 139",
   "num": 139,
   "title": "Administer procedural sedation and analgesia",
   "section": "anaesthetics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "If the depth of sedation results in the patient not responding to verbal commands/light touch, then the standard of care required is that of general anaesthesia.",
   "plates": [],
@@ -5056,12 +5056,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 140",
+  "code": "FPM 140",
   "num": 140,
   "title": "Decontaminate anaesthetic equipment",
   "section": "anaesthetics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "Where appropriate, single-use disposable equipment will remove the difficulties of reuse and decontamination procedures.",
   "plates": [],
@@ -5116,14 +5116,14 @@
   "source": "Skin Surgery Master Handbook"
  },
  {
-  "code": "SAFPM 003",
+  "code": "FPM 003",
   "num": 3,
   "title": "Do childhood immunisation",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
-  "summary": "3 How to do childhood immunisation Haroon Saloojee & Ian Couper The Expanded Program on Immunization (EPI) of the WHO began in 1974. The South African Departmen",
+  "summary": "3 How to do childhood immunisation Haroon Saloojee & Ian Couper The Expanded Program on Immunization (EPI) of the WHO began in 1974. The Departmen",
   "plates": [],
   "slug": "safpm-003-do-childhood-immunisation",
   "keywords": "about above acellular acting adequate adherence administer administered administering administration adopted adverse afford africa african after against allcause allergy allow alternative although always amounts annual antibiotics antibody antigens antiseptic apart approximately arterial aspect aspirate associated asthma attenuated available avoiding bacillus based basis because before began being below between birth birthday bivalent blood booster bovis breastfed buttock called calmette campaigns cancer",
@@ -5131,12 +5131,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 004",
+  "code": "FPM 004",
   "num": 4,
   "title": "Administer an intramuscular injection to a child",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "4 How to administer an intramuscular injection to a child Haroon Saloojee & Ian Couper General principles",
   "plates": [],
@@ -5146,12 +5146,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 005",
+  "code": "FPM 005",
   "num": 5,
   "title": "Do a suprapubic bladder aspiration in an infant",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "5 How to do a suprapubic bladder aspiration in an infant Haroon Saloojee & Ian Couper It is not recommended that you insert a urethral catheter in an infant to ",
   "plates": [],
@@ -5161,12 +5161,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 008",
+  "code": "FPM 008",
   "num": 8,
   "title": "Perform a lumbar puncture in a child",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "8 How to perform a lumbar puncture in a child Haroon Saloojee & Ian Couper A lumbar puncture (LP) is an important part of the complete work-up of an infant or c",
   "plates": [],
@@ -5176,12 +5176,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 017",
+  "code": "FPM 017",
   "num": 17,
   "title": "Establish kangaroo mother care for preterm infants",
   "section": "paediatrics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "17 How to establish kangaroo mother care for preterm infants Haroon Saloojee & Ian Couper Kangaroo mother care (KMC) consists of three main components: skin-to-",
   "plates": [],
@@ -5191,12 +5191,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 020",
+  "code": "FPM 020",
   "num": 20,
   "title": "Perform a lumbar puncture in an adult @@ 82 Chapter 21 How to examine the feet of patients with diabetes",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "21 How to examine the feet of patients with diabetes B o b M a sh You need to examine annually the feet of all type II diabetics and of patients who have had In",
   "plates": [],
@@ -5206,12 +5206,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 025",
+  "code": "FPM 025",
   "num": 25,
   "title": "Use inhalers and spacers",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "25 How to use inhalers and spacers B o b M a sh To manage asthma and chronic obstructive pulmonary disease (COPD), the patient must adequately adhere to your pr",
   "plates": [],
@@ -5221,12 +5221,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 026",
+  "code": "FPM 026",
   "num": 26,
   "title": "Do office spirometry",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "26 How to do office spirometry S a v i ll e F u r m a n The peak-flow meter is a useful office tool in the assessment of respiratory disease. The patient can al",
   "plates": [],
@@ -5236,12 +5236,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 027",
+  "code": "FPM 027",
   "num": 27,
   "title": "Use a peak expiratory flow meter",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "27 How to use a peak expiratory flow meter B o b M a sh The peak expiratory flow (PEF) meter is an important tool in your diagnosis and assessment of asthmatic ",
   "plates": [],
@@ -5251,12 +5251,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 030",
+  "code": "FPM 030",
   "num": 30,
   "title": "Do a pleural biopsy",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "30 How to do a pleural biopsy A n d r e w R o ss & C y r i l N a i d o o",
   "plates": [],
@@ -5266,14 +5266,14 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 033",
+  "code": "FPM 033",
   "num": 33,
   "title": "Give an injection",
   "section": "adult",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
-  "summary": "33 How to give an injection George Rupesinghe General recommendations that apply to all injections are as follows:  - Prepare the injection out of sight, partic",
+  "summary": "33 How to give an injection George Rupesinghe General recommendations that apply to all injections are as follows: - Prepare the injection out of sight, partic",
   "plates": [],
   "slug": "safpm-033-give-an-injection",
   "keywords": "abdomen abdominal about above absorption access accidentally according accordingly acromial acromion acuity administered administrations adult affect after alcohol allergy allow allows aloud always angle another anterior apply areas artery aspect attached avoid axilla axillary beads because before below between bevel blood brachial bright buttock cachectic cannot centre chapter chart check chest child children circular clavicle clean closer coded colour common",
@@ -5281,12 +5281,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 036",
+  "code": "FPM 036",
   "num": 36,
   "title": "Remove a foreign body from the nose",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "36 How to remove a foreign body from the nose Pat r i c k K e n n y Children tend to insert things into their noses. The foreign bodies (FBs) may become infecte",
   "plates": [],
@@ -5296,12 +5296,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 037",
+  "code": "FPM 037",
   "num": 37,
   "title": "Remove a foreign body from the ear canal",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "37 How to remove a foreign body from the ear canal Pat r i c k K e n n y Children tend to insert foreign bodies (FBs) into their ears. As with removing FBs from",
   "plates": [],
@@ -5311,12 +5311,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 039",
+  "code": "FPM 039",
   "num": 39,
   "title": "Examine the mouth and throat",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "39 How to examine the mouth and throat Pat r i c k K e n n y We will first explore the manner in which you should examine your patient’s mouth and throat. Ask y",
   "plates": [],
@@ -5326,12 +5326,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 040",
+  "code": "FPM 040",
   "num": 40,
   "title": "Do a tonsillectomy",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "40 How to do a tonsillectomy Pat r i c k K e n n y Tonsillectomy is performed under general anaesthesia. Adults are usually intubated with a nasotracheal tube, ",
   "plates": [],
@@ -5341,12 +5341,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 041",
+  "code": "FPM 041",
   "num": 41,
   "title": "Drain a peritonsillar abscess or quinsy",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "41 How to drain a peritonsillar abscess or quinsy Pat r i c k K e n n y You can drain a peritonsillar abscess in primary care, but you should refer the followin",
   "plates": [],
@@ -5356,12 +5356,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 042",
+  "code": "FPM 042",
   "num": 42,
   "title": "Manage epistaxis, or a nose bleed",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "42 How to manage epistaxis, or a nose bleed Pat r i c k K e n n y Administration of first aid Professional medical treatment It is not always necessary to seek ",
   "plates": [],
@@ -5371,12 +5371,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 043",
+  "code": "FPM 043",
   "num": 43,
   "title": "Evaluate nasal trauma",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "43 How to evaluate nasal trauma Pat r i c k K e n n y sal skeleton is cartilaginous, the main components of which are the septal, lateral nasal and major alar c",
   "plates": [],
@@ -5386,12 +5386,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 044",
+  "code": "FPM 044",
   "num": 44,
   "title": "Conduct skin prick testing",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "44 How to conduct skin prick testing D e r e k H e ll e n b e r g Skin prick testing (SPT) is an inexpensive, quick and accurate way of identifying the causativ",
   "plates": [],
@@ -5401,12 +5401,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 045",
+  "code": "FPM 045",
   "num": 45,
   "title": "Do a skin biopsy, cryotherapy and electrotherapy @@ 172 Chapter 46 How to excise a sebaceous cyst",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "46 How to excise a sebaceous cyst B o b M a sh Sebaceous cysts are caused by blockage of a sebaceous gland and collection of sebum. They are connected by the bl",
   "plates": [],
@@ -5416,12 +5416,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 046",
+  "code": "FPM 046",
   "num": 46,
   "title": "Excise a sebaceous cyst",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "46 How to excise a sebaceous cyst B o b M a sh Sebaceous cysts are caused by blockage of a sebaceous gland and collection of sebum. They are connected by the bl",
   "plates": [],
@@ -5431,12 +5431,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 047",
+  "code": "FPM 047",
   "num": 47,
   "title": "Apply a compression bandage for chronic venous ulcers",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "47 How to apply a compression bandage for chronic venous ulcers Francois Coetzee Chronic venous ulcers usually occur on the patient’s lower leg above the ankle.",
   "plates": [],
@@ -5446,12 +5446,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 048",
+  "code": "FPM 048",
   "num": 48,
   "title": "Remove an ingrowing toenail",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "48 How to remove an ingrowing toenail B o b M a sh If conservative methods (such as bathing the toe in antiseptic solutions and changing to more spacious footwe",
   "plates": [],
@@ -5461,12 +5461,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 049",
+  "code": "FPM 049",
   "num": 49,
   "title": "Treat warts",
   "section": "eye-ent",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "49 How to treat warts D e r e k H e ll e n b e r g & W i ll i e V i ss e r For asymptomatic warts, there is no treatment necessary other than for cosmetic reaso",
   "plates": [],
@@ -5476,12 +5476,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 056",
+  "code": "FPM 056",
   "num": 56,
   "title": "Do a single screening ultrasound in pregnancy",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "56 How to do a single screening ultrasound in pregnancy Hannes Steinberg In a normal pregnancy, it is still recommended that the woman has one ultrasound examin",
   "plates": [],
@@ -5491,12 +5491,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 060",
+  "code": "FPM 060",
   "num": 60,
   "title": "Conduct a normal vaginal delivery",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "60 How to conduct a normal vaginal delivery J u l i a Bl i t z",
   "plates": [],
@@ -5506,12 +5506,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 061",
+  "code": "FPM 061",
   "num": 61,
   "title": "Conduct an assisted vaginal delivery",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "61 How to conduct an assisted vaginal delivery Hannes Steinberg You would perform an assisted delivery during the second stage of labour to expedite the deliver",
   "plates": [],
@@ -5521,12 +5521,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 062",
+  "code": "FPM 062",
   "num": 62,
   "title": "Do a Caesarean section",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "62 How to do a Caesarean section J u l i a Bl i t z When deciding whether or not to perform a Caesarean section, you must consider the indications for operative",
   "plates": [],
@@ -5536,12 +5536,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 064",
+  "code": "FPM 064",
   "num": 64,
   "title": "Repair a third-degree tear",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "64 How to repair a third-degree tear J u l i a Bl i t z A third-degree tear extends through the anal sphincter, but the rectal mucosa is intact. You should perf",
   "plates": [],
@@ -5551,12 +5551,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 066",
+  "code": "FPM 066",
   "num": 66,
   "title": "Do cervical cancer screening",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "66 How to do cervical cancer screening Claire van Deve nter & Mustapha Makinde The Papanicolaou smear, or “Pap” smear, is the most common method of screening fo",
   "plates": [],
@@ -5566,12 +5566,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 068",
+  "code": "FPM 068",
   "num": 68,
   "title": "Do a mini-laparotomy tubal ligation",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "68 How to do a minilaparotomy tubal ligation Claire van Deve nter & Mustapha Makinde You would perform a sub-umbilical mini-laparotomy in immediately postpartum",
   "plates": [],
@@ -5581,12 +5581,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 069",
+  "code": "FPM 069",
   "num": 69,
   "title": "Do a laparoscopic tubal ligation",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "69 How to do a laparoscopic tubal ligation Claire van Deventer & Mustapha Makinde Laparoscopy is the preferred route for interval tubal ligation. You must under",
   "plates": [],
@@ -5596,12 +5596,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 070",
+  "code": "FPM 070",
   "num": 70,
   "title": "Do a medical termination of pregnancy",
   "section": "obgyn",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "70 How to do a medical termination of pregnancy M u s t a p h a M a k i n d e & W e r n e r V i lj o e n Termination of pregnancy is commonly known as “TOP”. Kn",
   "plates": [],
@@ -5611,12 +5611,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 096",
+  "code": "FPM 096",
   "num": 96,
   "title": "Remove percutaneous foreign bodies",
   "section": "emergency",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "96 How to remove percutaneous foreign bodies a n i ta g r o e n e wa l d An object that penetrates the skin and stays behind in the subcutaneous tissue is a for",
   "plates": [],
@@ -5626,12 +5626,12 @@
   "hasChecklist": false
  },
  {
-  "code": "SAFPM 137",
+  "code": "FPM 137",
   "num": 137,
   "title": "Administer regional anaesthesia and local blocks",
   "section": "anaesthetics",
   "kind": "source",
-  "source": "South African Family Practice Manual",
+  "source": "Family Practice Manual",
   "difficulty": null,
   "summary": "137 How to administer regional anaesthesia and local blocks V a n e ss a L o m a s The block of a nerve with local anaesthetic agents can provide sufficient ana",
   "plates": [],

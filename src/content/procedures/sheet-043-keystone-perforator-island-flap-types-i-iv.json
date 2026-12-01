@@ -1,1 +1,17 @@
-{"sections": [{"heading": "Flap Classification", "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Fasciocutaneous / perforator island advancement |\n| **Difficulty** | Advanced to Expert |\n| **Blood supply** | Musculocutaneous and fasciocutaneous perforators |\n| **Movement** | Lateral translation / advancement into elliptical defect |\n| **Final scar** | Curvilinear trapezoidal / keystone configuration |\n| **Primary objective** | High-tension defect closure on limbs and trunk without skin grafting |\n\n```\nSURGICAL GEOMETRY (BEHAN KEYSTONE DESIGN):\n       Defect (Elliptical)          Keystone Flap (Curvilinear Trapezoid)\n              (  )                     +-----------------------+\n             ( (X))                    |                       |\n              (  )                     |     Keystone Flap     |\n              ====                     |                       |\n                                       +-----------------------+\n                                        Outer Deep Fascial Arc\n```"}, {"heading": "Principle (Felix Behan Design)", "md": "The Keystone flap is an arch-shaped curvilinear trapezoid designed adjacent to an elliptical defect, mirroring the defect's dimensions. It relies on underlying randomly located fasciocutaneous perforators."}, {"heading": "Keystone Sub-types:", "md": "- **Type I:** Standard advancement without dividing deep deep fascia (simple skin incision).\n- **Type II:** Division of the deep investing fascia along the outer curvilinear border (Type IIA: without skin graft; Type IIB: with secondary defect grafted).\n- **Type III:** Two opposing keystone flaps designed on opposite sides of a large defect.\n- **Type IV:** Rotational or subfascial keystone island with extensive undermining.\n\n---"}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Flap Classification",
+   "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Fasciocutaneous / perforator island advancement |\n| **Difficulty** | Advanced to Expert |\n| **Blood supply** | Musculocutaneous and fasciocutaneous perforators |\n| **Movement** | Lateral translation / advancement into elliptical defect |\n| **Final scar** | Curvilinear trapezoidal / keystone configuration |\n| **Primary objective** | High-tension defect closure on limbs and trunk without skin grafting |\n\n```\nSURGICAL GEOMETRY (BEHAN KEYSTONE DESIGN):\n Defect (Elliptical) Keystone Flap (Curvilinear Trapezoid)\n ( ) +-----------------------+\n ( (X)) | |\n ( ) | Keystone Flap |\n ==== | |\n +-----------------------+\n Outer Deep Fascial Arc\n```"
+  },
+  {
+   "heading": "Principle (Felix Behan Design)",
+   "md": "The Keystone flap is an arch-shaped curvilinear trapezoid designed adjacent to an elliptical defect, mirroring the defect's dimensions. It relies on underlying randomly located fasciocutaneous perforators."
+  },
+  {
+   "heading": "Keystone Sub-types:",
+   "md": "- **Type I:** Standard advancement without dividing deep deep fascia (simple skin incision).\n- **Type II:** Division of the deep investing fascia along the outer curvilinear border (Type IIA: without skin graft; Type IIB: with secondary defect grafted).\n- **Type III:** Two opposing keystone flaps designed on opposite sides of a large defect.\n- **Type IV:** Rotational or subfascial keystone island with extensive undermining.\n\n---"
+  }
+ ],
+ "checklist": []
+}

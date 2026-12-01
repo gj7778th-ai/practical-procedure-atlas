@@ -2,7 +2,7 @@
  "sections": [
   {
    "heading": "About this procedure",
-   "md": "Source chapter 131 of the **South African Family Practice Manual** (3rd ed, 2015), book p429.\n\n> Historical South African guidance. Do not treat as current Australian practice; check local protocols, drug doses and equipment before use. Text auto-extracted: figures and tables are not included.\n\n> **Training warning:** Do not carry out surgical or invasive procedures beneath the skin without appropriate training and supervision by an experienced practitioner."
+   "md": "Source chapter 131 of the **Family Practice Manual** (3rd ed, 2015), book p429.\n\n> Historical source guidance. Do not treat as current Australian practice; check local protocols, drug doses and equipment before use. Text auto-extracted: figures and tables are not included.\n\n> **Training warning:** Do not carry out surgical or invasive procedures beneath the skin without appropriate training and supervision by an experienced practitioner."
   },
   {
    "heading": "Overview",
@@ -11,10 +11,6 @@
   {
    "heading": "Preparation",
    "md": "The anaesthetist prepares for a surgical list by checking all equipment (anaesthetic machine and gas supply, monitors, suction, airway trolley and defibrillator) (see Chapter 131) and preparing the emergency drugs (adrenalin in a 1:10 ​ 000 solution, atropine 1 mg, phenylephrine in a 50 µg/ml solution, suxamethonium 100 mg and an induction agent such as propofol). All other drugs are prepared as needed for each individual case. anaesthesia On entering the operating theatre, the patient’s identity is checked, as is the site and nature of the intended surgery. The patient is assisted onto the operating table and attached to monitoring equipment. Monitoring begins before induction of anaesthesia and continues until the patient has fully recovered from the anaesthetic. Monitoring The type of monitoring required depends on the patient (ASA classification) and on the"
-  },
-  {
-   "heading": "Check for Australian practice",
-   "md": "> **Check these sentences against current Australian guidance (eTG, AMH, RACGP) before use.**\n\n- *South African-specific:* Airway and ancillary equipment (Y): • Different sizes of facemasks, oropharyngeal airways, laryngoscopes, endotracheal tubes (including cuff function), laryngeal masks, intubation aids and difficult airway trolley."
   }
  ],
  "checklist": []

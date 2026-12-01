@@ -1,1 +1,17 @@
-{"sections": [{"heading": "Overview", "md": "*(Source: South African Family Practice Manual, Chapter 047 & Champions for Skin Integrity)*"}, {"heading": "Mandatory Pre-assessment: ABPI", "md": "- Before applying any therapeutic compression, determine the **Ankle-Brachial Pressure Index (ABPI)** via Doppler ultrasound.\n  - **ABPI ≥ 0.8:** Safe for full therapeutic high compression (35–40 mmHg at the ankle).\n  - **ABPI 0.5 to 0.8:** Mixed arterial/venous disease; use reduced compression (18–25 mmHg) under specialist guidance.\n  - **ABPI < 0.5:** Severe arterial disease; **COMPRESSION IS STRICTLY CONTRAINDICATED** (risk of acute limb ischemia and gangrene)."}, {"heading": "Four-Layer Bandage System", "md": "1. **Layer 1 (Sub-bandage Padding):** Absorbable orthopedic wool applied in a spiral from toes to below the tibial tuberosity, padding bony prominences (malleoli, tibial crest).\n2. **Layer 2 (Cotton Crepe Bandage):** Applied in a spiral to smooth down padding and absorb exudate.\n3. **Layer 3 (Light Compression Elastic Bandage):** Applied in a figure-of-eight at 50% stretch, providing 18 mmHg pressure.\n4. **Layer 4 (Cohesive Flexible Bandage):** Applied in a spiral at 50% stretch, maintaining pressure and preventing slippage (total sustained pressure ~40 mmHg at ankle, graduating down to 18 mmHg below knee)."}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "*(Source: Family Practice Manual, Chapter 047 & Champions for Skin Integrity)*"
+  },
+  {
+   "heading": "Mandatory Pre-assessment: ABPI",
+   "md": "- Before applying any therapeutic compression, determine the **Ankle-Brachial Pressure Index (ABPI)** via Doppler ultrasound.\n - **ABPI ≥ 0.8:** Safe for full therapeutic high compression (35–40 mmHg at the ankle).\n - **ABPI 0.5 to 0.8:** Mixed arterial/venous disease; use reduced compression (18–25 mmHg) under specialist guidance.\n - **ABPI < 0.5:** Severe arterial disease; **COMPRESSION IS STRICTLY CONTRAINDICATED** (risk of acute limb ischemia and gangrene)."
+  },
+  {
+   "heading": "Four-Layer Bandage System",
+   "md": "1. **Layer 1 (Sub-bandage Padding):** Absorbable orthopedic wool applied in a spiral from toes to below the tibial tuberosity, padding bony prominences (malleoli, tibial crest).\n2. **Layer 2 (Cotton Crepe Bandage):** Applied in a spiral to smooth down padding and absorb exudate.\n3. **Layer 3 (Light Compression Elastic Bandage):** Applied in a figure-of-eight at 50% stretch, providing 18 mmHg pressure.\n4. **Layer 4 (Cohesive Flexible Bandage):** Applied in a spiral at 50% stretch, maintaining pressure and preventing slippage (total sustained pressure ~40 mmHg at ankle, graduating down to 18 mmHg below knee)."
+  }
+ ],
+ "checklist": []
+}

@@ -1,1 +1,13 @@
-{"sections": [{"heading": "Flap Classification", "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Interchanging triangular transposition |\n| **Difficulty** | Advanced |\n| **Blood supply** | Random subdermal plexus of both triangular limbs |\n| **Movement** | 90° interposition of two opposing 60° triangular flaps |\n| **Final scar** | Reoriented Z-line (transverse limb rotated 90°) |\n| **Primary objective** | Release linear scar contracture, change scar direction, and lengthen tissue |\n\n```\nSURGICAL GEOMETRY:\n         Before Transposition:                     After Transposition:\n               B                                         B\n              /                                          |\n             /                                           |\n          A / (Central limb = scar)                   A--+--D  (Central limb rotated 90°)\n            \\                                            |\n             \\                                           |\n              C                                          C\n```"}, {"heading": "Mathematical Rules of Z-Plasty", "md": "- All three limbs of the Z (central limb and two lateral limbs) must be of **equal length** ($L$).\n- The angles between the central limb and lateral limbs determine the theoretical gain in length:\n  - **30° - 30° Z-plasty:** 25% theoretical length increase; minimal lateral tension.\n  - **45° - 45° Z-plasty:** 50% theoretical length increase.\n  - **60° - 60° Z-plasty (Standard Classic):** **75% theoretical length increase**; central limb rotates exactly **90 degrees**."}], "checklist": []}
+{
+ "sections": [
+  {
+   "heading": "Flap Classification",
+   "md": "| Parameter | Description |\n| :--- | :--- |\n| **Flap classification** | Interchanging triangular transposition |\n| **Difficulty** | Advanced |\n| **Blood supply** | Random subdermal plexus of both triangular limbs |\n| **Movement** | 90° interposition of two opposing 60° triangular flaps |\n| **Final scar** | Reoriented Z-line (transverse limb rotated 90°) |\n| **Primary objective** | Release linear scar contracture, change scar direction, and lengthen tissue |\n\n```\nSURGICAL GEOMETRY:\n Before Transposition: After Transposition:\n B B\n / |\n / |\n A / (Central limb = scar) A--+--D (Central limb rotated 90°)\n \\ |\n \\ |\n C C\n```"
+  },
+  {
+   "heading": "Mathematical Rules of Z-Plasty",
+   "md": "- All three limbs of the Z (central limb and two lateral limbs) must be of **equal length** ($L$).\n- The angles between the central limb and lateral limbs determine the theoretical gain in length:\n - **30° - 30° Z-plasty:** 25% theoretical length increase; minimal lateral tension.\n - **45° - 45° Z-plasty:** 50% theoretical length increase.\n - **60° - 60° Z-plasty (Standard Classic):** **75% theoretical length increase**; central limb rotates exactly **90 degrees**."
+  }
+ ],
+ "checklist": []
+}
