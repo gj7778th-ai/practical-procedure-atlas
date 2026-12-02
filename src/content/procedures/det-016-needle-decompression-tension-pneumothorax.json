@@ -1,0 +1,45 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your Family Practice Manual chapters. Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nIn tension pneumothorax air enters the pleural space and cannot escape. Pressure rises, the lung collapses, the mediastinum shifts and venous return falls. It is a clinical diagnosis and a minute-by-minute emergency. Common causes: positive-pressure ventilation with a lung injury, a central line puncture, and blunt or penetrating chest trauma.\n\n![Needle decompression](/__l5e/assets-v1/1b29e1be-a28a-4739-97a2-8adf502f0db7/set5-3.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Do not perform invasive procedures without appropriate training and expert supervision. These source teaching sheets do not replace an emergency service protocol.\n\nThe source technique below is retained as historical teaching, not a standalone current emergency protocol. In the second intercostal space, entry is above the THIRD rib, not above the second rib. Use a purpose-designed decompression catheter and the insertion site specified by your current trauma protocol; do not use an improvised glove valve or leave a sharp needle in situ. Reassess immediately and arrange definitive drainage. Classic signs may be absent."
+    },
+    {
+      "heading": "Recognise",
+      "md": "Marked distress, hypoxia, distended neck veins, trachea displaced away from the injured side, absent breath sounds and hyper-resonance on that side, falling blood pressure."
+    },
+    {
+      "heading": "Step by step (as in the source)",
+      "md": "1. Give high-flow oxygen while you prepare.\n2. Locate the second intercostal space in the midclavicular line on the affected side.\n3. Clean the skin.\n4. Insert a 16 G intravenous needle just over the top of the second rib.\n5. Expect a gush of air when the pleura is punctured.\n6. If you cannot place a chest drain immediately, leave the needle in and attach the cut tip of a glove finger to the hub as a one-way valve.\n7. Arrange a chest drain as soon as possible for definitive treatment."
+    },
+    {
+      "heading": "Current practice note (general knowledge, verify)",
+      "md": "Recent trauma-life-support teaching recommends a larger, longer catheter (about 14 G, at least 8 cm in adults) and often the fifth space just in front of the mid-axillary line (anterior axillary line), because the chest wall is thinner there and the catheter kinks less. Follow your current local protocol."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Do not delay treatment to get an X-ray in a clearly deteriorating patient.\n- Re-assess after the gush of air: signs should improve.\n- Expect to need a drain; the needle is a temporary bridge."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Using a catheter too short for the chest wall.\n- Missing a blocked or kinked catheter.\n- Treating both sides without a clear indication.\n- Forgetting that the lung can be punctured."
+    },
+    {
+      "heading": "Complications",
+      "md": "Local haematoma, lung injury, catheter kinking or blockage, failure to decompress, infection."
+    }
+  ],
+  "checklist": [
+    "Clinical diagnosis made quickly",
+    "High-flow oxygen on",
+    "Correct side and space",
+    "Catheter long enough",
+    "Air release confirmed and signs improve",
+    "One-way valve if needed",
+    "Chest drain arranged"
+  ]
+}

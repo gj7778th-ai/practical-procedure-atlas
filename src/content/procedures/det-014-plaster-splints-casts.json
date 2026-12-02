@@ -1,0 +1,58 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your Family Practice Manual chapters. Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nCasts and splints hold an injured limb still. A cast holds best and is the basis of definitive fracture care, but it is more likely to cause problems. A splint allows for swelling and is the usual first step for acute injuries.\n\n![Plaster splint](/__l5e/assets-v1/3dc408d1-eca3-47a6-bfaa-73154bf88fc7/set5-1.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Do not perform invasive procedures without appropriate training and expert supervision. These source teaching sheets do not replace an emergency service protocol.\n\nSuspected compartment syndrome is a surgical emergency: urgently release constrictive cast and padding, keep the limb at heart level, and obtain immediate surgical assessment. Normal pulses do not exclude it; do not delay referral for elevation or observation. Split constrictive layers without cutting the skin."
+    },
+    {
+      "heading": "Indications",
+      "md": "- Fracture, dislocation after reduction, severe sprain, tendon or soft-tissue injury needing rest, and as a temporary measure before definitive care.\n- Use a splint when swelling is expected; convert to a cast later when it settles."
+    },
+    {
+      "heading": "Choose the splint",
+      "md": "| Splint | Typical use |\n|---|---|\n| Radial or ulnar gutter | Hand and finger fractures |\n| Dorsal or volar slab | Wrist and forearm injuries |\n| Sugar-tong | Distal forearm, elbow control |\n| U-slab | Humeral shaft fractures |\n| Full-length back slab | Leg and ankle injuries |\n| Buddy strapping | Stable finger or toe injuries |"
+    },
+    {
+      "heading": "Materials",
+      "md": "- **Plaster** is the usual choice for splints: moulds well, sets slowly, gives off less heat, is cheap.\n- **Fibreglass** is lighter and often more cost-effective for lower-limb casts.\n- Stockinet, orthopaedic wool, elastic bandage, bucket of water, plaster slabs or rolls, waterproof sheet, scissors, cast saw for removal."
+    },
+    {
+      "heading": "Step by step: splint",
+      "md": "1. Examine the limb: skin, soft tissue, nerves and pulses. Document.\n2. Cover clothing and the floor.\n3. Hold the limb in its final position for every following step so folds and creases do not form.\n4. Apply stockinet, then wool wrapped around the limb with 50% overlap, extending about 10 cm beyond the splint ends.\n5. Prepare the slab: trim 1-2 cm longer than needed at each end; use 6-12 layers for the arm, 10-18 for the leg.\n6. Dip the slab in tepid water until bubbling stops; squeeze out excess; smooth out creases on a flat surface.\n7. Place on the limb, mould with the flat of the palm only, reinforce at ankle or elbow bends if needed.\n8. Fold the stockinet and wool back over the edges to make a smooth padded rim.\n9. Secure with an elastic bandage from distal to proximal; do not stretch it tight.\n10. Re-check and record nerves and pulses."
+    },
+    {
+      "heading": "Step by step: cast",
+      "md": "1. Prepare as for a splint. Choose a roll about 1.5 times the limb width (adult: thigh 200 mm, ankle 150 mm, arm 150 mm, wrist 100 mm, fingers 75 mm).\n2. Wet the roll at about 45° until bubbling stops. Use tepid water for plaster and cool or room-temperature water for fibreglass; hotter water sets faster and hotter.\n3. Wrap from proximal to distal with 50% overlap, without tension that would make it constrictive but not so loose that it rubs.\n4. Turn back the padding, finish, mould with the palm, and re-check nerves and pulses.\n5. Cast types include short arm, long arm, U-slab and long leg casts, chosen to immobilise the joints above and below the fracture."
+    },
+    {
+      "heading": "Patient instructions (verbal and written)",
+      "md": "Elevate the limb, keep the cast dry, move free fingers or toes, and return urgently for increasing pain, numbness or tingling, swelling, colour change, a smell or discharge, or a cast that feels tight or rubs. Do not push anything inside it."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Mark the patient's name, date and injury on the cast or notes.\n- Put gauze between toes or fingers when needed.\n- A split cast absorbs swelling better than a closed cast, but all layers must be split down to skin."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Wrinkled padding or indentations from fingertips, causing pressure sores.\n- Too little padding over bony points.\n- Hot water, many layers or fibreglass causing burns.\n- Closing a cast over a fresh, swelling injury."
+    },
+    {
+      "heading": "Complications",
+      "md": "| Problem | Notes |\n|---|---|\n| Compartment syndrome | Swelling in a tight cast; split cast and padding; elevate; urgent review |\n| Thermal injury | Heat from setting |\n| Skin breakdown | Pressure points, creases |\n| Infection | Bacterial or fungal |\n| Joint stiffness | Prolonged immobilisation |"
+    }
+  ],
+  "checklist": [
+    "Skin, nerves and pulses recorded before",
+    "Limb held in final position",
+    "Stockinet and padding smooth, extended past splint",
+    "Tepid water, correct number of layers",
+    "Moulded with the palm",
+    "Edges padded and rolled",
+    "Nerves and pulses recorded after",
+    "Written aftercare given"
+  ]
+}

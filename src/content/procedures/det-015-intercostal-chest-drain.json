@@ -1,0 +1,54 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your Family Practice Manual chapters. Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nA chest drain lets air or fluid leave the pleural space so the lung can re-expand. The danger zone is the neurovascular bundle under the lower edge of each rib, and the organs behind the chest wall.\n\n![Chest drain](/__l5e/assets-v1/82a88335-6068-4a4c-877c-ac51722d5945/set5-2.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Do not perform invasive procedures without appropriate training and expert supervision. These source teaching sheets do not replace an emergency service protocol.\n\nEmergency decompression must not wait for imaging in a deteriorating patient with clinically suspected tension pneumothorax. Use an anatomically identified safe triangle rather than nipple level alone. Choose drain type and size for the indication and local protocol; do not routinely clamp a bubbling drain. Fixation and removal technique must follow the trained service protocol."
+    },
+    {
+      "heading": "Indications",
+      "md": "- Pneumothorax (especially tension, after needle decompression), haemothorax, empyema, chylothorax, pleural effusion causing compromise."
+    },
+    {
+      "heading": "Preparation",
+      "md": "1. Consent where possible; explain and encourage cooperation.\n2. Set up the underwater seal bottle with fluid.\n3. Open the surgical pack: No. 10 or 15 blade, 1 or 0 nylon on a heavy needle and 3-0 nylon, syringes and needles for local anaesthetic, the tube (34-36 in adults per the source).\n4. Clamp the end that attaches to the bottle.\n5. Confirm side by breath sounds and X-ray; mark the site with a pen: usually the fifth intercostal space just in front of the mid-axillary line (at nipple level)."
+    },
+    {
+      "heading": "Step by step",
+      "md": "1. Scrub, gown, mask, gloves.\n2. Position the patient supine with the arm of the affected side abducted and the hand behind the head.\n3. Prepare the skin and drape.\n4. Infiltrate local anaesthetic over the sixth rib, track along the rib, and through the intercostal space down to the pleura.\n5. Aspirate with the needle to confirm air or blood.\n6. Make a 2-3 cm incision along the top of the sixth rib, away from the vessels under the rib above.\n7. Use blunt dissection with artery forceps through the muscles; puncture the pleura with the closed forceps tip.\n8. Put a gloved finger into the opening and sweep through 360° to free adhesions and check for lung.\n9. **Do not use a trocar.** Insert the tube into the pleural space and direct it appropriately.\n10. Connect to the underwater seal and unclamp.\n11. Anchor with a stitch around the tube and place a loose purse-string suture, leaving the ends untied for later removal."
+    },
+    {
+      "heading": "Confirm placement",
+      "md": "- Bubbling in the water seal (pneumothorax) or blood draining (haemothorax).\n- Fogging in the tube with breathing; the water level swinging with respiration.\n- Improved air entry and relief of distress.\n- Chest X-ray straight afterwards and again within 12-24 hours."
+    },
+    {
+      "heading": "Removal",
+      "md": "With the lung expanded, ask the patient to take a full breath and blow against a closed mouth and nose (Valsalva), cut the anchor stitch, withdraw the tube quickly and tie the purse-string."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Ask the patient to hold their breath at the moment of tube entry if awake.\n- Always keep the underwater seal below chest level."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Using a trocar.\n- Entering too low or at the lower edge of a rib.\n- Forgetting to confirm the side before starting.\n- Disconnecting or kinking the system."
+    },
+    {
+      "heading": "Complications",
+      "md": "Injury to lung, heart, liver, spleen or diaphragm; bleeding; infection; neurovascular injury; malposition; subcutaneous emphysema; persistent or recurrent pneumothorax."
+    }
+  ],
+  "checklist": [
+    "Side confirmed on exam and film",
+    "Site marked",
+    "Equipment and underwater seal ready",
+    "Full sterile technique",
+    "Blunt dissection, finger sweep, no trocar",
+    "Tube anchored with stitch and purse-string",
+    "Drainage and swing confirmed",
+    "Chest X-ray ordered"
+  ]
+}

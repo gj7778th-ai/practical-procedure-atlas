@@ -1,0 +1,57 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your Family Practice Manual chapters. Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nChoose the catheter for the purpose: a straight catheter to empty the bladder once, a Foley for days, a silicone catheter for long-term drainage.\n\n![Catheterisation](/__l5e/assets-v1/d8914311-885d-4a04-b6a6-86695a30d3a1/set5-5.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Do not perform invasive procedures without appropriate training and expert supervision. These source teaching sheets do not replace an emergency service protocol.\n\nDo not force against resistance. In men, advance a standard-length Foley fully to its bifurcation before balloon inflation; in women, advance sufficiently beyond urine return according to the catheter instructions. Stop for pain or resistance during inflation. Suspected urethral injury needs urgent specialist assessment rather than blind catheterisation. Rapid, complete drainage is generally appropriate; monitor haematuria, hypotension and post-obstructive diuresis rather than routinely clamping. Cloudy urine or bacteriuria alone does not establish symptomatic infection. Catheterisation for incontinence requires a specific clinical indication, not convenience."
+    },
+    {
+      "heading": "Indications",
+      "md": "Acute retention (stricture, prostate, paraplegia), before surgery or delivery, monitoring urine output, protecting skin in an incontinent patient, and chronic retention to measure residual volume or empty the bladder."
+    },
+    {
+      "heading": "Contraindications",
+      "md": "- Suspected urethral injury: blood at the meatus after trauma, pelvic fracture. Do not catheterise; suprapubic access is needed.\n- Be cautious with stricture or enlarged prostate."
+    },
+    {
+      "heading": "Equipment",
+      "md": "- Catheter: sizes in the source are women 10-14 and men 16-18; use smaller with stricture and sometimes 20 with a large prostate.\n- Sterile pack with towels, antiseptic, swabs, specimen container.\n- Syringe and sterile water for the balloon (check the volume on the catheter).\n- Lubricant or anaesthetic gel, good light, drainage bag."
+    },
+    {
+      "heading": "Step by step",
+      "md": "1. Explain; position supine with hips and knees flexed and apart.\n2. Prepare the tray; keep the catheter in its inner cover.\n3. Sterile gloves; clean the genitalia; drape.\n4. Draw up the balloon fluid.\n5. Instil lubricant or anaesthetic gel into the urethra.\n6. Man: hold the penis upright, drawn gently toward the abdomen. Woman: part the labia. Advance slowly.\n7. Advance until urine flows into the catheter cover.\n8. If there is muscular resistance at the sphincter, keep firm, gentle pressure for 15-30 seconds until it relaxes.\n9. Once urine flows, advance another 5-10 cm, then inflate the balloon.\n10. Withdraw until the balloon rests at the bladder neck.\n11. Connect the bag and strap the catheter to the thigh with slack.\n12. **Replace the foreskin** to avoid paraphimosis."
+    },
+    {
+      "heading": "Suprapubic catheter (overview)",
+      "md": "Considered for urethral trauma or disruption, failed urethral catheterisation, and some long-term needs. It requires specific training; refer if you are not trained."
+    },
+    {
+      "heading": "After-care",
+      "md": "- Decompress a very full bladder slowly.\n- Change blocked or infected catheters; silicone catheters have scheduled changes.\n- Encourage fluids and daily meatal washing."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Never inflate the balloon before urine appears.\n- Lubricate generously in men; do not force."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Forcing the catheter and creating a false passage.\n- Inflating in the urethra.\n- Missing urethral injury.\n- Forgetting the foreskin."
+    },
+    {
+      "heading": "Complications",
+      "md": "Infection, obstruction, calculi, stricture, false passage and bleeding, catheter falling out."
+    }
+  ],
+  "checklist": [
+    "Indication confirmed, urethral injury excluded",
+    "Right size and type",
+    "Sterile technique",
+    "Urine seen before balloon inflation",
+    "Balloon inflated at neck after full insertion",
+    "Bag connected and secured",
+    "Foreskin replaced"
+  ]
+}

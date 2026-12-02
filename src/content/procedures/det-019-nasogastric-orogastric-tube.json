@@ -1,0 +1,60 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your Family Practice Manual chapters. Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nA nasogastric tube decompresses the stomach, allows feeding or medicine, and aids diagnosis. In skull-base or facial trauma use an orogastric route. Infants are obligate nose breathers: orogastric only.\n\n![Nasogastric tube](/__l5e/assets-v1/d8ea5a45-d886-4e05-9c28-fde3614dbd59/set5-6.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Do not perform invasive procedures without appropriate training and expert supervision. These source teaching sheets do not replace an emergency service protocol.\n\nDo not feed, flush or give medicines until placement has been confirmed and documented under the local policy: validated gastric aspirate pH testing or appropriately interpreted X-ray when aspirate is unavailable or the pH is outside the accepted range. Do not use auscultation as confirmation. Use the approved age-specific tube-length measurement method; nasal tubes are used in some infants, so route selection is individual rather than universally oral. An obtunded patient needs airway protection and a trained positioning plan, not routine head-down insertion."
+    },
+    {
+      "heading": "Indications",
+      "md": "Stomach decompression, feeding, medicine delivery, sampling gastric contents."
+    },
+    {
+      "heading": "Cautions",
+      "md": "- Head trauma, maxillofacial injury or anterior fossa fracture: orogastric preferred because a nasal tube can pass into the skull.\n- Oesophageal varices: pass the tube with great care.\n- Protect the cervical spine if injury is possible."
+    },
+    {
+      "heading": "Equipment",
+      "md": "Lubricant, 60 mL catheter-tip syringe, bite block or oral airway, stethoscope, basin, tube, tape, gloves, apron, goggles, mask, pH paper and a specimen container as needed."
+    },
+    {
+      "heading": "Choose the size",
+      "md": "| Patient | Size |\n|---|---|\n| Neonate | 5-6 Fg |\n| Infant | 8 Fg |\n| Small child | 10 Fg |\n| Larger child | 12 Fg |\n| Adult | up to 18 Fg |\n\nLarge bore for rapid removal of contents; smaller bore for diagnosis and venting air."
+    },
+    {
+      "heading": "Step by step (nasogastric)",
+      "md": "1. Measure from nose to earlobe to xiphoid (or nose to umbilicus) and mark the tube.\n2. Position the awake patient upright; the obtunded patient head down on the left side.\n3. Lubricate the tip, choose the larger nostril and aim down and back.\n4. When the tube reaches the pharynx, flex the head forward and ask the awake patient to swallow.\n5. Advance to the mark.\n6. Secure the tube centrally with tape or a holder.\n7. **Confirm position before use.**"
+    },
+    {
+      "heading": "Orogastric route",
+      "md": "Use a bite block in an uncooperative patient, pass over the tongue aiming down and back with the head flexed forward, advance to the mark and secure."
+    },
+    {
+      "heading": "Confirm position (use at least two methods)",
+      "md": "- Aspirate gastric contents.\n- Chest X-ray.\n- Gastric pH below 5.5.\nDo not rely on a single weak sign such as listening over the stomach."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Chilling the tube stiffens it; warming the tip softens it.\n- Small sips of water help an awake patient swallow."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Passing a nasal tube with a skull-base fracture.\n- Placing in the lung: coughing, breathlessness, no aspirate.\n- Feeding before confirmation."
+    },
+    {
+      "heading": "Complications",
+      "md": "Epistaxis, aspiration, tracheal or bronchial placement, oesophageal injury, sinusitis with prolonged use, intracranial placement with skull-base injury."
+    }
+  ],
+  "checklist": [
+    "Route chosen safely (nasal vs oral)",
+    "Right size and length measured",
+    "Cervical spine protected if needed",
+    "Head flexed, swallow assisted",
+    "At least two confirmation methods",
+    "Tube secured and documented"
+  ]
+}

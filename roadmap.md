@@ -5,3 +5,6 @@
 - [ ] Orthopaedics incl. plaster casts & splints (ch 111), traction, fractures, dislocations — part of handbook import
 - [ ] Requested: vasectomy, circumcision, paraphimosis, gynae, spirometry, foreign bodies, LA blocks, sedation — covered by handbook import
 - [ ] ECG recording, ABI, audiometry, phimosis — not in uploaded files; waiting on user (upload source or let me write them)
+
+- [x] Integrate uploaded Batch 5: six detailed chapters and six diagrams; verify library, checklists and mobile display.
+- [x] Checked @gp atlas destination: current GP Procedures Atlas; no other accessible project named GP Atlas.

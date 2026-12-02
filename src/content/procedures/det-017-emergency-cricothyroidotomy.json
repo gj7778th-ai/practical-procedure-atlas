@@ -1,0 +1,52 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your Family Practice Manual chapters. Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nEmergency cricothyroidotomy is for the patient you cannot intubate and cannot oxygenate. It is an emergency life-saving access through the cricothyroid membrane, between the thyroid and cricoid cartilages.\n\n![Cricothyroidotomy](/__l5e/assets-v1/1f7b1939-f6a7-4f5b-b89d-c6fdd0866f25/set5-4.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Do not perform invasive procedures without appropriate training and expert supervision. These source teaching sheets do not replace an emergency service protocol.\n\nThe needle and surgical techniques below are retained as source teaching, not instructions for unsupervised use. A standard self-inflating bag cannot reliably ventilate through a narrow cannula; improvised oxygen tubing or unregulated jet insufflation risks fatal barotrauma, especially without an expiratory route. Follow your trained difficult-airway algorithm with purpose-designed equipment, waveform capnography and immediate expert support. Paediatric front-of-neck access requires an age-specific specialist protocol."
+    },
+    {
+      "heading": "Indications",
+      "md": "- Cannot intubate, cannot ventilate: severe facial trauma, laryngeal injury, major haemorrhage or swelling of the airway.\n- Non-traumatic: epiglottitis, retropharyngeal abscess, diphtheria membrane, allergic or inhalational burn swelling."
+    },
+    {
+      "heading": "Prepare",
+      "md": "Position supine; keep the neck in line if cervical injury is possible (otherwise slight extension helps). Clean the neck. Palpate the thyroid cartilage, then the soft membrane below it, then the cricoid ring. Stabilise the larynx with your non-dominant hand."
+    },
+    {
+      "heading": "Needle cricothyroidotomy",
+      "md": "1. Attach a 10 mL syringe to a large intravenous catheter (14 or 16 G).\n2. Puncture the skin in the midline over the membrane.\n3. Aspirate while advancing at about 45° towards the feet; air in the syringe means you are in the airway.\n4. Slide the catheter in and withdraw the needle.\n5. Ventilate by connecting the adapter of a 3.0 tube to the catheter and a self-inflating bag, or use jet insufflation.\n6. Jet set-up from the source: cut a side hole about 5 mm across, 5 cm from the end of oxygen tubing, connect to a 2 mL syringe barrel; occlude the hole for one second, release for three.\n7. Expect blood and secretions to be coughed out of the wound."
+    },
+    {
+      "heading": "Surgical cricothyroidotomy",
+      "md": "1. Make a transverse skin incision over the membrane.\n2. Incise through the membrane and open it with the blade handle or a spreader.\n3. Insert a tracheostomy tube or the smallest cuffed endotracheal tube available (about size 5).\n4. Confirm ventilation and secure the tube."
+    },
+    {
+      "heading": "Current practice note (general knowledge, verify)",
+      "md": "Many difficult-airway guidelines now prefer a scalpel-bougie-tube technique for emergency front-of-neck access, with a vertical skin incision when the membrane cannot be felt. Check the guidance your service uses and train on a simulator."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Decide early; rehearse the kit and the steps.\n- Keep the larynx stable throughout.\n- A clear plan for definitive airway care afterwards."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Hesitation.\n- Wrong landmark: too high or too low.\n- Creating a false passage.\n- Inadequate ventilation through a small catheter."
+    },
+    {
+      "heading": "Complications",
+      "md": "Hypoxia or death from inadequate ventilation, aspiration, injury to the thyroid, larynx or oesophagus, haematoma, false passage."
+    }
+  ],
+  "checklist": [
+    "Cannot intubate, cannot oxygenate confirmed",
+    "Landmarks palpated, larynx stabilised",
+    "Correct technique for the kit available",
+    "Position of tube confirmed by air or ventilation",
+    "Tube secured",
+    "Plan for definitive airway and transfer"
+  ]
+}
