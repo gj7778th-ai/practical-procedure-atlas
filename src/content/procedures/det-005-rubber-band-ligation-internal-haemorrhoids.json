@@ -1,0 +1,62 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (rural Australian manual, Family Practice Manual, Part 4 chapters). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nBand ligation is a standard office treatment for first- and second-degree internal haemorrhoids that bleed or prolapse. It is not for external piles. One band at the base of the pile cuts its blood supply; it sloughs and heals with fibrosis.\n\n![Banding geometry](/__l5e/assets-v1/40b1a367-72fe-4579-8d5f-dd200a17f476/detail-5.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\nPersistent or escalating pain after banding, fever, urinary retention or heavy bleeding requires urgent assessment, not routine reassurance. Keep banding above the dentate line and arrange prompt removal of a painfully misplaced band. Sclerotherapy in pregnancy is not a routine recommendation: obtain specialist advice rather than treating the source selection table as blanket approval."
+    },
+    {
+      "heading": "Choosing the treatment",
+      "md": "| Option | Suits |\n|---|---|\n| Diet, fibre, topical agents | Constipation and straining; unlikely to cure symptomatic piles alone |\n| Injection sclerotherapy | First- and second-degree piles; can be used in pregnancy |\n| Rubber banding | Recommended first line for first- and second-degree piles |\n| Haemorrhoidectomy | Failed non-operative care; third- and fourth-degree piles |"
+    },
+    {
+      "heading": "Indications",
+      "md": "- Symptomatic bleeding or prolapsing first- or second-degree internal haemorrhoids after conservative care.\n- Rectal bleeding already assessed for other causes."
+    },
+    {
+      "heading": "Contraindications and cautions",
+      "md": "- External haemorrhoids, thrombosed or ulcerated piles, gangrenous or inflamed piles.\n- Bleeding disorders, anticoagulants (get advice), and infection or pelvic sepsis risk.\n- Rectal bleeding not yet explained: investigate first."
+    },
+    {
+      "heading": "Equipment",
+      "md": "- Banding instrument (ligator) with drum and grasping forceps.\n- Proctoscope and lubricant.\n- Rubber bands and a loading cone.\n- Forceps and cotton wool; strong light source.\n- A trained assistant: this is a two-person procedure."
+    },
+    {
+      "heading": "Technique: rubber banding",
+      "md": "1. Explain; no local anaesthetic is needed but analgesia before and after is advised. Some units give a cleansing enema.\n2. Load one band onto the drum using the loading cone, then remove the cone.\n3. Insert the lubricated proctoscope and bring the pile into view as it bulges over the rim.\n4. Pass the grasping forceps through the drum, grasp the pile **at least 7 mm above the dentate line**.\n5. Slide the drum down over the forceps to the base; keep the dentate line **at least 2 mm below the drum**.\n6. Squeeze the trigger to release the band around the base of the pile.\n7. Release the forceps, check the band is placed, remove the proctoscope.\n\nBanding at or near the dentate line causes immediate severe pain: if it hurts, release the band."
+    },
+    {
+      "heading": "Technique: injection sclerotherapy (alternative)",
+      "md": "1. Insert the proctoscope and withdraw slowly until a pile bulges over the rim.\n2. Clean the base with antiseptic.\n3. Inject the sclerosing agent into the submucosa at the base of the pile just above the dentate line; the source text uses 3 mL of 5% phenol-in-oil per primary site.\n4. Expect mild discomfort for two or three days and benefit after about 6 to 10 days; repeat up to three times at intervals of up to six weeks.\n\nContraindicated for external, thrombosed, ulcerated or gangrenous piles."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Treat one pile at a time per session if the patient is anxious or at risk of bleeding.\n- Fibre, fluids and soft stools after treatment improve results.\n- Vasovagal reactions happen: have the patient lying down and monitored."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Banding too low, near the dentate line.\n- Banding an external pile or a thrombosed pile.\n- No plan for the delayed bleed."
+    },
+    {
+      "heading": "Complications",
+      "md": "| Problem | Notes |\n|---|---|\n| Vasovagal reaction | During proctoscopy or banding |\n| Anal pain | Usually settles; check band position |\n| Secondary bleeding | 7-10 days when the pile sloughs; may be significant |\n| Pelvic sepsis | Rare; urgent care for fever, severe pain, retention |\n\nComplication rates are low. If symptoms persist after two or more sessions, consider surgical haemorrhoidectomy."
+    },
+    {
+      "heading": "Aftercare",
+      "md": "Analgesia, high-fibre diet, stool softeners. Tell the patient they will see the pile and band pass with slight bleeding, and that heavy bleeding, fever or severe pain means urgent review."
+    }
+  ],
+  "checklist": [
+    "Internal pile confirmed; external excluded",
+    "Other causes of bleeding considered",
+    "Bleeding risk and anticoagulants checked",
+    "Analgesia given",
+    "Band at least 7 mm above dentate line",
+    "Drum edge at least 2 mm above line",
+    "Delayed-bleed warning given",
+    "Review and next session planned"
+  ]
+}

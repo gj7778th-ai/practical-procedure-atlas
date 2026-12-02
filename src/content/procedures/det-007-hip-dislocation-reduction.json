@@ -1,0 +1,56 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (Family Practice Manual, Part 4 chapters, rural manual). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nHip dislocation is an orthopaedic emergency, usually from high-energy trauma such as road crashes or falls from height. About nine in ten are posterior. Reduction is a hospital procedure under general anaesthesia and muscle relaxation; this sheet is for recognition, first response and an understanding of the techniques.\n\n![Hip dislocation](/__l5e/assets-v1/8ac4e410-49b2-4c11-ab64-8fbfa96e86e5/set4-1.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\nReduction must be direction-specific, with fracture assessment, adequate anaesthesia, monitoring and orthopaedic expertise. The source statement that the same techniques serve both anterior and posterior dislocations must not be read as permission to apply posterior manoeuvres to an anterior dislocation. Do not force reduction; protect the femoral neck and seek specialist management. Six hours is an urgency target, not a reason to delay transfer or withhold reduction when presentation is later."
+    },
+    {
+      "heading": "Recognise",
+      "md": "| | Posterior | Anterior |\n|---|---|---|\n| Limb | Flexed, adducted, internally rotated | More flexed, abducted, externally rotated |\n| Cause | Dashboard knee impact, high energy | Less common |\n| At risk | Sciatic nerve (10–20%) | Femoral nerve and vessels |"
+    },
+    {
+      "heading": "First response",
+      "md": "1. Follow trauma-life-support principles; these injuries travel with head, neck, chest, abdominal, knee (about a quarter) and foot injuries.\n2. Examine the sciatic, femoral and other leg nerves and the pulses; record them.\n3. Give analgesia and keep the patient still; do not attempt reduction in a clinic.\n4. X-ray the pelvis and hip: the posteriorly dislocated femoral head looks smaller, Shenton's line is broken, and the lesser trochanter shows internal rotation. Look for acetabular rim and femoral head or neck fractures.\n5. Arrange emergency transfer for imaging and reduction."
+    },
+    {
+      "heading": "Timing",
+      "md": "Reduction should happen as soon as possible, within about six hours. Avascular necrosis rises with delay (reported 5–40%), and early arthritis is common after complex injuries. If the femoral neck or shaft is also fractured, closed reduction is contraindicated: the patient needs open surgery."
+    },
+    {
+      "heading": "Equipment (hospital)",
+      "md": "Resuscitation and monitoring equipment, anaesthetic team, table that allows the patient to lie prone with legs off the end if needed, imaging, assistants to stabilise the pelvis."
+    },
+    {
+      "heading": "Techniques (for information; hospital level)",
+      "md": "**Allis:** supine, assistant holds the pelvis, flex the knee to relax hamstrings, traction in line with the deformity then flex the hip to 90°, continue traction with gentle rotation until it reduces.\n\n**Stimson (gravity):** prone with both legs hanging off the table, hip and knee flexed to 90°, assistant steadies the pelvis, gentle downward pressure below the knee with rotation.\n\n**Bigelow (posterior only):** supine, assistant presses down on the anterior superior iliac spines, traction in the line of deformity then flex above 90° to relax the Y-ligament, shift the head, then abduct, externally rotate and extend. Reverse Bigelow in anterior dislocations carries a risk of femoral neck fracture.\n\n**Captain Morgan and East Baltimore lift** are other described methods. The same techniques serve anterior and posterior dislocations except Bigelow."
+    },
+    {
+      "heading": "After reduction",
+      "md": "Repeat X-ray (and CT per local protocol), re-examine nerves and pulses, protect from repeat dislocation, and arrange orthopaedic follow-up and rehabilitation."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Document the neurological examination before any manipulation; medicolegal and clinical value.\n- Look for the second injury: knees, feet, spine, chest."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Attempting reduction without imaging.\n- Closed reduction in a fractured femoral neck.\n- Missing sciatic nerve injury before reduction.\n- Forgetting the six-hour target."
+    },
+    {
+      "heading": "Complications",
+      "md": "Sciatic nerve injury, acetabular or femoral head fracture, avascular necrosis, post-traumatic osteoarthritis, recurrent instability (rare)."
+    }
+  ],
+  "checklist": [
+    "Trauma assessment done",
+    "Nerves and pulses recorded",
+    "X-ray reviewed for fracture",
+    "Analgesia given, no clinic attempt",
+    "Transfer or theatre arranged within hours",
+    "Post-reduction imaging and review"
+  ]
+}

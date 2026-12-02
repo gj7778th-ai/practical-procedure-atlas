@@ -1,0 +1,49 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (Family Practice Manual, Part 4 chapters, rural manual). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nJoint-specific reduction after a digital block works best. Always look for the damage the dislocation implies: volar plate, collateral ligament, central slip, tendon or fracture.\n\n![Finger dislocation](/__l5e/assets-v1/6cfeaf9e-bdbf-463d-a5ec-372a7a260558/set4-3.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\nReduction and splinting depend on the affected joint, direction, fracture pattern and tendon injury. Do not use the common dorsal PIP sequence for every finger or toe injury. Repeated traction on a complex MCP dislocation can worsen soft-tissue interposition; stop and refer if irreducible, unstable, open or associated with a significant fracture or tendon deficit."
+    },
+    {
+      "heading": "Classify",
+      "md": "| Injury | Associated damage |\n|---|---|\n| Dorsal PIP | Volar plate injury |\n| Volar PIP | Central slip injury |\n| Lateral PIP | Collateral ligament injury |\n| DIP | Tendon or fracture |\n| MCP | Possible volar plate interposition |\n| Toe | Fracture and soft-tissue injury |"
+    },
+    {
+      "heading": "Step by step",
+      "md": "1. Check circulation, sensation and open wounds; take X-rays before reducing when a fracture is possible.\n2. Give a digital block or other analgesia.\n3. Use a joint-specific technique, not blind long traction. For a common dorsal PIP dislocation, apply gentle longitudinal traction with mild hyperextension, then guide the base of the middle phalanx back over the head of the proximal phalanx and flex the joint (a standard technique; confirm against your training).\n4. Test active and passive movement, stability through an arc, extensor function, and collateral stability.\n5. Image after reduction and splint appropriately."
+    },
+    {
+      "heading": "Complex injuries needing specialists",
+      "md": "Irreducible dislocations, complex MCP dislocations, unstable fracture-dislocations, open injuries and tendon injuries."
+    },
+    {
+      "heading": "Associated tendon injuries",
+      "md": "Mallet finger (extensor at the distal joint), central slip injury and jersey finger (flexor avulsion) need different treatment and often splinting or surgery; do not miss them."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Buddy strapping or a short splint is common for stable injuries, with early movement as advised.\n- Re-check after the block wears off: pain returns if the joint is unstable."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Repeated forceful pulling.\n- Missing a fracture or a tendon injury.\n- Immobilising too long, causing stiffness."
+    },
+    {
+      "heading": "Aftercare",
+      "md": "Elevation, analgesia, early guided movement, follow-up in a week or two, and warning signs of circulation or sensation change."
+    }
+  ],
+  "checklist": [
+    "Circulation and sensation checked",
+    "X-ray when indicated",
+    "Digital block",
+    "Joint-specific reduction",
+    "Stability and tendon function tested",
+    "Post-reduction image and splint",
+    "Follow-up arranged"
+  ]
+}

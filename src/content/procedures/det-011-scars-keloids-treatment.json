@@ -1,0 +1,53 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (Family Practice Manual, Part 4 chapters, rural manual). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nFirst decide which scar you have, because treatment differs. Keloids and hypertrophic scars need early, combined treatment; excision alone often recurs.\n\n![Scar types](/__l5e/assets-v1/ff0bbf2c-d3c3-47f9-9fc1-e57ace954c83/set4-5.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\nConfirm the diagnosis before injecting an atypical, ulcerated or changing lesion. Choose intralesional treatment with an individual total-dose plan and avoid surrounding normal dermis and subcutaneous tissue. Specialist radiotherapy is a selected adjunct with its own risk assessment, not routine office treatment. Treat acne scar procedures as a separate indication requiring procedure-specific training."
+    },
+    {
+      "heading": "Distinguish the scar",
+      "md": "| Scar | Behaviour |\n|---|---|\n| Normal mature scar | Flat, pale, settled |\n| Hypertrophic | Raised, red, stays within the original wound; may improve with time |\n| Keloid | Grows beyond the wound edges, may recur after excision |\n| Atrophic | Depressed (for example acne scars) |"
+    },
+    {
+      "heading": "Options",
+      "md": "| Treatment | Role |\n|---|---|\n| Silicone gel or sheets | Prevention and treatment of hypertrophic scars |\n| Pressure therapy | Selected burn scars, ear keloids |\n| Intralesional triamcinolone | Keloids and hypertrophic scars |\n| Intralesional 5-fluorouracil | Resistant scars, specialist protocols |\n| Cryotherapy | Selected small keloids |\n| Pulsed dye laser | Red scars |\n| Fractional laser | Atrophic and hypertrophic scars |\n| Subcision | Tethered atrophic scars |\n| Punch elevation or excision | Deep acne scars |\n| Z-plasty, W-plasty | Contracture, reorientation, camouflage |\n| Surgical excision | Selected scars, with a plan to prevent recurrence |"
+    },
+    {
+      "heading": "Intralesional triamcinolone: technique",
+      "md": "1. Choose the concentration by thickness: commonly 5–10 mg/mL for thin hypertrophic scars, 10–20 mg/mL for moderate, 20–40 mg/mL for thick keloids; adjust total dose to the lesion and patient.\n2. Warn about pain; consider topical anaesthetic or cooling first.\n3. Inject into the scar itself with a small syringe and fine needle, using firm pressure; the scar blanches as it fills.\n4. Avoid leaking into the surrounding normal skin.\n5. Repeat about every four to six weeks according to response and side effects."
+    },
+    {
+      "heading": "Excision of keloids",
+      "md": "Excision alone has a substantial recurrence risk. Plan combined treatment: steroid injection at the time or soon after, pressure, silicone, or specialist radiotherapy or other adjuncts; place incisions along skin tension lines and minimise tension."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Prevention starts at the first operation: tension-free closure, clean technique, avoid high-risk sites where possible, and early silicone.\n- Counsel that keloids may recur and that treatment is gradual."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Excising a keloid without adjuvant therapy.\n- Over-injecting normal skin causing atrophy or pigment change.\n- Treating a hypertrophic scar too early when it may settle."
+    },
+    {
+      "heading": "Adverse effects",
+      "md": "Skin thinning, telangiectasia, hypopigmentation, ulceration, systemic steroid effects with high doses."
+    },
+    {
+      "heading": "Acne scar procedures (overview)",
+      "md": "Rolling and boxcar scars may respond to subcision, fractional laser, punch elevation or punch excision; match the technique to the scar type and keep expectations realistic."
+    }
+  ],
+  "checklist": [
+    "Scar type identified",
+    "Cause and tension reviewed",
+    "Right treatment for scar type",
+    "Concentration and total steroid dose planned",
+    "Surrounding skin protected",
+    "Review at 4-6 weeks",
+    "Recurrence counselling given"
+  ]
+}

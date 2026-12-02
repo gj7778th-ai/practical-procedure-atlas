@@ -1,0 +1,44 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (Family Practice Manual, Part 4 chapters, rural manual). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nThese look similar but differ sharply in danger: a tibiofemoral knee dislocation threatens the leg, a lateral patellar dislocation usually does not, and an ankle fracture-dislocation can compromise skin and circulation.\n\n![Knee and ankle](/__l5e/assets-v1/9cca69bd-c937-4f30-9699-baa59b94e84b/set4-2.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\nA tibiofemoral dislocation remains limb-threatening even if it has spontaneously reduced and pulses are palpable. Arrange emergency hospital assessment and serial neurovascular monitoring. An ABI below 0.9 or any abnormal perfusion finding requires urgent vascular assessment; a normal ABI does not justify discharge without the hospital observation and investigation pathway."
+    },
+    {
+      "heading": "Tibiofemoral knee dislocation",
+      "md": "- Limb-threatening: the popliteal artery may be injured even if the joint has reduced itself.\n- Check dorsalis pedis and posterior tibial pulses, capillary refill, fibular nerve (dorsiflexion, dorsal foot sensation) and tibial nerve (plantarflexion, plantar sensation).\n- **Palpable pulses do not exclude arterial injury.** An ABI below 0.9 generally warrants urgent vascular imaging; normal findings still need serial checks.\n- Emergency hospital transfer is required."
+    },
+    {
+      "heading": "Lateral patellar dislocation",
+      "md": "- Assess mechanism, patellar position, extensor mechanism, effusion and neurovascular status.\n- In an uncomplicated case, gentle knee extension with controlled medial guidance of the patella may reduce it. Avoid force.\n- Rule out a fracture or a locked dislocation; a large haemarthrosis suggests an osteochondral injury.\n- After reduction: X-ray, support, analgesia, early rehabilitation, and orthopaedic or physiotherapy follow-up."
+    },
+    {
+      "heading": "Ankle fracture-dislocation",
+      "md": "- Assess skin tenting, open injury, perfusion, neurological function and other fractures.\n- Urgent realignment may be needed when circulation is compromised or skin is threatened; by a trained clinician with analgesia and an emergency plan.\n- Immobilise in a well-padded posterior below-knee backslab, with a stirrup if needed after reduction; emergency orthopaedic assessment and post-reduction imaging."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Re-check circulation and sensation after every manoeuvre and every splint.\n- Ask about the earlier mechanism: a dashboard injury or a twisting sports injury changes your suspicion."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Assuming a reduced knee is a minor injury.\n- Relying on palpable pulses alone.\n- Applying a tight cast over swelling or a fractured ankle.\n- Forcing a patella over a fracture fragment."
+    },
+    {
+      "heading": "Escalate",
+      "md": "Absent or weak pulses, expanding swelling, nerve deficit, skin tenting, open injury or any knee dislocation."
+    }
+  ],
+  "checklist": [
+    "Pulses, refill, nerves recorded",
+    "ABI or vascular imaging considered",
+    "Reduction only for the right injury and skill",
+    "Backslab padded, circulation rechecked",
+    "X-ray after reduction",
+    "Orthopaedic follow-up arranged"
+  ]
+}

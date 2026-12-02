@@ -1,0 +1,62 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (rural Australian manual, Family Practice Manual, Part 4 chapters). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nThe ear canal has a flexible outer third and a bony inner two-thirds lined by thin, sensitive skin that bleeds and swells easily. Most objects come out with the right tool and one calm, well-planned attempt. Repeated attempts cause swelling, pain, fear (especially in children) and eardrum injury.\n\n![Ear foreign body](/__l5e/assets-v1/ccdf21e5-40cd-419d-a295-ca0050d78bec/detail-1.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\nFor children, use consent, age-appropriate explanation and safe positioning; do not force an unsafe attempt in a distressed child. Stop after a failed well-planned attempt, canal trauma or loss of view and arrange ENT assessment. Do not defer removal of a battery, sharp object or another hazardous retained object while waiting for swelling to settle."
+    },
+    {
+      "heading": "Indications",
+      "md": "- Any object in the canal that is causing pain, discharge, hearing loss, or that the patient or parent cannot tolerate.\n- Insects (live or dead), beads, paper, cotton, small toys, seeds, button batteries."
+    },
+    {
+      "heading": "Do not attempt, or stop and refer",
+      "md": "- **Button battery:** an emergency. Chemical injury and necrosis begin quickly; arrange immediate removal by an equipped clinician or emergency ENT. Do not irrigate.\n- Sharp objects, tightly impacted or medially placed objects.\n- Suspected eardrum perforation, grommets or previous ear surgery where you are unsure.\n- A distressed, uncooperative child without suitable sedation or restraint.\n- No view, no suitable instruments, or no experience."
+    },
+    {
+      "heading": "Equipment",
+      "md": "| Item | Use |\n|---|---|\n| Otoscope or headlight and speculum | Direct view; keep it steady |\n| Alligator forceps | Soft, irregular objects |\n| Jobson–Horne probe or right-angle hook | Pass behind a lateral smooth object |\n| Suction cannula | Light or smooth objects when a seal is possible |\n| Irrigation equipment, body-temperature fluid | Only for safe objects |\n| Mineral oil or lignocaine preparation | Immobilise a live insect |"
+    },
+    {
+      "heading": "Assess first",
+      "md": "1. Ask what, when, how many, and whether anyone has already tried to remove it.\n2. Ask about hearing loss, pain, discharge, dizziness, previous ear surgery or perforation.\n3. Examine the canal: object type, position, swelling, bleeding, and whether the eardrum is visible.\n4. Decide on one plan and set up the child or patient for success before starting."
+    },
+    {
+      "heading": "Technique by object",
+      "md": "**Alligator forceps (paper, cotton, soft material):** grasp firmly and withdraw along the canal. A smooth, round object may slip and be pushed deeper.\n\n**Right-angle hook:** under direct vision, pass the hook behind a lateral object where there is room, rotate the tip behind it and draw it out. No blind probing. Keep clear of the eardrum.\n\n**Microsuction:** for light or smooth objects when a seal is achievable; needs equipment, view and training.\n\n**Irrigation:** use body-temperature fluid at controlled pressure, only when the object and eardrum make it safe. **Never irrigate** button batteries, vegetable matter or anything that swells, suspected perforation, grommets or previous surgery without assessment, or sharp or tightly impacted objects.\n\n**Live insect:** immobilise with mineral oil or a suitable lignocaine preparation if the eardrum is intact and nothing contraindicates it, then remove under direct view."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Plan the first attempt carefully: positioning, light, assistant, right instrument.\n- A still child on a parent's lap or a wrapped child with a helper reduces risk more than any instrument.\n- Dry vegetable matter is best removed dry."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Pushing a smooth round object deeper with forceps.\n- Irrigating a seed or bean: it swells and impacts.\n- Poking blindly with a hook.\n- Missing a second object or a battery."
+    },
+    {
+      "heading": "Caveats",
+      "md": "- Antibiotic ear drops are not needed routinely after atraumatic removal.\n- If the eardrum is perforated avoid potentially ototoxic drops unless a specialist directs.\n- A painful, swollen canal may need to be revisited after a day or two when swelling settles."
+    },
+    {
+      "heading": "Complications",
+      "md": "| Problem | Response |\n|---|---|\n| Canal abrasion | Reassess, local care |\n| Otitis externa | Topical treatment when indicated |\n| Eardrum perforation | Dry-ear advice, refer |\n| Persistent hearing loss or vertigo | ENT or audiology, urgent if significant |\n| Retained object | ENT |\n| Battery injury | Emergency specialist care |"
+    },
+    {
+      "heading": "Aftercare",
+      "md": "Check hearing and the canal after removal; advise on dry ear if the canal is injured; return if pain, discharge, hearing loss or dizziness."
+    }
+  ],
+  "checklist": [
+    "Object type and time identified",
+    "Battery or sharp object excluded",
+    "Eardrum status considered",
+    "Right tool chosen for the object",
+    "Helper and light set up",
+    "One planned attempt, no blind probing",
+    "Canal and hearing rechecked",
+    "Advice and review given"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (rural Australian manual, Family Practice Manual, Part 4 chapters). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nExternal haemorrhoids lie below the dentate line under sensitive skin. A thrombosed pile is a sudden, tense, bluish, painful lump. Most settle with conservative care; excision is an option for severe pain.\n\n![External haemorrhoid](/__l5e/assets-v1/28463104-b78e-41a9-b179-875d02814861/detail-4.svg)"
+    },
+    {
+      "heading": "Compare internal and external",
+      "md": "| | Internal | Thrombosed external |\n|---|---|---|\n| Position | Above dentate line | Below dentate line |\n| Nerve supply | Visceral | Somatic |\n| Pain | Usually painless | Often severe |\n| Bleeding | Bright red on defecation | After skin breakdown |\n| Look | Prolapsing mucosa | Bluish tender lump |\n| Band ligation | Selected cases | Not appropriate |"
+    },
+    {
+      "heading": "Questions that sort the problem",
+      "md": "| Question | Why it matters |\n|---|---|\n| When did the pain start, did a lump appear suddenly? | Acute thrombosis |\n| Pain mainly with defecation? | Fissure |\n| Constant throbbing pain, fever, discharge? | Abscess or fistula |\n| Straining or constipation? | Contributing factors |\n| Blood mixed with stool, weight loss, change in bowel habit? | Exclude bowel cancer |\n| Anticoagulants? | Bleeding risk |\n| Previous anorectal surgery? | Altered anatomy |"
+    },
+    {
+      "heading": "Examination",
+      "md": "Consent, chaperone, privacy, left lateral position with hips and knees flexed. Inspect for thrombosis, fissure, fluctuance, discharge, ulcer, prolapse and suspicious lesions. Do not force a digital examination or anoscopy when pain prevents it. Think of abscess, fissure, skin tag, strangulated internal piles, cancer, melanoma, prolapse, Crohn disease, warts and varices."
+    },
+    {
+      "heading": "Conservative management (most cases)",
+      "md": "- Warm sitz baths; fibre and fluids; avoid straining and long toilet sits.\n- Soft, formed stools: stool softeners or bulking agents as appropriate.\n- Simple non-opioid analgesia; topical anaesthetic used briefly. Avoid opioids that constipate.\n- Antibiotics are not needed for uncomplicated thrombosis.\n- Review, and safety-net for worsening pain, fever, spreading redness or heavy bleeding."
+    },
+    {
+      "heading": "Indications for excision",
+      "md": "- Severe pain from a clear external thrombosis, especially early.\n- Disabling symptoms despite analgesia, or repeated episodes.\n- Patient preference after discussing alternatives and risks.\n\n**Avoid office excision when:** abscess, suspected cancer, varices, extensive circumferential disease, coagulopathy, complex previous surgery, uncertain anatomy, or insufficient training."
+    },
+    {
+      "heading": "Equipment",
+      "md": "No. 15 scalpel, tissue forceps, artery forceps, local anaesthetic with a dose plan, absorbable sutures if closing, dressings, antiseptic, drapes, light, gloves, specimen pot, sharps bin, resuscitation equipment."
+    },
+    {
+      "heading": "Technique: complete local excision (trained clinicians)",
+      "md": "1. Confirm diagnosis and site; consent including wound care and recurrence.\n2. Left lateral or suitable position; aseptic preparation.\n3. Infiltrate local anaesthetic around and beneath the pile; confirm numbness. Check your total dose; 1% lidocaine is 10 mg/mL.\n4. Mark the limits of the thrombosed tissue.\n5. Make a limited elliptical incision over it.\n6. Dissect out the clot and thrombosed tissue, preserving sphincter and healthy anoderm.\n7. Control bleeding; decide between leaving open or closing per findings.\n8. Dress and give written instructions.\n\nExcision is generally preferred to simply opening and squeezing out the clot, which has a higher chance of re-thrombosis. The traditional 48 to 72 hour window is a guide, not a rule."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Take a careful bleeding and anticoagulant history first.\n- Send tissue if the appearance is unusual.\n- Stop if you meet unexpected anatomy, uncontrolled bleeding or deeper disease."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Treating an abscess or fissure as a thrombosed pile.\n- Missing bowel symptoms that need colonoscopy.\n- Over-excising skin or damaging sphincter fibres.\n- Giving opioids and making constipation worse."
+    },
+    {
+      "heading": "Complications",
+      "md": "| Problem | Response |\n|---|---|\n| Minor bleeding | Pressure, assess |\n| Major bleeding | Urgent surgical review |\n| Infection | Look for abscess |\n| Re-thrombosis | Reassess |\n| Urinary retention | Prompt assessment |\n| Slow healing | Look for infection, diabetes |\n| Anal stenosis, incontinence | Colorectal referral |"
+    },
+    {
+      "heading": "Aftercare",
+      "md": "Soft stools, gentle cleaning after bowel motions, analgesia, review in 48 to 72 hours when appropriate, and urgent return for heavy bleeding, fever, urinary retention or increasing pain."
+    }
+  ],
+  "checklist": [
+    "Diagnosis confirmed; mimics considered",
+    "Bowel red flags asked",
+    "Anticoagulant and bleeding risk checked",
+    "Conservative care explained or excision agreed",
+    "Anaesthetic dose planned",
+    "Haemostasis checked",
+    "Written aftercare and review arranged"
+  ]
+}

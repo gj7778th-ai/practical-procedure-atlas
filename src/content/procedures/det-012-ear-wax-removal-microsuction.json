@@ -1,0 +1,52 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (Family Practice Manual, Part 4 chapters, rural manual). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nWax protects the canal. Remove it only when it causes symptoms or blocks a needed examination. Match the method to the ear.\n\n![Wax removal](/__l5e/assets-v1/787879c9-c8ee-4f34-9788-8a3bbaff87e3/set4-6.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\nMicrosuction requires continuous direct visualisation and a cooperative patient. Stop for pain, bleeding, vertigo or loss of view. Persistent hearing loss after wax clearance needs reassessment rather than repeated removal; sudden unexplained hearing loss requires urgent assessment."
+    },
+    {
+      "heading": "Indications",
+      "md": "Hearing loss, fullness, pain, or an examination that needs a clear view."
+    },
+    {
+      "heading": "Methods",
+      "md": "- **Cerumenolytic drops:** soften wax first; oil-based or water-based preparations are options.\n- **Irrigation (electronic or manual):** body-temperature fluid, controlled pressure, selected patients.\n- **Manual extraction:** curette or probe under direct vision.\n- **Microsuction:** controlled suction under magnification; needs equipment and training."
+    },
+    {
+      "heading": "When not to irrigate",
+      "md": "Known or suspected perforation, grommets, previous relevant ear surgery, active infection, or anatomical abnormality. Extra caution in diabetes, immunosuppression, or a single hearing ear."
+    },
+    {
+      "heading": "Step by step (irrigation)",
+      "md": "1. Examine the canal and eardrum; ask about perforation, surgery and discharge.\n2. Soften wax with drops for several days if hard.\n3. Position the patient; shield with a towel; use warm fluid at body temperature.\n4. Direct the stream along the canal wall, not at the eardrum; stop if pain or dizziness.\n5. Re-examine the canal and eardrum; check hearing."
+    },
+    {
+      "heading": "Microsuction",
+      "md": "Needs an operating microscope or loupe, light, suction at a controlled level, fine tips, and a still patient. Do not use blindly; stop if bleeding or pain occurs."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Time spent softening the wax saves trauma later.\n- Explain that noise and mild dizziness can occur."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Irrigating a perforated ear.\n- Using high pressure or cold fluid.\n- Ear candling is not recommended."
+    },
+    {
+      "heading": "Complications",
+      "md": "Canal trauma, bleeding, otitis externa, vertigo, perforation, persistent hearing loss. Re-examine after removal."
+    }
+  ],
+  "checklist": [
+    "Indication confirmed",
+    "Perforation and surgery excluded for irrigation",
+    "Wax softened if hard",
+    "Warm fluid, gentle direction",
+    "Canal and drum re-examined",
+    "Complication advice given"
+  ]
+}

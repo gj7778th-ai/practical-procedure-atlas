@@ -1,0 +1,56 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (rural Australian manual, Family Practice Manual, Part 4 chapters). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nTicks should come off whole and as early as possible. The aim is to take the mouthparts without squeezing the body, which can push the tick's contents into the patient.\n\n![Tick removal](/__l5e/assets-v1/72310cd8-5855-4dcc-b31e-af784a8ecf18/detail-3.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\n**Australian practice priority — kill the tick in place before removal.** Disturbing or squeezing a live tick can provoke an allergic reaction. The forceps-first sequence retained below is source text, not the preferred first step in Australian practice. Follow current Australian allergy guidance and the tick-killing product instructions; do not apply a skin freezing product in the ear canal or near the eye. A tick in either site needs appropriately equipped clinical assessment. A patient with known tick allergy should seek medical help rather than attempt removal. For breathing difficulty, collapse or other signs of anaphylaxis, use the emergency anaphylaxis protocol and call emergency services. Do not dig out retained mouthparts aggressively; assess locally and avoid additional skin injury."
+    },
+    {
+      "heading": "Indications",
+      "md": "- Any attached tick on skin; also a tick in the ear canal.\n- Remove as soon as found."
+    },
+    {
+      "heading": "Equipment",
+      "md": "- Sterile dressing pack for a clean field and normal saline.\n- A tick remover or fine pointed tweezers, preferably curved. **Household tweezers can squeeze the tick.**\n- For a tick in the ear: anaesthetic drops (for example tetracaine) per local guidance.\n- Soap and water or an alcohol wipe."
+    },
+    {
+      "heading": "Technique: tick on skin",
+      "md": "1. Lay out the clean field and equipment; gloves.\n2. Grasp the tick **firmly by its mouthparts as close to the skin as possible**.\n3. Pull straight up with steady pressure, without twisting or crushing.\n4. Check that the mouthparts have come out with the body.\n5. Clean the bite and your hands with soap and water or alcohol."
+    },
+    {
+      "heading": "Technique: tick in the ear",
+      "md": "- If it is safe and visible, remove as for skin.\n- Otherwise, instil anaesthetic drops to kill or relax it and then remove under direct vision or refer to ENT."
+    },
+    {
+      "heading": "Alternate method: kill in place first",
+      "md": "Considered when forceful removal might increase allergic reaction.\n- **Large tick:** apply a freezing agent containing ether, wait about 10 minutes for the tick to die, then remove with fine forceps or a tick remover.\n- **Small tick or larva:** apply permethrin cream at least twice, waiting a minute between applications; wait for them to die or cover with a dressing overnight; then remove."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Do not squeeze, crush or puncture the body.\n- Keep the tick if species or area advice may matter, per local protocol.\n- Note the site, date and approximate time attached."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Using household tweezers.\n- Leaving mouthparts in the skin.\n- Burning, smothering with oils or twisting, which may stress the tick."
+    },
+    {
+      "heading": "Caveats",
+      "md": "- On the east coast of mainland Australia and in Tasmania ticks can carry the bacteria that cause tick typhus: advise review for fever, rash or flu-like illness in the weeks after.\n- Ticks can also cause allergic reactions, and paralysis tick bites can cause progressive weakness: take any limb weakness or unsteadiness seriously. Check local public-health advice."
+    },
+    {
+      "heading": "Aftercare",
+      "md": "Clean well, give warning signs for infection and tick-borne illness, and arrange review if symptoms develop."
+    }
+  ],
+  "checklist": [
+    "Clean field and correct tool",
+    "Grasped at the mouthparts, close to skin",
+    "Pulled straight up without crushing",
+    "Mouthparts confirmed removed",
+    "Bite and hands cleaned",
+    "Fever, rash and allergy advice given"
+  ]
+}

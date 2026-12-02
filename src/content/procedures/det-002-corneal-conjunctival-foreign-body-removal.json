@@ -1,0 +1,54 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (rural Australian manual, Family Practice Manual, Part 4 chapters). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nMost surface foreign bodies are metal flecks, grit or plant material. The key task is separating a simple surface problem from an open-globe injury before any instrument touches the eye.\n\n![Corneal foreign body](/__l5e/assets-v1/d7bad098-f969-4ef7-9c47-843772971a8a/detail-2.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\nA high-velocity mechanism can indicate an intraocular foreign body despite a small surface mark or a negative Seidel test. If penetration is suspected, apply a rigid shield without pressure and arrange emergency ophthalmology; do not remove the embedded object, irrigate, evert the lid or measure pressure."
+    },
+    {
+      "heading": "Indications",
+      "md": "- Foreign body sensation, watering, photophobia after grinding, drilling, hammering metal, welding, gardening or contact-lens use.\n- A visible particle on the cornea or conjunctiva, or under the upper lid."
+    },
+    {
+      "heading": "Emergency referral instead of removal",
+      "md": "- Suspected globe penetration, a high-velocity intraocular foreign body, deeply embedded or large corneal material.\n- Significant visual loss, hyphaema, corneal ulcer or infiltrate, irregular pupil, or an uncertain injury.\n- For suspected open globe: **rigid shield, no pressure, no tonometry, no unnecessary manipulation, emergency ophthalmology.**"
+    },
+    {
+      "heading": "History and findings that guide you",
+      "md": "| Finding | Think of |\n|---|---|\n| Sensation on blinking | Particle under the upper lid |\n| Vertical linear corneal scratches | Particle under the upper lid |\n| Metal speck on cornea | Corneal foreign body |\n| Brown-orange ring | Rust ring |\n| Severe photophobia | Corneal injury or anterior uveitis |\n| Reduced vision | Significant injury |\n| Irregular pupil | Possible penetration |\n| Positive Seidel test | Aqueous leak: penetration |\n\nA negative Seidel test does not reliably exclude penetration."
+    },
+    {
+      "heading": "Equipment",
+      "md": "Slit lamp or good light and magnification, fluorescein strips, topical anaesthetic drops, sterile saline, cotton-tipped applicators, corneal spud or needle, ophthalmic burr (trained users), rigid shield."
+    },
+    {
+      "heading": "Technique",
+      "md": "1. Record visual acuity in each eye before any intervention.\n2. Instil topical anaesthetic; examine with a light and fluorescein under cobalt blue.\n3. **Evert the upper lid** (only if no suspected penetration): ask the patient to look down; hold the lashes gently; use an applicator as a fulcrum above the tarsal plate; fold the lid back; inspect and remove loose material; return the lid.\n4. **Irrigate** loose conjunctival particles with sterile saline and reassess.\n5. **Moistened cotton applicator** for loose superficial particles under direct view; avoid repeated rubbing of the cornea.\n6. **Needle or spud** (trained operators only): stable head, magnification, tangential approach to a superficial embedded particle.\n7. **Rust ring:** a superficial ring can be removed with an appropriate instrument; central, deep or extensive rings go to ophthalmology.\n8. Re-stain with fluorescein to document any epithelial defect and record acuity afterwards."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Stabilise the head against a headrest and brace your hand.\n- Warn the patient that the eye will be anaesthetised and may be blurry and gritty afterwards.\n- Document size and site of any epithelial defect."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Everting the lid when penetration is possible.\n- Removing a deep or central particle without the skills.\n- Missing multiple particles from grinding.\n- Dispensing topical anaesthetic for the patient to use at home."
+    },
+    {
+      "heading": "Caveats and aftercare",
+      "md": "- Antibiotic ointment is sometimes used for uncomplicated epithelial defects, commonly for a short course per local guidance; follow current protocols.\n- Oral analgesia is usually enough. Avoid topical steroids unless an eye specialist directs them.\n- **Contact-lens wearers** with a painful red eye or infiltrate need urgent assessment for infectious keratitis, including Pseudomonas.\n- Review the next day or two; sooner for worsening pain, reduced vision, discharge or photophobia."
+    }
+  ],
+  "checklist": [
+    "Visual acuity recorded both eyes",
+    "Open globe excluded",
+    "Topical anaesthetic given",
+    "Upper lid everted if safe",
+    "Right removal method for depth and skill",
+    "Rust ring dealt with or referred",
+    "Fluorescein re-check",
+    "Aftercare and review given"
+  ]
+}

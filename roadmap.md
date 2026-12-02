@@ -8,3 +8,4 @@
 
 - [x] Integrate uploaded Batch 5: six detailed chapters and six diagrams; verify library, checklists and mobile display.
 - [x] Checked @gp atlas destination: current GP Procedures Atlas; no other accessible project named GP Atlas.
+- [ ] Integrate earlier uploaded Batches 3 and 4: thirteen detailed sheets, original illustrations, source-preserving safety clarifications and navigation checks.

@@ -1,0 +1,39 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (Family Practice Manual, Part 4 chapters, rural manual). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nExosome products are marketed for skin rejuvenation, hair and scars. Your sources list them only as experimental applications with safety concerns, so this sheet is a caution and decision aid, not a technique.\n\n"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\nThis sheet deliberately contains no administration technique or recommended dose. Do not inject an unapproved exosome product or assume that a topical cosmetic product is suitable for injection or use through disrupted skin. Check the current regulator status for the specific product and intended route; research use requires the applicable clinical-trial and governance approvals."
+    },
+    {
+      "heading": "What the evidence supports",
+      "md": "- The sources describe these uses as experimental and insufficiently established.\n- There is no validated step-by-step clinical protocol to teach."
+    },
+    {
+      "heading": "Questions to ask before offering or recommending",
+      "md": "1. Is the product approved for the intended use and route in your country? Check the national regulator; many marketed exosome products are not approved therapeutic goods (verify current status with the TGA).\n2. Where is it made, how is it characterised, and how is sterility and infectious-risk controlled?\n3. What human evidence exists for this indication, and is it from independent trials?\n4. Can the patient give properly informed consent about uncertainty and unknown risks?"
+    },
+    {
+      "heading": "Possible harms to discuss",
+      "md": "Infection, immune or allergic reactions, granulomas, product contamination, lack of regulatory recourse, and unknown long-term effects. These are general concerns for unapproved injectables, not findings from your sources."
+    },
+    {
+      "heading": "Safer approach",
+      "md": "- Treat as research or declined unless approved and supported.\n- Offer established options for the same concern, such as laser or microneedling with a documented evidence base, sun protection, retinoids and scar treatments.\n- Document the discussion and the patient's decision."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Relying on marketing claims.\n- Injecting unapproved products or mixing them with dermal procedures.\n- Overselling results."
+    }
+  ],
+  "checklist": [
+    "Approval status checked",
+    "Evidence reviewed",
+    "Consent covers uncertainty",
+    "Established options offered",
+    "Discussion documented"
+  ]
+}

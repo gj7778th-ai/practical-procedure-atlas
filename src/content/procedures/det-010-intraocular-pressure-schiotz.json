@@ -1,0 +1,54 @@
+{
+  "sections": [
+    {
+      "heading": "Overview",
+      "md": "> Detailed teaching draft in original wording from your uploaded sources (Family Practice Manual, Part 4 chapters, rural manual). Not a substitute for supervised training. Use current Australian guidance and the supervised protocols of your service.\n\nThe Schiotz tonometer estimates intraocular pressure by how far a weighted plunger indents the anaesthetised cornea. It is simple and portable. Modern eye clinics usually use applanation or other devices, so treat this as a basic or remote-practice option and refer abnormal results.\n\n![Schiotz tonometry](/__l5e/assets-v1/868607c7-5ca5-4751-9e49-6291d21a8d4f/set4-4.svg)"
+    },
+    {
+      "heading": "Clinical safety context — Atlas clarification",
+      "md": "> **Training and escalation:** Invasive procedures require appropriate training, supervision, equipment and a plan for complications. Source technique descriptions do not replace an emergency service protocol.\n\n**Pressure alone does not diagnose or exclude glaucoma.** A reading within the usual range does not exclude optic nerve disease; raised pressure is not by itself a diagnosis of glaucoma. Acute angle-closure symptoms require emergency ophthalmology even before a reliable measurement is available. Schiotz indentation tonometry is affected by ocular rigidity and technique; confirm abnormal or uncertain findings using an appropriate modern method. Follow the device instructions for supine positioning, weight selection and its matching conversion table: never assume that adding 7.5 g to an existing weight is correct. Use manufacturer-approved cleaning and disinfection between patients, not an alcohol wipe alone unless validated for that instrument."
+    },
+    {
+      "heading": "Indications",
+      "md": "- Suspected raised pressure (painful red eye with a hazy cornea suggests acute angle closure: an emergency), glaucoma screening where other tools are unavailable, and follow-up as directed."
+    },
+    {
+      "heading": "Do not use",
+      "md": "- Suspected open-globe injury: no pressure on the eye and no tonometry.\n- Active conjunctivitis or an infected eye: the instrument can spread infection.\n- Corneal ulcer, abrasion or recent eye surgery without specialist approval."
+    },
+    {
+      "heading": "Equipment",
+      "md": "Schiotz tonometer with test plate and weights (5.5 g, 7.5 g), calibration table, topical anaesthetic drops, alcohol swabs, pipe cleaner."
+    },
+    {
+      "heading": "Step by step",
+      "md": "1. Check calibration: place the footplate on the test plate; it should read 0.\n2. Start with the 5.5 g weight.\n3. Position the patient looking at a fixed point on the ceiling, lying flat or seated with the head tilted back.\n4. Instil topical anaesthetic in each eye.\n5. Spread the eyelids with your other hand, **without pressing on the globe**.\n6. Hold the instrument vertically between thumb and index finger with the scale facing you.\n7. Lower it onto the cornea until the footplate rests on it, then read the scale.\n8. Use the calibration table to convert the reading to mmHg. **A lower scale reading means a higher pressure.**\n9. If the reading is below 5, add the 7.5 g weight and repeat.\n10. Clean the plunger and footplate afterwards."
+    },
+    {
+      "heading": "Interpret",
+      "md": "Normal pressure is below 21 mmHg. Record the weight used and reading for each eye. A raised pressure, a large difference between eyes, or any symptoms of angle closure needs ophthalmology advice."
+    },
+    {
+      "heading": "Tips",
+      "md": "- Keep the patient relaxed and the instrument vertical; a tilted instrument gives wrong readings.\n- Do not press on the lids or globe: pressure raises the reading.\n- Measure each eye the same way and same posture."
+    },
+    {
+      "heading": "Pitfalls",
+      "md": "- Skipping calibration.\n- Squeezing the lids.\n- Forgetting to clean between patients.\n- Using it on a painful, possibly injured eye."
+    },
+    {
+      "heading": "Aftercare",
+      "md": "Warn that the eye is numb; avoid rubbing until sensation returns (about an hour); advise on red-flag symptoms: increasing pain, reduced vision, halos, vomiting."
+    }
+  ],
+  "checklist": [
+    "Open-globe injury and infection excluded",
+    "Tonometer calibrated to 0",
+    "Anaesthetic given",
+    "Lids spread without pressure",
+    "Instrument vertical, scale read",
+    "Weight and mmHg recorded for each eye",
+    "Instrument cleaned",
+    "Result acted on or referred"
+  ]
+}
