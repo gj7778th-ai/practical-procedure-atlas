@@ -5,6 +5,18 @@
       "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- The aim is the minimum support that lets the wound heal, with edges slightly everted.\n- Needle enters and leaves the skin at 90°, so tension is spread through the full skin thickness.\n\n![Suture patterns](/__l5e/assets-v1/07b1a0fe-5e56-45de-86c0-2ad81e4ce402/fundamentals-05.svg)"
     },
     {
+      "heading": "Vertical mattress suture (Donati)",
+      "md": "![Vertical mattress suture (Donati)](/images/procedures/vertical-mattress-far-far-near-near.png)\n\nFollow A–B for the deeper far-far bite, then B–C externally, C–D for the shallow near-near return, and tie the two ends on the starting side. Useful where edge eversion is difficult. Avoid excessive tension, fragile or poorly perfused tissue, and prolonged retention that can leave stitch marks. Reference: [Merck Manual, vertical mattress suture](https://www.merckmanuals.com/professional/multimedia/image/vertical-mattress-suture)."
+    },
+    {
+      "heading": "Horizontal mattress suture",
+      "md": "![Horizontal mattress suture](/images/procedures/horizontal-mattress-suture-path.png)\n\nTake a transverse bite A–B, advance along the same side to C and return across the wound C–D in a parallel plane. Tie on the starting side. The diagram is a top-view projection: dashed segments indicate the concealed needle path across the wound. Distributes tension in selected wounds; excessive tightness can compromise skin perfusion."
+    },
+    {
+      "heading": "Aberdeen knot: terminating continuous closure",
+      "md": "![Aberdeen knot: terminating continuous closure](/images/procedures/aberdeen-knot-loop-through-loop.png)\n\nThis enlarged cord illustration demonstrates the loop-through-loop principle, not the exact appearance or placement of a finished clinical knot. Start from the final loose loop of an actual continuous suture. Draw a bight of the working strand through the previous loop, tighten the previous loop, repeat, then finish by passing the free end through the last loop. The chain is not a separate closure pattern. A laboratory study using 0-PDS found three throws and two turns reliable; this is material-specific evidence, not a universal prescription. Refer to the original illustrated technique and practise under supervision: [Stott et al., The ultimate Aberdeen knot (2007)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2121271/)."
+    },
+    {
       "heading": "Continuous and running locked skin sutures",
       "md": "![Continuous and running locked skin sutures](/images/procedures/continuous-and-running-locked-sutures.png)\n\nUse simple continuous closure for selected clean linear wounds with evenly distributed low tension. A running locked stitch may aid haemostasis in selected wounds but may compromise perfusion if overtightened. The illustration is schematic; keep bites symmetrical, and avoid blanching."
     },
