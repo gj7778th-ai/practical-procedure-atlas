@@ -13,7 +13,7 @@
    "07"
   ],
   "slug": "sheet-001-surgical-instruments-theatre-preparation-asepsis",
-  "keywords": "adson adson-brown atraumatic autoclaved bilateral bipolar blunt-tipped carbide category cautery compared competency compromising cross-serrated crush curved cutting delicate dermis description diathermy difficulty disposables dissecting dissection edges elevation essential extra eyelid facial fitted forceps fundamentals gillies golden grasp haemostasis handle handling heavy hegar holder holders hooks infection joseph lateral mayo-hegar micro-toothed microvasculature minimal minimises monopolar necrosis needle needles never objective parameter precise safety scalp scalpel scissors sharp single-use smooth standard steam sterile sterilisation stevens subcutaneous subdermal surgical suture teeth tenotomy theatre thermal tissue toothed tungsten undermining unilateral without",
+  "keywords": "adson adson-brown atraumatic autoclaved bilateral bipolar blunt-tipped carbide category cautery compared competency compromising cross-serrated crush curved cutting delicate dermis description diathermy difficulty disposables dissecting dissection edges elevation essential extra eyelid facial fitted forceps fundamentals gillies golden grasp haemostasis handle handling heavy hegar holder holders hooks infection joseph lateral mayo-hegar micro-toothed microvasculature minimal minimises monopolar necrosis needle needles never objective parameter precise safety scalp scalpel scissors sharp single-use smooth standard steam sterile sterilisation stevens subcutaneous subdermal surgical suture teeth tenotomy theatre thermal tissue toothed tungsten undermining unilateral without farabeuf langenbeck retractor retractors senn volkmann rake skin hook single-prong double-prong prongs wound retraction exposure",
   "cards": [
    {
     "q": "**Category**",
@@ -69,6 +69,31 @@
     "q": "Haemostasis",
     "a": "Bipolar diathermy forceps (minimises lateral thermal necrosis compared to monopolar cautery).",
     "h": "The Standard Minor Surgery Set"
+   },
+   {
+    "q": "Langenbeck retractor",
+    "a": "Single broad right-angled blade on a handle; used for wound-edge and deeper soft-tissue retraction.",
+    "h": "Retractors and Skin Hooks"
+   },
+   {
+    "q": "Senn retractor",
+    "a": "Double-ended instrument with a small right-angled blade at one end and blunt or sharp prongs at the other.",
+    "h": "Retractors and Skin Hooks"
+   },
+   {
+    "q": "Farabeuf retractor",
+    "a": "Small double-ended, right-angled flat retractor, commonly used as a pair for opposing wound edges.",
+    "h": "Retractors and Skin Hooks"
+   },
+   {
+    "q": "Volkmann rake retractor",
+    "a": "A curved multi-pronged rake retractor; keep sharp prongs controlled and under direct vision.",
+    "h": "Retractors and Skin Hooks"
+   },
+   {
+    "q": "Single- and double-prong skin hooks",
+    "a": "Fine hooks for precise, low-force skin-edge elevation; select the prong configuration to distribute traction without tearing.",
+    "h": "Retractors and Skin Hooks"
    }
   ],
   "hasChecklist": true
