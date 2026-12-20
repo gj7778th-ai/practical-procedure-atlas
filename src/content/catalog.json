@@ -3164,21 +3164,42 @@
   {
     "code": "Procedure 004",
     "num": 4,
-    "title": "Peripheral IV cannulation",
+    "title": "Peripheral IV Cannulation — Assessment, Insertion & Complications",
     "section": "paediatrics",
     "kind": "source",
     "source": "Source manual",
     "difficulty": null,
-    "summary": "This procedure is held in your original source manual (source pages 25–27). The page images, figures and tables are shown in the source companion below. A rewritten Australian-practice sheet has not yet been recovered for this procedure",
+    "summary": "Comprehensive peripheral IV cannulation guide: vein assessment, site selection, insertion, patency confirmation, difficult access, paediatric considerations, complications and ongoing care.",
     "plates": [],
     "sourcePdf": {
       "file": "procedures_001-030_source_companion",
       "page": 9
     },
     "slug": "procedure-004-peripheral-iv-cannulation",
-    "keywords": "african australian australian-practice below companion current figures historical images manual original pages procedure protocols recommendations recovered rewritten sheet shown source south tables treated",
-    "cards": [],
-    "hasChecklist": false
+    "keywords": "peripheral intravenous cannula cannulation PIVC IV access vein assessment site selection dorsal hand cephalic basilic forearm antecubital fossa tourniquet asepsis antiseptic insertion flashback flush patency infiltration extravasation phlebitis infection haematoma arterial puncture nerve injury ultrasound guided paediatric neonatal vascular access dressing removal documentation",
+    "cards": [
+      {
+        "q": "What should be assessed before cannulation?",
+        "a": "Indication and therapy suitability, allergies and history, limb restrictions, vein course, compressibility, depth, skin condition and distal circulation.",
+        "h": "Anatomical assessment and site selection"
+      },
+      {
+        "q": "Does flashback alone confirm a functioning cannula?",
+        "a": "No. It supports venous entry but does not prove the catheter is fully intravascular or patent. Confirm using device-specific technique and gentle assessment.",
+        "h": "Confirmation of placement and patency"
+      },
+      {
+        "q": "What should be done if extravasation is suspected?",
+        "a": "Stop the infusion immediately, do not flush, and follow the specific drug extravasation protocol. Leave the cannula in place initially if aspiration or antidote delivery may be needed.",
+        "h": "Complications — recognition and response"
+      },
+      {
+        "q": "When should a peripheral cannula be removed?",
+        "a": "When no longer clinically indicated, or if malfunctioning, infected or complicated, in accordance with local policy.",
+        "h": "Ongoing care, review and removal"
+      }
+    ],
+    "hasChecklist": true
   },
   {
     "code": "Procedure 005",
