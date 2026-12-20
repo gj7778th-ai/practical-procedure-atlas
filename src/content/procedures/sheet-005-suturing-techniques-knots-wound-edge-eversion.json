@@ -5,6 +5,22 @@
       "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- The aim is the minimum support that lets the wound heal, with edges slightly everted.\n- Needle enters and leaves the skin at 90°, so tension is spread through the full skin thickness.\n\n![Suture patterns](/__l5e/assets-v1/07b1a0fe-5e56-45de-86c0-2ad81e4ce402/fundamentals-05.svg)"
     },
     {
+      "heading": "Half-buried corner stitch",
+      "md": "![Half-buried corner stitch](/images/procedures/corner-suture-intradermal-path.png)\n\nFor selected V- or Y-shaped flap wounds, position the two external punctures on intact skin lateral to the apex. Pass through the flap tip within the dermis, avoiding an epidermal puncture, and tie gently on intact skin. Assess flap viability and avoid excessive tension. [Merck Manual: horizontal mattress and corner suture](https://www.merckmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-repair-a-laceration-with-horizontal-mattress-sutures)."
+    },
+    {
+      "heading": "Percutaneous purse-string suture",
+      "md": "![Percutaneous purse-string suture](/images/procedures/purse-string-cutaneous-defect.png)\n\nA running circumferential suture gathers skin around a selected round defect, reducing its diameter. It can leave temporary puckering and may require partial healing by secondary intention. Avoid excessive tension and cosmetic distortion; consider alternative closure or referral for complex defects."
+    },
+    {
+      "heading": "Figure-of-eight stitch",
+      "md": "![Figure-of-eight stitch](/images/procedures/figure-of-eight-haemostatic-stitch.png)\n\nA cruciate pattern can approximate selected tissue or assist local haemostasis when the bleeding source is identified. Dashed lines indicate concealed paths, not prescribed bite depths. Direct pressure and appropriate targeted haemostasis remain important. Avoid blind suturing near critical structures and escalate uncontrolled bleeding."
+    },
+    {
+      "heading": "Far-near, near-far pulley suture",
+      "md": "![Far-near, near-far pulley suture](/images/procedures/far-near-near-far-pulley-suture.png)\n\nTop-view schematic: first bite goes from far on one edge to near on the opposite edge, second from near to far, returning the thread to the opposite side for tying. May temporarily approximate selected wounds while deep dermal closure is placed; remove temporary pulley after definitive closure when appropriate. Do not force an excessively tight closure. [RACGP: Plastic surgery made easy](https://www.racgp.org.au/getattachment/68aeeab4-7c2d-4ace-a62f-6cc90912db9f/attachment.aspx)."
+    },
+    {
       "heading": "Vertical mattress suture (Donati)",
       "md": "![Vertical mattress suture (Donati)](/images/procedures/vertical-mattress-far-far-near-near.png)\n\nFollow A–B for the deeper far-far bite, then B–C externally, C–D for the shallow near-near return, and tie the two ends on the starting side. Useful where edge eversion is difficult. Avoid excessive tension, fragile or poorly perfused tissue, and prolonged retention that can leave stitch marks. Reference: [Merck Manual, vertical mattress suture](https://www.merckmanuals.com/professional/multimedia/image/vertical-mattress-suture)."
     },
