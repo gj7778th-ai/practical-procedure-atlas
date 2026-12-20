@@ -1,9 +1,65 @@
 {
- "sections": [
-  {
-   "heading": "About this procedure",
-   "md": "This procedure is held in your **original source manual** (source pages 28–29). The page images, figures and tables are shown in the source companion below. A rewritten Australian-practice sheet has not yet been recovered for this procedure.\n\n> Historical recommendations in the source must not be treated as current Australian protocols."
-  }
- ],
- "checklist": []
+  "sections": [
+    {
+      "heading": "Purpose, indications and scope",
+      "md": "Intraosseous (IO) access provides rapid, temporary access to the non-collapsible venous circulation through the marrow space. It is used in time-critical emergencies when intravenous access cannot be obtained promptly or is impractical. It is an emergency access route for appropriately trained clinicians, not routine vascular access.\n\nConsider IO access in cardiac arrest, shock, severe trauma, status epilepticus or other critical illness when IV access is delayed or unsuccessful. Do not allow repeated IV attempts to delay life-saving treatment. Follow current Australian state/territory ambulance, hospital and health-service protocols and the specific device instructions. IO access is a bridge: establish definitive vascular access as soon as clinically appropriate."
+    },
+    {
+      "heading": "Contraindications, cautions and site selection",
+      "md": "Do not insert through a fracture, infected/burned skin, or a limb with known local pathology that makes placement unsafe. Avoid a bone with a recent IO attempt, orthopaedic hardware or previous significant injury at the intended site. Consider conditions affecting bone integrity and landmarks; seek senior advice if uncertain. Do not use a limb with suspected compartment syndrome or compromised distal perfusion without urgent specialist direction.\n\nCommon sites depend on age, device and local protocol:\n- **Proximal tibia:** anteromedial flat surface below the tibial tuberosity; commonly used in adults and children with suitable anatomy.\n- **Distal tibia:** medial distal tibia above the medial malleolus, avoiding the joint and growth plate.\n- **Proximal humerus:** humeral head region; requires accurate landmarking, suitable patient positioning and a device approved for the patient.\n- **Distal femur:** used in selected paediatric settings under age-specific protocols.\n- **Sternum:** only with a purpose-designed sternal IO device and specific training; never use a standard limb IO needle.\n\nSite availability and age limits vary by device. Confirm the manufacturer's approved sites and local protocol before use."
+    },
+    {
+      "heading": "Landmarks and anatomical assessment",
+      "md": "**Proximal tibia:** identify the tibial tuberosity and the broad, flat anteromedial tibial surface. The entry point is generally below the tuberosity and medial to the tibial crest, but exact distances and age-specific landmarks must follow the device instructions and local protocol. Avoid the physis in children.\n\n**Distal tibia:** identify the medial malleolus and the flat medial tibial surface proximal to it. Avoid the ankle joint and growth plate.\n\n**Proximal humerus:** identify the greater tubercle/humeral head region with the arm positioned as required by the device. The site is deeper and landmarking is less forgiving; use only if trained and permitted by protocol.\n\nBefore insertion, inspect for skin injury, infection, swelling, deformity, previous puncture, hardware and fracture. Palpate bony landmarks rather than relying on visual estimation. In paediatric patients, explicitly identify and avoid the growth plate. If landmarks cannot be confidently identified, choose another suitable site or seek experienced assistance."
+    },
+    {
+      "heading": "Equipment and preparation",
+      "md": "Use an approved IO driver and needle set matched to the patient's age, size, anatomy and tissue depth. Prepare antiseptic, gloves, dressing/stabilisation device, extension tubing, compatible flush, syringe, sharps container and monitoring equipment. Have analgesia available for conscious patients according to protocol.\n\nCheck the device packaging, expiry, needle length and manufacturer's depth/selection guidance. Ensure the needle is long enough to reach the marrow cavity but not so long that it risks penetrating the far cortex. Use a safety-engineered device and maintain aseptic technique. Prepare resuscitation equipment and ensure the IO line can be secured and monitored."
+    },
+    {
+      "heading": "Patient preparation, consent and analgesia",
+      "md": "In an immediately life-threatening emergency, act under the applicable emergency consent framework and local policy; explain briefly where feasible. In a conscious patient, IO insertion and infusion can be painful. Explain that pain may increase during flushing and infusion. Provide appropriate systemic analgesia and, where indicated, intraosseous lidocaine only under a current approved protocol, after checking contraindications, dose limits and cumulative local anaesthetic exposure. Do not improvise a dose from memory or apply an adult regimen to a child.\n\nPosition the limb to expose and stabilise the chosen site. Use an assistant where possible. Maintain monitoring and reassess the patient throughout."
+    },
+    {
+      "heading": "Insertion — general device principles",
+      "md": "The exact sequence varies between manual and powered devices. Follow the manufacturer's instructions and local training pathway; the steps below are a conceptual safety sequence, not a substitute for hands-on competency.\n\n1. Confirm indication, patient/site, device suitability and absence of a local contraindication.\n2. Expose, identify and stabilise the selected bony landmark.\n3. Prepare the skin with approved antiseptic and allow it to dry; use aseptic technique.\n4. Select the correct needle length and device setting for the patient's anatomy.\n5. Position the needle perpendicular to the selected flat bone surface unless the device instructions specify otherwise.\n6. Advance using the device-specific method while maintaining control. Stop when the expected loss of resistance or other device-defined endpoint is reached; do not continue driving once seated.\n7. Remove the driver, stabilise the needle and remove the stylet safely into an approved sharps container.\n8. Attach primed extension tubing and aspirate if recommended by the device/protocol. Marrow aspiration may support placement but is not always obtainable.\n9. Flush using the approved protocol while observing the site and limb. Do not force against resistance.\n10. Secure the device, label/document it and commence prescribed therapy only after placement assessment."
+    },
+    {
+      "heading": "Confirming placement and patency",
+      "md": "No single sign should be used in isolation. Assess a combination of:\n- Needle is stable and stands securely in the bone.\n- Aspiration of marrow/blood, if obtainable and recommended by the device.\n- A controlled flush can be delivered without abnormal resistance.\n- No swelling, leakage or increasing tissue tension around the insertion site.\n- No evidence of extravasation or compartment syndrome.\n- Clinical response and delivery of therapy are consistent with the intended route.\n\nAspirate may not be obtainable despite correct placement. Conversely, aspiration alone does not guarantee safe infusion. If there is resistance, swelling, leakage, instability or uncertainty, stop infusion and reassess immediately. Never force a flush."
+    },
+    {
+      "heading": "Infusion, monitoring and analgesia",
+      "md": "IO access can deliver many emergency fluids and medicines when administered according to protocol, but drug choice, concentration, flush volume, infusion pressure and rate must follow the current resuscitation guideline and device instructions. Do not assume every medicine or formulation is suitable for IO administration.\n\nMonitor the insertion site and entire limb for swelling, coolness, blanching, leakage, pain, altered perfusion or increasing tissue tension. Check distal neurovascular status where feasible and reassess after movement or transfer. Pressure-assisted infusion may be required for some therapies, but only when authorised and with ongoing observation. In conscious patients, treat infusion-related pain using an approved analgesia protocol. Record response and complications."
+    },
+    {
+      "heading": "Complications and immediate response",
+      "md": "| Complication | Warning signs | Response |\n|---|---|---|\n| Extravasation / malposition | Swelling, leakage, coolness, blanching, pain or poor flow | Stop infusion immediately; do not force flush; assess limb and escalate |\n| Compartment syndrome | Severe or escalating pain, tense swelling, pain on passive stretch, paraesthesia or impaired perfusion | Stop infusion, urgent senior/surgical assessment; do not wait for late signs |\n| Fracture | New deformity, instability or unexpected movement at insertion site | Stop use, immobilise and urgently reassess |\n| Infection | Local erythema, discharge, fever or systemic features | Stop/remove according to policy and assess/treat infection |\n| Dislodgement | Needle movement, instability, leakage or loss of patency | Stop infusion, stabilise/replace at a new appropriate site |\n| Growth-plate injury | Paediatric insertion too close to physis or suspected physeal injury | Stop use and obtain urgent specialist assessment |\n| Bone injury / needle breakage | Unexpected resistance, damaged device or retained fragment | Stop, immobilise, escalate and follow device incident pathway |\n| Pain | Significant insertion or infusion pain | Reassess placement and provide protocol-based analgesia |\n\nSuspected extravasation or compartment syndrome requires immediate action. Do not continue infusion to “test” a questionable line."
+    },
+    {
+      "heading": "Removal, duration and transition to definitive access",
+      "md": "IO access is temporary. Establish IV, central or other definitive access as soon as clinically appropriate and remove the IO device according to device instructions and local policy. Maximum dwell time is device- and policy-dependent; do not rely on a universal fixed time. Remove earlier if complications, malposition or infection are suspected.\n\nRemoval technique varies by device. Stabilise the limb and remove the needle in the direction and manner specified by the manufacturer; do not rock or bend it. Apply a sterile dressing and pressure as needed. Inspect the removed device for completeness and document the time and reason for removal. Continue to monitor the site and limb after removal."
+    },
+    {
+      "heading": "Documentation, handover and quality assurance",
+      "md": "Document indication and urgency, site and side, device and needle size, operator, date/time, number of attempts, landmark assessment, insertion outcome, aspiration/flush findings, analgesia, infusions/medicines administered, monitoring, complications, escalation and removal. Communicate IO status clearly at handover, including the need for frequent site checks and prompt transition to definitive access.\n\nReport device failure, needle damage, suspected malposition and adverse events through the local incident system. Ensure ongoing competency through approved training, simulation and supervised clinical practice."
+    },
+    {
+      "heading": "Competency and safety checklist",
+      "md": "- [ ] Time-critical indication established; IV attempts will not cause harmful delay.\n- [ ] Device, needle length and approved site appropriate for patient and age.\n- [ ] Local contraindications and previous IO attempts checked.\n- [ ] Bony landmarks identified; growth plate avoided in children.\n- [ ] Skin antisepsis and aseptic technique performed.\n- [ ] Device inserted according to manufacturer instructions and training.\n- [ ] Stylet safely disposed of; device secured.\n- [ ] Placement assessed using stability, flush, site and clinical findings.\n- [ ] Infusion monitored for pain, swelling, leakage and compartment syndrome.\n- [ ] Analgesia considered for conscious patient under approved protocol.\n- [ ] Definitive access and timely removal plan documented.\n- [ ] Procedure, therapy, reassessments and handover documented."
+    }
+  ],
+  "checklist": [
+    "Emergency indication and urgency confirmed",
+    "Patient and site assessed for contraindications",
+    "Approved device and needle length selected",
+    "Bony landmarks identified; growth plate avoided where relevant",
+    "Aseptic preparation completed",
+    "Insertion performed according to device instructions",
+    "Device secured and placement assessed",
+    "Infusion monitored for extravasation and compartment syndrome",
+    "Analgesia considered for conscious patient",
+    "Definitive access and removal plan established",
+    "Procedure and handover documented"
+  ]
 }
