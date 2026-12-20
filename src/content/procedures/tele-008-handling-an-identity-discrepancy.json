@@ -1,0 +1,9 @@
+{
+ "sections": [
+  {
+   "heading": "Communication and clinical safety",
+   "md": "\n\nEmail address does not match (gentle correction)\n\nStep\n\nPhrase\n\nFlagging the mismatch\n\nThank you for that. Now, just looking closely at your contact details, I have your email listed here as [old email], but you just mentioned it's [new email].\n\nPath 1 — typo check\n\nCould we just double-check that spelling together to ensure I haven't made a typo on my screen?\n\nPath 2 — history check\n\nHave you recently updated your email address, or has our system perhaps logged an old one?\n\nPath 3 — instant resolution\n\nNo problem at all, let me manually update that on your file right now so our correspondence goes to the right inbox.\n\nDate of birth does not match (strict security flag)\n\nStep\n\nPhrase\n\nFlagging the mismatch\n\nHold on a brief moment. The date of birth you just gave me doesn't match the file I have open in front of me.\n\nPath 1 — chart check\n\nTo make sure I haven't opened the wrong chart with a similar name, could you please state your full legal middle name for me?\n\nPath 2 — alternative identifier\n\nDo you happen to have your unique healthcare identifier or patient record number handy so I can cross-reference it?\n\nPath 3 — administrative re-route\n\nBecause of strict data privacy rules, I can't proceed with this consult until we clear this up. I'm going to transfer you back to reception for a moment so they can check your original registration paperwork, then put you straight back through to me.\n\n"
+  }
+ ],
+ "checklist": []
+}

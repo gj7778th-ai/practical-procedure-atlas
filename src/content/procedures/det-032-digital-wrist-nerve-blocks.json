@@ -1,0 +1,53 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Detailed teaching draft in original wording based on an orthopaedic emergency procedures text, with general-knowledge notes marked. Not a substitute for supervised training. Verify doses and protocols locally.\n\nEach finger is supplied by two palmar digital nerves and by dorsal branches. A properly placed digital or wrist block gives clean anaesthesia for most hand and finger procedures with much less distortion than local infiltration. The digital arteries run next to the nerves, so how you inject matters.\n\n![Hand nerve blocks](/__l5e/assets-v1/92dc91cb-bab2-4376-a7a0-c0fc38cfe871/set9-1.svg)"
+  },
+  {
+   "heading": "Indications",
+   "md": "- Finger lacerations beyond the mid-proximal phalanx, nail bed injuries, foreign bodies, finger fractures and finger or nail bed infection.\n- **Wrist blocks:** multiple finger injuries, metacarpal shaft or neck fracture reduction, procedures needing anaesthesia of a whole nerve territory, and carpal tunnel release."
+  },
+  {
+   "heading": "Contraindications",
+   "md": "Infection in the tissue the needle would pass through, compromised blood supply, and allergy to the anaesthetic. **Avoid adrenaline (epinephrine)** in digital blocks, particularly in patients with peripheral vascular disease or diabetes, because of the proximity of the digital arteries (note: some current practice accepts adrenaline in healthy digits; follow your local policy)."
+  },
+  {
+   "heading": "Equipment",
+   "md": "10 mL syringe with an 18–22 G drawing-up needle; 1% lidocaine without adrenaline, buffered 1:10 with sodium bicarbonate 8.4%; a 27–30 G needle for the injection; skin antiseptic (alcohol, iodine or chlorhexidine); sterile drape."
+  },
+  {
+   "heading": "Finger web-space block",
+   "md": "1. Prepare the area; place the hand pronated on a sterile drape (the dorsum is less sensitive than the palm).\n2. Insert the needle perpendicular to the finger into the subcutaneous tissue of the web space just distal to the MCP joint.\n3. Aspirate slowly to make sure you are not in a vessel.\n4. Inject about 2 mL into the dorsal subcutaneous tissue around the dorsal nerve.\n5. Advance slowly towards the palm, injecting a further 2 mL around the palmar nerve; do not go through the palmar skin.\n6. Withdraw and repeat on the other side of the finger: 2 mL per nerve, about 8 mL in total.\n7. **Do not join the injections across the dorsum** to make a circular ring: it can compromise the blood supply."
+  },
+  {
+   "heading": "Transthecal block (single injection)",
+   "md": "1. Palpate the distal palmar crease; flex the digit to identify the flexor tendon.\n2. Supinate the hand on a sterile drape.\n3. With the syringe not yet attached, insert the needle at 45° just distal to the distal palmar crease and advance into the flexor tendon sheath.\n4. Check position: passively flex and extend the finger; the needle should swing with the tendon.\n5. Attach the syringe and inject about 2 mL slowly; fluid should flow easily.\nAdvantages: one injection, small volume, rapid onset and little risk to the neurovascular bundle. Disadvantages: more pain at injection and afterwards; strict sterility matters because of the risk of sheath infection."
+  },
+  {
+   "heading": "Wrist blocks",
+   "md": "**Median nerve:** supinate the forearm; insert the needle between the palmaris longus and flexor carpi radialis tendons about 2 cm proximal to the wrist crease, at 45° and about 1.5 cm deep; inject 5–7 mL. An electric shock sensation means the needle may be in the nerve: withdraw slightly. Place the last 3 mL subcutaneously radial to the palmaris longus to cover the palmar cutaneous branch (useful for palmar incisions).\n\n**Ulnar nerve:** 6 cm proximal to the wrist crease, ulnar and dorsal to the flexor carpi ulnaris, transversely; inject 8–10 mL. Add a subcutaneous wheal between the ulnar styloid and the pisiform to block the dorsal branch.\n\n**Radial (superficial) nerve:** 2 cm proximal to the radial styloid tip along the radial aspect of the distal forearm; inject 7–10 mL along the radial and dorsal wrist between the first and third dorsal compartments."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Warm and buffer the solution and inject slowly to cut pain.\n- Allow several minutes for onset; test before cutting.\n- Count your total dose against the patient's weight."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Using adrenaline in a digit at risk.\n- A circumferential ring that strangles circulation.\n- Injecting into a nerve (electric pain) or a vessel.\n- Injecting through infected tissue.\n- Overlooking the dorsal branches: the dorsum may remain sensitive."
+  },
+  {
+   "heading": "Complications",
+   "md": "Nerve injury, intravascular injection, digital ischaemia, infection, tendon sheath infection, incomplete block, local anaesthetic toxicity (calculate your dose)."
+  }
+ ],
+ "checklist": [
+  "Indication and no infection in the path",
+  "Dose planned; no adrenaline unless local policy allows",
+  "Both digital nerves blocked, no circular ring",
+  "Aspirated before injecting",
+  "Wrist block landmarks identified",
+  "Electric pain: stopped and repositioned",
+  "Block tested before procedure"
+ ]
+}

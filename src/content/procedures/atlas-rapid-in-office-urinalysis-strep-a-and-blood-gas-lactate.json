@@ -1,0 +1,9 @@
+{
+ "sections": [
+  {
+   "heading": "Clinical teaching supplement — draft 45",
+   "md": "> **Editorial teaching draft.** Read alongside the source chapter and the safety clarifications. Specialist procedures require appropriate training, facilities and supervised competence.\n\n* **Rapid Antigen Strep A Test:** Swab both palatine tonsils and posterior pharynx vigorously (avoid touching tongue or buccal mucosa). Place swab into reagent extraction tube (mixed with nitrous acid reagent); insert test strip. Positive double line within 5 minutes indicates Group A $\\beta$-hemolytic streptococcus (Centor/McIsaac score correlation).\n* **Handheld Blood Gas & Lactate (e.g., i-STAT / EPOC):** $0.2\\text{ mL}$ heparinised capillary or venous whole blood loaded into test cartridge. Rapid 2-minute quantification of pH, $p\\text{CO}_2$, base excess, potassium, and **lactate** ($>2.0\\text{ mmol/L}$ indicates hypoperfusion/early sepsis; $>4.0\\text{ mmol/L}$ indicates severe metabolic crisis).\n\n---\n\n### What We Have Assembled\n\nWe have now systematically outlined the complete procedural curriculum:\n1. **Critical Care & Airway:** Intubation, cricothyroidotomy, chest tubes, pericardiocentesis, defibrillation.\n2. **Orthopaedic Reductions:** Shoulders, hips, elbows, radial subluxations, Colles' wrist fractures.\n3. **Gynaecology & Minor Surgery:** MVA, paracervical blocks, Bartholin's catheters, vasectomy, paraphimosis, ganglia, split earlobes, chalazia, nail avulsions.\n4. **Office Tests & Investigations:** 12-lead ECG, spirometry, ABPI, audiometry, pneumatic otoscopy, slit lamp/fluorescein, eFAST/DVT POCUS, and rapid biochemistry.\n\nWhenever you would like to compile and write these into the live app codebase—updating the catalog, generating procedure JSON files, and enabling interactive tools—let me know and we will switch to **Build mode** to carry it out."
+  }
+ ],
+ "checklist": []
+}

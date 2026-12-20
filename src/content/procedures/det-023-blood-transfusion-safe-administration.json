@@ -1,0 +1,101 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Written from your source transfusion chapter and general medical knowledge (marked). Verify thresholds, doses and procedures against the Australian National Blood Authority patient blood management guidelines, your blood service and your hospital policy. Teaching draft.\n\nAll blood products carry risk, from sensitisation to infection. Transfuse only when the benefit outweighs the risk, and follow strict identification, administration and monitoring steps every time.\n\n![Transfusion steps](/__l5e/assets-v1/22e05ac9-59f9-44ad-8f8e-d66a00cb5e0b/set8-1.svg)"
+  },
+  {
+   "heading": "Before ordering",
+   "md": "1. Is a transfusion really needed? Treat the cause (iron, B12, bleeding) and use the lowest effective dose.\n2. Document the indication, component, units, date and time required, and the clinical history (previous transfusion, pregnancy).\n3. Obtain informed consent where possible: benefits, risks, alternatives.\n4. Collect the group-and-screen sample at the bedside, labelled by the person who took it, with positive patient identification."
+  },
+  {
+   "heading": "Legal and safety factors",
+   "md": "Correct identity, compatibility, correct handling of blood before and during the transfusion, informed consent, reporting of reactions and deaths, retention of samples, and confirming you are authorised to transfuse."
+  },
+  {
+   "heading": "Equipment",
+   "md": "Blood unit, blood administration set with filter, 0.9% sodium chloride, IV cannula and dressing, gloves, observations equipment, request and documentation forms, blood warmer if needed, emergency drugs for reactions."
+  },
+  {
+   "heading": "Step by step",
+   "md": "1. Check the order, indication, consent and the unit label against the request and record. Look at the bag: colour, clots, leaks, damage, expiry.\n2. **Two-person bedside check:** the patient states or is checked for name, date of birth and ID number; match the wristband, the record and the unit label including group and unit number.\n3. Choose a vein, preferably in the forearm so movement is not restricted; use meticulous aseptic technique, because blood is an ideal culture medium.\n4. Record baseline temperature, pulse, blood pressure and respiratory rate.\n5. Prime the set with 0.9% sodium chloride only; cover the filter with blood so the full filtering area is used. Never add drugs or other fluids to the unit or line.\n6. Start slowly: about 5 mL/min for the first 15 to 30 minutes unless the patient is bleeding massively; stay with the patient.\n7. If there is no reaction, increase to the prescribed rate; observe and record regularly (source: every half hour after the first 30 minutes; every 15 minutes in major haemorrhage with CVP monitoring).\n8. Complete each unit within the maximum time from leaving controlled storage (commonly 4 hours; check your policy).\n9. Flush with saline, disconnect, dispose of the bag as policy requires, record unit numbers and any reactions in the notes, and repeat observations after finishing.\n10. Check the post-transfusion haemoglobin or relevant test."
+  },
+  {
+   "heading": "Rates (from the source)",
+   "md": "- Rapid transfusion in massive loss: 90–330 mL/min.\n- Normal practice: about 5 mL/min to start, then adjusted to the condition.\n- Chronic anaemia: no more than about 2 mL/min.\n\nAdjust by haemodynamics: slow down if CVP is above 10 cmH2O or BP above 140/100 in a previously normotensive patient; speed up if CVP is below 5 cmH2O or BP below 90/60. Patients with cardiac or renal disease need observation for 12–24 hours for circulatory overload."
+  },
+  {
+   "heading": "Filters, giving sets and warming",
+   "md": "- Red cells, whole blood and FFP go through a standard blood set or Y-set.\n- Platelets preferably through a dedicated platelet set; a standard 170 µm set can be used in an emergency.\n- Warm blood in a validated warmer when giving more than 10 units, an infant above 15 mL/kg/h, or a neonatal exchange; never exceed 37 °C."
+  },
+  {
+   "heading": "Current practice notes (general knowledge, verify)",
+   "md": "- A restrictive approach is standard: transfuse for symptoms or a low threshold, one unit at a time, and reassess.\n- Special requirements such as irradiated, CMV-safe or washed products must be requested by the clinician when indicated.\n- Patients should be given written information about their transfusion."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Never leave a patient alone for the first 15–30 minutes.\n- A second person checking prevents the worst errors.\n- If a unit has been out of controlled storage too long, return it; do not start it."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Wrong blood to the wrong patient: nearly always an identification failure.\n- Skipping baseline observations.\n- Running too fast in a patient at risk of overload.\n- Adding drugs or compound solutions to the line."
+  },
+  {
+   "heading": "Escalate",
+   "md": "Any reaction: stop and follow DET 030. Suspected wrong unit: stop, call senior help, keep the unit."
+  },
+  {
+   "heading": "Earlier Batch 6 source — Overview",
+   "md": "> Detailed teaching draft in original wording from your source manual chapters. Not a substitute for supervised training. Verify drugs, doses and protocols against current Australian guidance.\n\nAll blood products carry risk, from sensitisation to infection. Transfuse only when the benefit outweighs the risk, and follow strict identification and monitoring steps.\n\n![Transfusion safety](/__l5e/assets-v1/dca451df-db1f-4a9a-84bd-77568e981adf/set6-4.svg)"
+  },
+  {
+   "heading": "Earlier Batch 6 source — Indications",
+   "md": "Restore blood volume after major loss and correct severe anaemia. The source suggests haemoglobin below 8 g/dL as a threshold in chronic anaemia."
+  },
+  {
+   "heading": "Earlier Batch 6 source — Current practice note (general knowledge, verify)",
+   "md": "Current patient-blood-management guidelines favour a restrictive approach: transfuse for symptoms or a lower threshold, one unit at a time, and reassess. Follow your hospital's policy."
+  },
+  {
+   "heading": "Earlier Batch 6 source — Safety steps",
+   "md": "- Positive identification of the patient when drawing the sample, and again at the bedside.\n- Complete the request form: history, diagnosis, reason, component, units, date and time.\n- Match the name on the record and name band with the label on the unit; check compatibility and expiry.\n- Valid informed consent; correct handling of blood before and during transfusion.\n- Aseptic technique: blood is an ideal culture medium."
+  },
+  {
+   "heading": "Earlier Batch 6 source — Administration",
+   "md": "1. Use a forearm vein if possible so movement is not restricted.\n2. Use a standard blood set or Y-set for red cells, whole blood and plasma; a platelet set for platelets (a standard 170 µm set in an emergency). Cover the filter with blood.\n3. Record baseline observations.\n4. Start slowly: about 5 mL/min for the first 30 minutes, observing closely for haemolytic, anaphylactic or allergic reactions.\n5. If well, increase to the planned rate. Rates range from about 2 mL/min in chronic anaemia up to 90–330 mL/min in massive loss.\n6. Observe every 30 minutes after the first half-hour; in major haemorrhage monitor CVP, pulse, pressure, respiratory rate and urine output every 15 minutes.\n7. Warm blood when giving it fast, to avoid arrhythmia."
+  },
+  {
+   "heading": "Earlier Batch 6 source — Adjusting the rate (from the source)",
+   "md": "Slow down if CVP exceeds 10 cmH2O or pressure exceeds 140/100 in a previously normotensive patient. Speed up if CVP is below 5 cmH2O or pressure below 90/60. Watch patients with cardiac or renal disease for 12–24 hours for circulatory overload."
+  },
+  {
+   "heading": "Earlier Batch 6 source — Reactions: stop and check",
+   "md": "Fever, rigors, rash, itch, chest or back pain, breathlessness, hypotension, dark urine. Stop the transfusion, keep the line open with saline, check identity again, call for senior help, and return the unit and sample. Report all reactions."
+  },
+  {
+   "heading": "Earlier Batch 6 source — Tips",
+   "md": "- Never leave a patient alone in the first 30 minutes.\n- A second person checking the unit prevents the worst errors."
+  },
+  {
+   "heading": "Earlier Batch 6 source — Pitfalls",
+   "md": "- Wrong blood to the wrong patient.\n- Skipping baseline observations.\n- Running too fast in a patient prone to overload.\n- Adding drugs or fluids (except saline) to the line."
+  }
+ ],
+ "checklist": [
+  "Indication, consent, request correct",
+  "Group-and-screen sample taken with positive ID",
+  "Two-person bedside check",
+  "Baseline observations recorded",
+  "Saline-only priming, filter covered",
+  "Started slowly, observed for 15-30 minutes",
+  "Observations continued, rate adjusted",
+  "Unit finished within time limit",
+  "Documentation and post-transfusion check",
+  "Indication and consent confirmed",
+  "Request, sample and wristband match",
+  "Unit label, compatibility and expiry checked at bedside",
+  "Started slowly, observed for 30 minutes",
+  "Monitoring continued, rate adjusted",
+  "Reactions managed and reported"
+ ]
+}

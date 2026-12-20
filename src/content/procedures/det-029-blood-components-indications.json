@@ -1,0 +1,52 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Written from your source transfusion chapter and general medical knowledge (marked). Verify thresholds, doses and procedures against the Australian National Blood Authority patient blood management guidelines, your blood service and your hospital policy. Teaching draft.\n\nMatch the component to the problem. Whole blood is rarely used; most patients receive separated components. Thresholds below are typical adult teaching values.\n\n![Blood components](/__l5e/assets-v1/cd424ace-7407-4fa5-9249-33810b201589/set8-2.svg)"
+  },
+  {
+   "heading": "Whole blood (from the source)",
+   "md": "Use only in massive haemorrhage with ongoing loss, or neonatal exchange transfusion. It is a complex tissue from which components are made."
+  },
+  {
+   "heading": "Red cell concentrate",
+   "md": "- **What it does:** improves oxygen delivery where impaired by anaemia or haemorrhage.\n- **Indications (source):** normovolaemic anaemia, ongoing haemorrhage after initial crystalloid resuscitation, and replacement of blood loss in elective or emergency surgery.\n- **Threshold (general knowledge, verify):** often haemoglobin below 70 g/L in stable patients, about 80 g/L with pre-existing cardiovascular disease, with decisions led by symptoms (chest pain, breathlessness, tachycardia, syncope) and bleeding.\n- **Dose:** one unit, then reassess. An adult unit raises haemoglobin by about 10 g/L.\n- **Not for:** volume expansion, nutrition, wound healing or iron deficiency that is stable and can be corrected with iron."
+  },
+  {
+   "heading": "Platelets (general knowledge, verify)",
+   "md": "- Low production (marrow failure): prophylaxis if count is about 10 ×10⁹/L or below, higher (about 20) with fever or sepsis.\n- Bleeding, or before an invasive procedure or surgery: aim above about 50 ×10⁹/L; above about 100 for neurosurgery, eye surgery or intracranial bleeding.\n- Platelet function defects: transfuse if bleeding or before a procedure.\n- Usually **avoid** in immune thrombocytopenia (ITP), thrombotic thrombocytopenic purpura (TTP) and heparin-induced thrombocytopenia unless there is life-threatening bleeding.\n- Dose: one adult therapeutic dose; expect a rise of about 20–40 ×10⁹/L; check a count after.\n- Store at room temperature with agitation, never in a refrigerator; ABO-compatible preferred; RhD-negative patients who are women of child-bearing age should receive RhD-negative platelets or anti-D."
+  },
+  {
+   "heading": "Fresh frozen plasma (FFP)",
+   "md": "- **What it is (source):** separated from anticoagulated whole blood within 18 hours of donation; contains all clotting factors at normal physiological levels.\n- **Indications (source):** adjunct to massive transfusion when clotting factors are depleted; warfarin reversal; severe liver disease; replacement of specific factors (antithrombin III, factors XI or XIII).\n- **Current practice (general knowledge, verify):** prothrombin complex concentrate is usually preferred over FFP for urgent warfarin reversal; treat bleeding with coagulopathy (for example INR above about 1.8 or APTT above about 1.5 times normal); disseminated intravascular coagulation with bleeding; thrombotic thrombocytopenic purpura as plasma exchange.\n- Dose about 10–15 mL/kg (roughly 3–4 units in an adult), repeating by results.\n- **Not for:** volume replacement or routine correction of a mild raised INR before procedures."
+  },
+  {
+   "heading": "Cryoprecipitate (general knowledge, verify)",
+   "md": "- Concentrated fibrinogen, factor VIII, von Willebrand factor and factor XIII.\n- Use in bleeding with low fibrinogen: commonly below about 1.5 g/L, with a higher target in obstetric haemorrhage or massive bleeding, and in other fibrinogen disorders.\n- Dose: follow your service's formula and recheck fibrinogen after."
+  },
+  {
+   "heading": "ABO and RhD compatibility",
+   "md": "| Patient group | Red cells can be | Plasma/FFP can be |\n|---|---|---|\n| O | O | O, A, B, AB |\n| A | A, O | A, AB |\n| B | B, O | B, AB |\n| AB | AB, A, B, O | AB |\n\nGroup O red cells are the emergency universal donor; AB plasma is the plasma universal donor. In an emergency without a known group, group O RhD-negative red cells (especially for women of child-bearing age) are used until the patient's group is known."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Ask: what is the problem, what will this component fix, how will I know it has worked?\n- Always check a post-transfusion result.\n- Record special requirements (irradiated, CMV-safe)."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Using FFP to expand volume.\n- Treating a mildly raised INR without bleeding.\n- Prophylactic platelets above recognised thresholds.\n- Forgetting compatibility for plasma and platelets."
+  },
+  {
+   "heading": "Clinical teaching supplement — draft 195",
+   "md": "> **Editorial teaching draft.** Read alongside the source chapter and the safety clarifications. Specialist procedures require appropriate training, facilities and supervised competence.\n\n### 1. Blood Component Therapy Matrix (DET 029)\n\n| Product | Contents & Dose | Primary Indications | Expected Increment |\n| :--- | :--- | :--- | :--- |\n| **Packed Red Blood Cells (PRBC)** | ~250–300 mL per unit | Acute haemorrhage, symptomatic anaemia ($Hb < 70\\text{ g/L}$ in stable, $< 80\\text{ g/L}$ in ACS) | $\\approx 10\\text{ g/L}$ rise in Hb per unit in adult |\n| **Platelets** | 1 adult therapeutic dose (pooled or apheresis: $\\approx 200\\text{–}300\\text{ mL}$) | Thrombocytopenia $< 50 \\times 10^9/\\text{L}$ in major bleeding or pre-op; $< 100 \\times 10^9/\\text{L}$ in CNS/eye trauma | $\\approx 20\\text{–}40 \\times 10^9/\\text{L}$ rise |\n| **Fresh Frozen Plasma (FFP)** | ~250 mL per unit ($12\\text{–}15\\text{ mL/kg}$) | Coagulopathy ($INR > 1.5$), massive transfusion, liver failure | Replaces all clotting factors |\n| **Cryoprecipitate** | 1 adult dose (10 units pooled / ~200 mL) | Hypofibrinogenaemia ($< 1.5\\text{ g/L}$ in bleeding, $< 2.0\\text{ g/L}$ in obstetric haemorrhage) | $\\approx 0.5\\text{–}1.0\\text{ g/L}$ rise in fibrinogen |\n\n### 2. Acute Transfusion Reactions: First Response (DET 030)\n\n```text\nAcute Reaction Algorithm:\n             Patient shows Fever, Chills, Dyspnoea, Hypotension, Rash, or Flank Pain\n                                      │\n                                      ▼\n                        STOP TRANSFUSION IMMEDIATELY\n                                      │\n              ┌───────────────────────┴───────────────────────┐\n              ▼                                               ▼\n    Disconnect Giving Set                           Airway, Breathing, Vitals\n(Preserve bag & tubing for lab analysis)          (High-flow O2, crystalloid bolus)\n              │                                               │\n              └───────────────────────┬───────────────────────┘\n                                      ▼\n             Differentiate Severity & Clinical Presentation\n                                      │\n   ┌───────────────────────┬──────────┴────────────┬───────────────────────┐\n   ▼                       ▼                       ▼                       ▼\nAnaphylaxis/Urticaria   Febrile Non-Haemolytic   Acute Haemolytic (ABO)   TRALI / TACO\n(IM Adrenaline 0.5mg,   (Paracetamol 1g, check   (Aggressive IV saline,   (TRALI: ARDS support;\n IV Chlorphenamine)      no ABO clerical error)   furosemide, inotropes)   TACO: IV Furosemide)\n```\n\n1. **Step 1:** Stop the infusion immediately. Leave the IV cannula patent and run normal saline via a fresh giving set.\n2. **Step 2:** Check vital signs (BP, HR, RR, $SpO_2$, temperature) and examine chest and skin.\n3. **Step 3 (Immediate Clerical Check):** Cross-check patient identity band with the unit label and compatibility report.\n4. **Step 4:**\n   * Send blood bag, giving set, and fresh EDTA/citrate blood tubes to the blood bank for direct Coombs test (DAT), repeat crossmatch, and cultures.\n   * Send urine sample to check for haemoglobinuria (sign of intravascular haemolysis).\n\n### 3. Massive Haemorrhage & Massive Transfusion Protocol (MTP — DET 031)\n* **Trigger Criteria:**\n  * Actual or anticipated loss of 1 total blood volume within 24 hours.\n  * Loss of 50% blood volume within 3 hours.\n  * Rate of blood loss $> 150\\text{ mL/min}$ with haemodynamic instability.\n  * Clinical trigger: Shock index ($\\text{HR} / \\text{SBP}$) $\\ge 1.0$.\n\n* **MTP Component Delivery (1:1:1 Strategy):**\n  * **Pack 1:** 4 units PRBC + 4 units FFP.\n  * **Pack 2:** 4 units PRBC + 4 units FFP + 1 adult dose Platelets + 10 units Cryoprecipitate.\n  * *Adjunct Medication:* **Tranexamic Acid (TXA)** $1\\text{ g}$ IV over 10 minutes within 3 hours of injury, followed by $1\\text{ g}$ infusion over 8 hours.\n\n* **Target Resuscitation Endpoints:**\n  * Temperature $> 35^\\circ\\text{C}$ (use fluid warmers, active warming blankets).\n  * $\\text{pH} > 7.20$, Base Excess $> -6.0$, Lactate $< 4\\text{ mmol/L}$.\n  * Ionised Calcium $> 1.1\\text{ mmol/L}$ (administer $10\\text{ mL}$ 10% calcium gluconate IV for every 2–4 units PRBC/FFP to combat citrate toxicity).\n  * Haemoglobin $80\\text{–}100\\text{ g/L}$, Platelets $> 50 \\times 10^9/\\text{L}$, Fibrinogen $> 1.5\\text{ g/L}$ ($> 2.0\\text{ g/L}$ in obstetrics), $\\text{INR} < 1.5$."
+  }
+ ],
+ "checklist": [
+  "Problem and likely benefit stated",
+  "Component chosen for that problem",
+  "Threshold or bleeding justification documented",
+  "Dose and rate prescribed",
+  "ABO and RhD compatibility confirmed",
+  "Result rechecked after transfusion"
+ ]
+}

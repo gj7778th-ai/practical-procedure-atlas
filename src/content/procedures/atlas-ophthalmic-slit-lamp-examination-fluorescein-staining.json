@@ -1,0 +1,9 @@
+{
+ "sections": [
+  {
+   "heading": "Clinical teaching supplement — draft 45",
+   "md": "> **Editorial teaching draft.** Read alongside the source chapter and the safety clarifications. Specialist procedures require appropriate training, facilities and supervised competence.\n\n```text\nSlit Lamp Illumination Techniques\n=================================\n[Diffuse Illumination]   ---> Broad assessment of lids, conjunctiva, and sclera\n[Focal Slit Beam]        ---> Optical cross-section of cornea, anterior chamber, lens\n[Cobalt Blue Filter]     ---> Stains epithelial abrasions/ulcers vibrant apple green\n```\n\n* **Fluorescein Staining Protocol:**\n  1. Instil 1 drop of topical anaesthetic (tetracaine 0.5% or oxybuprocaine 0.4%).\n  2. Moisten the impregnated tip of a fluorescein sodium paper strip with sterile saline (or touch to inferior conjunctival sac).\n  3. Instruct patient to blink a few times to distribute the dye across the precorneal tear film.\n  4. Switch the slit lamp to **Cobalt Blue illumination**.\n  5. **Findings:**\n     * **Corneal Abrasion:** Disrupted corneal epithelium allows dye to enter hydrophobic stroma, glowing fluorescent apple-green under cobalt blue light.\n     * **Dendritic Ulcer:** Branching linear arborising ulcer with terminal bulbs (pathognomonic for Herpes Simplex keratitis).\n     * **Seidel's Test for Perforated Globe:** Apply concentrated fluorescein strip directly over suspected laceration without blinking. Dilution of green dye by leaking aqueous humour streaming down like a waterfall indicates full-thickness corneal/scleral rupture (emergency surgical shield; no further pressure).\n\n---"
+  }
+ ],
+ "checklist": []
+}

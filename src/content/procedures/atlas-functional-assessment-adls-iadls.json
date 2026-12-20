@@ -1,0 +1,9 @@
+{
+ "sections": [
+  {
+   "heading": "Clinical teaching supplement — draft 57",
+   "md": "> **Editorial teaching draft.** Read alongside the source chapter and the safety clarifications. Specialist procedures require appropriate training, facilities and supervised competence.\n\nFunctional decline is the most sensitive marker of early dementia, frailty, and need for community support services.\n\n```text\nFunctional Hierarchy Matrix\n===========================\n[Basic ADLs / Katz Index]        ---> Physical self-care: Bathing, Dressing, Toileting,\n                                      Transferring, Continence, Feeding\n[Instrumental IADLs / Lawton]    ---> Complex community living: Telephone, Shopping,\n                                      Food Prep, Housekeeping, Laundry, Transport,\n                                      Medication management, Finances\n```\n\n* **Basic Activities of Daily Living (ADLs - Katz Index):**\n  1. **Bathing:** Bathes self completely or needs assistance with only one body part vs dependent.\n  2. **Dressing:** Selects clothes, puts on garments and fasteners independently.\n  3. **Toileting:** Reaches toilet, cleans self, adjusts clothing, manages continence aids.\n  4. **Transferring:** Moves into and out of bed or chair without personal assistance.\n  5. **Continence:** Complete bowel and bladder control (or independently manages catheter/colostomy).\n  6. **Feeding:** Gets food from plate to mouth independently (cutting meat may be assisted).\n* **Instrumental Activities of Daily Living (IADLs - Lawton-Brody Scale):**\n  * Evaluates higher-order cognitive-executive functions necessary for independent community living.\n  * *Loss of IADLs typically precedes loss of basic ADLs by several years in progressive neurodegenerative dementias.*\n\n---"
+  }
+ ],
+ "checklist": []
+}

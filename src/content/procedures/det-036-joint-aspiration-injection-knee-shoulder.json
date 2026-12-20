@@ -1,0 +1,53 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Detailed teaching draft in original wording based on an orthopaedic emergency procedures text, with general-knowledge notes marked. Not a substitute for supervised training. Verify doses and protocols locally.\n\nJoint aspiration finds the cause of an effusion (infection, crystals, blood) and relieves pain; intra-articular injection delivers corticosteroid or other medicine. Accuracy depends on anatomy and strict aseptic technique. The knee is the joint most often aspirated.\n\n![Joint aspiration](/__l5e/assets-v1/98832ee5-2b4c-4ad0-992c-8334baf0796f/set9-5.svg)"
+  },
+  {
+   "heading": "Indications",
+   "md": "- Diagnostic: suspected septic or crystal arthritis, unexplained effusion, haemarthrosis.\n- Therapeutic: painful tense effusion or haemarthrosis; corticosteroid or other injections for osteoarthritis, adhesive capsulitis, rotator cuff and bursal problems."
+  },
+  {
+   "heading": "Cautions and contraindications (general knowledge, verify)",
+   "md": "- Skin infection over the needle path; a possibly infected joint with a prosthesis (refer); bacteraemia; severe coagulopathy; allergy to the medicine.\n- Corticosteroid: diabetes (glucose rises), repeated frequent doses, tendons and unstable joints."
+  },
+  {
+   "heading": "Equipment",
+   "md": "Sterile gloves, antiseptic (alcohol and povidone-iodine or chlorhexidine), syringes (10 mL knee or shoulder; 5 mL elbow or ankle), 18–20 G needle for aspiration, 22–25 G for injection, specimen tubes, ethyl chloride spray if used, sterile dressing, hemostat to hold the needle during syringe changes."
+  },
+  {
+   "heading": "Knee: superolateral approach (most accurate, about 93%)",
+   "md": "1. Supine, knee fully extended; examine for effusion size and cellulitis.\n2. Palpate the superolateral corner of the patella; mark one fingerbreadth above and one fingerbreadth lateral to it.\n3. Prepare the skin; gloves.\n4. Use an 18–20 G needle on a suitable syringe; the non-dominant hand can evert the patella slightly to widen the space.\n5. Direct the needle 45° distally and 45° posteriorly into the joint, avoiding the patella and trochlea surfaces.\n6. Aspirate; compress the other side of the knee to help fluid egress. If needed, change syringes by holding the needle steady with a hemostat.\n7. Swap to a fresh sterile needle to dispense fluid into culture and other tubes.\n8. For injection, use the same approach and inject the prepared medicine once the needle is intra-articular; apply a dressing."
+  },
+  {
+   "heading": "Shoulder: posterior approach (glenohumeral and subacromial)",
+   "md": "1. Seated patient, arm resting at the side with the shoulder internally rotated; check for overlying cellulitis.\n2. Palpate the posterior and lateral borders of the acromion and the coracoid process.\n3. Locate the posterolateral soft spot about two fingerbreadths below and one fingerbreadth medial to the posterolateral acromion corner; aim the needle toward the coracoid for the glenohumeral joint.\n4. For the subacromial space, enter below the posterolateral acromion and aim horizontally."
+  },
+  {
+   "heading": "Fluid analysis",
+   "md": "Send for cell count, Gram stain and culture, crystals under polarised light, and other tests as indicated. Cloudy, purulent or very high white cell count fluid suggests septic arthritis: refer urgently."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Aseptic technique is non-negotiable.\n- Ultrasound guidance improves accuracy and safety where available.\n- Document volume, colour and clarity of fluid."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Needling through infected skin.\n- Injecting steroid into a joint that may be infected.\n- Hitting articular cartilage or the tendon.\n- Repeated steroid injections without review."
+  },
+  {
+   "heading": "Complications",
+   "md": "Infection, bleeding, post-injection flare, skin atrophy or depigmentation, tendon injury, cartilage damage, transient rise in blood glucose."
+  }
+ ],
+ "checklist": [
+  "Indication and no infection in the path",
+  "Aseptic preparation and landmarks marked",
+  "Right needle and syringe size",
+  "Needle direction and depth confirmed",
+  "Fluid recorded and sent",
+  "Medication injected only when intra-articular",
+  "Dressing and warning signs given"
+ ]
+}

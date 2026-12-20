@@ -1,0 +1,3198 @@
+[
+ {
+  "source": "Batch 8 DET 029",
+  "destination": "det-029-blood-components-indications",
+  "status": "imported",
+  "sections": 9
+ },
+ {
+  "source": "Batch 8 DET 030",
+  "destination": "det-030-transfusion-reactions",
+  "status": "imported",
+  "sections": 7
+ },
+ {
+  "source": "Batch 8 DET 031",
+  "destination": "det-031-massive-transfusion",
+  "status": "imported",
+  "sections": 6
+ },
+ {
+  "source": "Batch 8 DET 023",
+  "destination": "det-023-blood-transfusion-safe-administration",
+  "status": "imported",
+  "sections": 11
+ },
+ {
+  "source": "Batch 6 DET 020",
+  "destination": "det-020-trauma-primary-secondary-survey-gcs",
+  "status": "imported",
+  "sections": 6
+ },
+ {
+  "source": "Batch 6 DET 021",
+  "destination": "det-021-airway-management-rapid-sequence-intubation",
+  "status": "imported",
+  "sections": 10
+ },
+ {
+  "source": "Batch 6 DET 022",
+  "destination": "det-022-central-venous-line-seldinger",
+  "status": "imported",
+  "sections": 9
+ },
+ {
+  "source": "Batch 6 DET 023",
+  "destination": "det-023-blood-transfusion-safe-administration",
+  "status": "imported",
+  "sections": 9
+ },
+ {
+  "source": "Batch 6 DET 024",
+  "destination": "det-024-vasectomy",
+  "status": "imported",
+  "sections": 9
+ },
+ {
+  "source": "Batch 6 DET 025",
+  "destination": "det-025-wound-cleansing-irrigation-debridement",
+  "status": "imported",
+  "sections": 8
+ },
+ {
+  "source": "Batch 7 DET 026",
+  "destination": "det-026-platelet-rich-plasma-prp",
+  "status": "imported",
+  "sections": 10
+ },
+ {
+  "source": "Batch 7 DET 027",
+  "destination": "det-027-therapeutic-phlebotomy-haemochromatosis",
+  "status": "imported",
+  "sections": 12
+ },
+ {
+  "source": "Batch 7 DET 028",
+  "destination": "det-028-blood-donation-procedure",
+  "status": "imported",
+  "sections": 8
+ },
+ {
+  "source": "Batch 9 DET 032",
+  "destination": "det-032-digital-wrist-nerve-blocks",
+  "status": "imported",
+  "sections": 10
+ },
+ {
+  "source": "Batch 9 DET 033",
+  "destination": "det-033-elbow-dislocation-reduction-splint",
+  "status": "imported",
+  "sections": 9
+ },
+ {
+  "source": "Batch 9 DET 034",
+  "destination": "det-034-distal-radius-fracture-reduction-splint",
+  "status": "imported",
+  "sections": 8
+ },
+ {
+  "source": "Batch 9 DET 035",
+  "destination": "det-035-ankle-fracture-reduction-splint",
+  "status": "imported",
+  "sections": 9
+ },
+ {
+  "source": "Batch 9 DET 036",
+  "destination": "det-036-joint-aspiration-injection-knee-shoulder",
+  "status": "imported",
+  "sections": 10
+ },
+ {
+  "source": "Batch 9 DET 037",
+  "destination": "det-037-nail-bed-repair-subungual-haematoma",
+  "status": "imported",
+  "sections": 8
+ },
+ {
+  "source": "Manual chapter 001",
+  "destination": "fpm-001-how-to-do-a-developmental-assessment",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 002",
+  "destination": "fpm-002-how-to-assess-growth-and-classify-malnutrition-in-children",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 003",
+  "destination": "safpm-003-do-childhood-immunisation",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 004",
+  "destination": "safpm-004-administer-an-intramuscular-injection-to-a-child",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 005",
+  "destination": "safpm-005-do-a-suprapubic-bladder-aspiration-in-an-infant",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 006",
+  "destination": "safpm-006-get-intravenous-access-in-a-child",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 007",
+  "destination": "safpm-007-establish-an-intraosseous-infusion-in-a-child",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 008",
+  "destination": "safpm-008-perform-a-lumbar-puncture-in-a-child",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 009",
+  "destination": "fpm-009-how-to-assess-a-child-s-chest-radiograph",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 010",
+  "destination": "safpm-010-do-a-skin-test-for-tuberculosis-in-a-child",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 011",
+  "destination": "safpm-011-assess-and-manage-child-abuse",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 012",
+  "destination": "fpm-012-how-to-use-the-road-to-health-booklet",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 013",
+  "destination": "safpm-013-do-a-well-newborn-check",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 014",
+  "destination": "fpm-014-how-to-assess-gestational-age-at-birth",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 015",
+  "destination": "safpm-015-resuscitate-a-newborn",
+  "status": "preserved",
+  "sections": 7
+ },
+ {
+  "source": "Manual chapter 016",
+  "destination": "safpm-016-insert-an-umbilical-vein-catheter",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 017",
+  "destination": "safpm-017-establish-kangaroo-mother-care-for-preterm-infants",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 018",
+  "destination": "safpm-018-manage-phototherapy",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 019",
+  "destination": "safpm-019-perform-a-brief-appropriate-neurological-examination",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 020",
+  "destination": "safpm-020-perform-a-lumbar-puncture-in-an-adult-82-chapter-21-how-to-e",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 021",
+  "destination": "safpm-021-examine-the-feet-of-patients-with-diabetes",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 022",
+  "destination": "safpm-022-record-an-electrocardiogram",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 023",
+  "destination": "fpm-023-how-to-interpret-an-electrocardiogram",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 024",
+  "destination": "safpm-024-do-an-exercise-electrocardiogram-test",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 025",
+  "destination": "safpm-025-use-inhalers-and-spacers",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 026",
+  "destination": "safpm-026-do-office-spirometry",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 027",
+  "destination": "safpm-027-use-a-peak-expiratory-flow-meter",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 028",
+  "destination": "fpm-028-how-to-read-a-chest-radiograph",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 029",
+  "destination": "safpm-029-do-a-pleural-tap",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 030",
+  "destination": "safpm-030-do-a-pleural-biopsy",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 031",
+  "destination": "safpm-031-nebulise-a-patient",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 032",
+  "destination": "safpm-032-take-blood-samples-in-adults",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 033",
+  "destination": "safpm-033-give-an-injection",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 034",
+  "destination": "safpm-034-examine-the-eye",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 035",
+  "destination": "safpm-035-treat-the-eye",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 036",
+  "destination": "safpm-036-remove-a-foreign-body-from-the-nose",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 037",
+  "destination": "safpm-037-remove-a-foreign-body-from-the-ear-canal",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 038",
+  "destination": "safpm-038-examine-and-treat-the-ear",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 039",
+  "destination": "safpm-039-examine-the-mouth-and-throat",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 040",
+  "destination": "safpm-040-do-a-tonsillectomy",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 041",
+  "destination": "safpm-041-drain-a-peritonsillar-abscess-or-quinsy",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 042",
+  "destination": "safpm-042-manage-epistaxis-or-a-nose-bleed",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 043",
+  "destination": "safpm-043-evaluate-nasal-trauma",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 044",
+  "destination": "chapter-044-skin-prick-testing",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 045",
+  "destination": "chapter-045-skin-biopsy-cryotherapy-and-electrotherapy",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 046",
+  "destination": "chapter-046-excision-of-a-sebaceous-cyst",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 047",
+  "destination": "chapter-047-compression-bandaging-for-chronic-venous-ulcers",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 048",
+  "destination": "chapter-048-removal-of-an-ingrowing-toenail",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 049",
+  "destination": "chapter-049-treatment-of-warts",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 050",
+  "destination": "fpm-050-how-to-manage-a-patient-under-the-mental-health-care-act",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 051",
+  "destination": "fpm-051-how-to-do-a-mini-mental-state-examination",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 052",
+  "destination": "fpm-052-how-to-screen-for-mental-problems",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 053",
+  "destination": "fpm-053-how-to-screen-for-an-alcohol-drinking-problem",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 054",
+  "destination": "fpm-054-how-to-use-the-antenatal-growth-chart",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 055",
+  "destination": "fpm-055-how-to-examine-a-pregnant-woman",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 056",
+  "destination": "chapter-056-single-screening-ultrasound-in-pregnancy",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 057",
+  "destination": "fpm-057-how-to-assess-foetal-wellbeing-through-its-movements",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 058",
+  "destination": "fpm-058-how-to-assess-foetal-wellbeing-during-labour",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 059",
+  "destination": "fpm-059-how-to-use-a-partogram-and-assess-progress-of-labour",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 060",
+  "destination": "chapter-060-normal-vaginal-delivery",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 061",
+  "destination": "chapter-061-assisted-vaginal-delivery",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 062",
+  "destination": "chapter-062-caesarean-section",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 063",
+  "destination": "chapter-063-episiotomy-and-repair",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 064",
+  "destination": "chapter-064-repair-of-a-third-degree-tear",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 065",
+  "destination": "chapter-065-manual-removal-of-the-placenta",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 066",
+  "destination": "chapter-066-cervical-cancer-screening",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 067",
+  "destination": "chapter-067-iucd-insertion",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 068",
+  "destination": "chapter-068-mini-laparotomy-tubal-ligation",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 069",
+  "destination": "chapter-069-laparoscopic-tubal-ligation",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 070",
+  "destination": "chapter-070-medical-termination-of-pregnancy",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 071",
+  "destination": "safpm-071-do-a-manual-vacuum-aspiration",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 072",
+  "destination": "safpm-072-do-a-laparotomy-for-ectopic-pregnancy",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 073",
+  "destination": "safpm-073-do-culdocentesis",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 074",
+  "destination": "safpm-074-treat-a-bartholin-s-cyst-or-abscess",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 075",
+  "destination": "safpm-075-do-an-endometrial-biopsy",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 076",
+  "destination": "safpm-076-do-a-paracervical-block",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 077",
+  "destination": "safpm-077-take-care-of-a-sexually-assaulted-woman",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 078",
+  "destination": "safpm-078-intubate-a-patient-and-manage-the-airway",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 079",
+  "destination": "safpm-079-do-a-cricothyroidotomy",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 080",
+  "destination": "safpm-080-insert-an-intercostal-drain",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 081",
+  "destination": "safpm-081-relieve-a-tension-pneumothorax",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 082",
+  "destination": "safpm-082-insert-a-peripheral-line",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 083",
+  "destination": "safpm-083-relieve-a-cardiac-tamponade",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 084",
+  "destination": "safpm-084-do-a-primary-survey",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 085",
+  "destination": "safpm-085-do-a-secondary-survey",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 086",
+  "destination": "safpm-086-insert-a-nasogastric-tube",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 087",
+  "destination": "safpm-087-give-a-blood-transfusion",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 088",
+  "destination": "safpm-088-measure-the-glasgow-coma-scale",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 089",
+  "destination": "safpm-089-insert-a-central-venous-line",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 090",
+  "destination": "fpm-090-how-to-interpret-x-rays-in-a-trauma-patient",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 091",
+  "destination": "fpm-091-how-to-calculate-the-percentage-of-burn",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 092",
+  "destination": "fpm-092-how-to-manage-poisoning-or-toxic-exposure",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 093",
+  "destination": "fpm-093-algorithms-for-emergencies",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 094",
+  "destination": "fpm-094-how-to-immobilise-the-spine",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 095",
+  "destination": "fpm-095-how-to-transport-a-critically-ill-patient-from-primary-to-secondary-care",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 096",
+  "destination": "chapter-096-removal-of-percutaneous-foreign-bodies",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 097",
+  "destination": "chapter-097-suturing-a-laceration",
+  "status": "preserved",
+  "sections": 7
+ },
+ {
+  "source": "Manual chapter 098",
+  "destination": "safpm-098-establish-an-intraosseous-infusion-in-an-adult",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 099",
+  "destination": "safpm-099-cleanse-and-irrigate-wounds",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 100",
+  "destination": "safpm-100-do-a-rapid-musculoskeletal-screening-examination",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 101",
+  "destination": "safpm-101-examine-for-and-inject-a-painful-shoulder",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 102",
+  "destination": "safpm-102-examine-for-and-inject-tennis-elbow-and-golfer-s-elbow",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 103",
+  "destination": "safpm-103-examine-for-and-inject-de-quervain-s-tenosynovitis",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 104",
+  "destination": "safpm-104-examine-for-and-inject-carpal-tunnel-syndrome",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 105",
+  "destination": "safpm-105-examine-and-assess-low-back-pain",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 106",
+  "destination": "safpm-106-measure-shortening-of-the-legs",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 107",
+  "destination": "safpm-107-diagnose-and-inject-trochanteric-bursitis",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 108",
+  "destination": "safpm-108-examine-aspirate-and-inject-an-inflamed-knee",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 109",
+  "destination": "safpm-109-assess-an-injured-ankle",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 110",
+  "destination": "fpm-110-how-to-interpret-radiographs-of-arthritic-joints",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 111",
+  "destination": "safpm-111-apply-plaster-casts-and-splints",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 112",
+  "destination": "safpm-112-apply-traction",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 113",
+  "destination": "safpm-113-do-closed-reduction-of-common-limb-fractures",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 114",
+  "destination": "safpm-114-reduce-dislocations-of-the-shoulder-elbow-and-hip",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 115",
+  "destination": "safpm-115-aspirate-or-excise-ganglia",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 116",
+  "destination": "safpm-116-do-a-vasectomy",
+  "status": "preserved",
+  "sections": 5
+ },
+ {
+  "source": "Manual chapter 117",
+  "destination": "safpm-117-do-a-circumcision",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 118",
+  "destination": "safpm-118-manage-haemorrhoids-and-perianal-haematomas",
+  "status": "preserved",
+  "sections": 7
+ },
+ {
+  "source": "Manual chapter 119",
+  "destination": "fpm-119-how-to-read-an-abdominal-radiograph",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 120",
+  "destination": "fpm-120-how-to-approach-the-care-of-acute-and-chronic-wounds",
+  "status": "preserved",
+  "sections": 13
+ },
+ {
+  "source": "Manual chapter 121",
+  "destination": "safpm-121-do-fine-needle-aspiration-biopsy-a-core-needle-biopsy-and-ex",
+  "status": "preserved",
+  "sections": 7
+ },
+ {
+  "source": "Manual chapter 122",
+  "destination": "safpm-122-insert-a-urinary-catheter",
+  "status": "preserved",
+  "sections": 9
+ },
+ {
+  "source": "Manual chapter 123",
+  "destination": "safpm-123-do-proctoscopy-and-sigmoidoscopy",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 124",
+  "destination": "safpm-124-reduce-a-paraphimosis",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 125",
+  "destination": "safpm-125-perform-a-ring-block-of-the-penis",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 126",
+  "destination": "safpm-126-debride-a-wound",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 127",
+  "destination": "chapter-127-incision-and-drainage-of-an-abscess",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 128",
+  "destination": "safpm-128-drain-or-remove-a-hydrocoele",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 129",
+  "destination": "fpm-129-how-to-do-a-pre-anaesthetic-assessment",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 130",
+  "destination": "safpm-130-administer-oxygen",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 131",
+  "destination": "safpm-131-check-the-anaesthetic-machine",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 132",
+  "destination": "safpm-132-administer-general-anaesthesia",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 133",
+  "destination": "safpm-133-do-inhalational-induction",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 134",
+  "destination": "fpm-134-how-to-monitor-a-patient-during-anaesthesia",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 135",
+  "destination": "fpm-135-how-to-monitor-a-patient-recovering-from-anaesthesia",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 136",
+  "destination": "safpm-136-administer-and-reverse-muscle-relaxants",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 137",
+  "destination": "safpm-137-administer-regional-anaesthesia-and-local-blocks",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 138",
+  "destination": "safpm-138-administer-a-spinal-anaesthetic",
+  "status": "preserved",
+  "sections": 6
+ },
+ {
+  "source": "Manual chapter 139",
+  "destination": "safpm-139-administer-procedural-sedation-and-analgesia",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 140",
+  "destination": "safpm-140-decontaminate-anaesthetic-equipment",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 141",
+  "destination": "fpm-141-how-to-communicate-effectively-in-the-consultation",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 142",
+  "destination": "fpm-142-how-to-do-a-paediatric-consultation",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 143",
+  "destination": "fpm-143-how-to-do-brief-behaviour-change-counselling",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 144",
+  "destination": "fpm-144-how-to-break-bad-news",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 145",
+  "destination": "fpm-145-how-to-develop-a-counselling-style",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 146",
+  "destination": "fpm-146-how-to-work-with-an-interpreter",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 147",
+  "destination": "fpm-147-how-to-manage-the-difficult-patient",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 148",
+  "destination": "fpm-148-how-to-assess-family-structure-and-resources",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 149",
+  "destination": "fpm-149-how-to-assess-family-function",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 150",
+  "destination": "fpm-150-how-to-hold-a-family-conference",
+  "status": "preserved",
+  "sections": 4
+ },
+ {
+  "source": "Manual chapter 151",
+  "destination": "fpm-151-how-to-do-a-home-visit",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 152",
+  "destination": "fpm-152-how-to-make-a-community-diagnosis-and-prioritise-health-issues",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 153",
+  "destination": "fpm-153-how-to-promote-health-in-communities",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 154",
+  "destination": "fpm-154-how-to-work-with-ward-based-primary-health-care-outreach-teams",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 155",
+  "destination": "fpm-155-how-to-notify-a-death",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 156",
+  "destination": "fpm-156-how-to-fill-in-a-sick-leave-certificate",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 157",
+  "destination": "fpm-157-how-to-assess-a-patient-requesting-a-disability-grant",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 158",
+  "destination": "fpm-158-how-to-notify-a-medical-condition",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 159",
+  "destination": "fpm-159-how-to-refer-a-patient",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 160",
+  "destination": "fpm-160-how-to-assess-fitness-for-driving-at-work",
+  "status": "preserved",
+  "sections": 3
+ },
+ {
+  "source": "Manual chapter 161",
+  "destination": "fpm-161-how-to-claim-compensation-for-work-related-injuries-or-diseases",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 162",
+  "destination": "fpm-162-how-to-complete-a-j88-form-for-an-assault-case-and-prepare-for-an-appearance-in-court",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 163",
+  "destination": "fpm-163-how-to-assess-drunk-driving-and-the-responsibilities-of-the-doctor",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 164",
+  "destination": "fpm-164-how-to-audit-or-improve-the-quality-of-your-service",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 165",
+  "destination": "fpm-165-how-to-take-on-leadership-roles-and-initiate-teamwork",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 166",
+  "destination": "fpm-166-how-to-organise-and-run-morbidity-and-mortality-meetings",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 167",
+  "destination": "fpm-167-how-to-deal-with-a-medical-mistake",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 168",
+  "destination": "fpm-168-how-to-manage-the-impaired-health-practitioner-or-colleague",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 169",
+  "destination": "fpm-169-how-to-cope-with-stress-and-avoid-burnout",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 170",
+  "destination": "fpm-170-how-to-write-a-research-proposal",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 171",
+  "destination": "fpm-171-how-to-write-an-article-for-publication",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 172",
+  "destination": "fpm-172-how-to-develop-clinical-guidelines",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 173",
+  "destination": "fpm-173-how-to-obtain-informed-consent",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 174",
+  "destination": "fpm-174-how-to-plan-and-implement-a-teaching-activity-or-a-continuing-professional-development-meeting",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 175",
+  "destination": "fpm-175-how-to-use-a-portfolio-of-learning",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 176",
+  "destination": "fpm-176-how-to-mentor-a-colleague",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "Manual chapter 177",
+  "destination": "fpm-177-how-to-facilitate-small-group-learning",
+  "status": "preserved",
+  "sections": 2
+ },
+ {
+  "source": "Manual chapter 178",
+  "destination": "fpm-178-how-to-prepare-a-presentation",
+  "status": "preserved",
+  "sections": 1
+ },
+ {
+  "source": "volume2_written_chapters/034_skin-prick-allergy-testing.md",
+  "destination": "atlas-procedure-034-skin-prick-allergy-testing",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/049_hidradenitis-suppurativa-procedures.md",
+  "destination": "atlas-procedure-049-hidradenitis-suppurativa-procedures",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/044_acute-paronychia-felon-subungual-abscess-and-haema.md",
+  "destination": "atlas-procedure-044-acute-paronychia-felon-subungual-abscess-and-haematoma-nail-bed-injury-repair",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/047_anal-fissure-treatment.md",
+  "destination": "atlas-procedure-047-anal-fissure-treatment",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/033_tonsillectomy-indications-techniques-post-tonsille.md",
+  "destination": "atlas-procedure-033-tonsillectomy-indications-techniques-post-tonsillectomy-haemorrhage",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/046_surgical-management-of-haemorrhoids.md",
+  "destination": "atlas-procedure-046-surgical-management-of-haemorrhoids",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/039_compression-bandaging-for-chronic-venous-ulcers.md",
+  "destination": "chapter-047-compression-bandaging-for-chronic-venous-ulcers",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/032_drainage-of-peritonsillar-abscess-quinsy-.md",
+  "destination": "procedure-029-drainage-of-peritonsillar-abscess-quinsy",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/051_conducting-a-normal-vaginal-delivery.md",
+  "destination": "atlas-procedure-051-conducting-a-normal-vaginal-delivery",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/056_manual-removal-of-the-placenta.md",
+  "destination": "chapter-065-manual-removal-of-the-placenta",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/059_female-sterilisation-by-mini-laparotomy.md",
+  "destination": "atlas-procedure-059-female-sterilisation-by-mini-laparotomy",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/041_incision-and-drainage-of-cutaneous-abscesses.md",
+  "destination": "atlas-procedure-041-incision-and-drainage-of-cutaneous-abscesses",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/035A_full-body-skin-cancer-examination-and-dermoscopic-.md",
+  "destination": "atlas-procedure-035a-full-body-skin-cancer-examination-and-dermoscopic-assessment",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/057_cervical-cancer-screening-and-sample-collection.md",
+  "destination": "atlas-procedure-057-cervical-cancer-screening-and-sample-collection",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/062_manual-vacuum-aspiration-and-surgical-evacuation-o.md",
+  "destination": "atlas-procedure-062-manual-vacuum-aspiration-and-surgical-evacuation-of-the-uterus",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/049B_deep-tissue-suturing-and-removal-of-embedded-forei.md",
+  "destination": "atlas-procedure-049b-deep-tissue-suturing-and-removal-of-embedded-foreign-bodies",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/049A_wound-closure-sutures-steri-strips-tissue-adhesive.md",
+  "destination": "atlas-procedure-049a-wound-closure-sutures-steri-strips-tissue-adhesive-staples",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/037_curettage-and-electrosurgery-of-skin-lesions.md",
+  "destination": "atlas-procedure-037-curettage-and-electrosurgery-of-skin-lesions",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/060_laparoscopic-tubal-sterilisation.md",
+  "destination": "atlas-procedure-060-laparoscopic-tubal-sterilisation",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/055_repair-of-third-and-fourth-degree-perineal-tears.md",
+  "destination": "atlas-procedure-055-repair-of-third-and-fourth-degree-perineal-tears",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/038_excision-of-epidermoid-and-pilar-cysts.md",
+  "destination": "atlas-procedure-038-excision-of-epidermoid-and-pilar-cysts",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/035_skin-biopsy-techniques-shave-punch-incisional-exci.md",
+  "destination": "atlas-procedure-035-skin-biopsy-techniques-shave-punch-incisional-excisional-saucerisation",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/048_pilonidal-sinus-surgery.md",
+  "destination": "atlas-procedure-048-pilonidal-sinus-surgery",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/052_assisted-vaginal-delivery-vacuum-and-forceps.md",
+  "destination": "atlas-procedure-052-assisted-vaginal-delivery-vacuum-and-forceps",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/054_episiotomy-and-repair-of-first-and-second-degree-t.md",
+  "destination": "atlas-procedure-054-episiotomy-and-repair-of-first-and-second-degree-tears",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/031_nasal-trauma-nasal-fracture-reduction-and-drainage.md",
+  "destination": "atlas-procedure-031-nasal-trauma-nasal-fracture-reduction-and-drainage-of-septal-haematoma",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/053_caesarean-section.md",
+  "destination": "chapter-062-caesarean-section",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/043_ingrown-toenail-surgery-partial-nail-avulsion-wedg.md",
+  "destination": "atlas-procedure-043-ingrown-toenail-surgery-partial-nail-avulsion-wedge-resection-phenol-matricectomy",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/045_auricular-haematoma-cauliflower-ear-embedded-earri.md",
+  "destination": "atlas-procedure-045-auricular-haematoma-cauliflower-ear-embedded-earrings-split-earlobe",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/040_wound-debridement-techniques.md",
+  "destination": "atlas-procedure-040-wound-debridement-techniques",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/058_insertion-and-removal-of-intrauterine-contraceptiv.md",
+  "destination": "atlas-procedure-058-insertion-and-removal-of-intrauterine-contraceptive-devices",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/061_medical-termination-of-pregnancy.md",
+  "destination": "chapter-070-medical-termination-of-pregnancy",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/036_cryotherapy-in-dermatology.md",
+  "destination": "atlas-procedure-036-cryotherapy-in-dermatology",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/050_single-screening-ultrasound-in-pregnancy.md",
+  "destination": "chapter-056-single-screening-ultrasound-in-pregnancy",
+  "status": "preserved"
+ },
+ {
+  "source": "volume2_written_chapters/042_excision-of-lipomas-and-benign-subcutaneous-lumps.md",
+  "destination": "atlas-procedure-042-excision-of-lipomas-and-benign-subcutaneous-lumps",
+  "status": "preserved"
+ },
+ {
+  "source": "Colour handbook chapter 003",
+  "destination": "safpm-003-do-childhood-immunisation",
+  "status": "preserved",
+  "pages": [
+   6,
+   10
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 004",
+  "destination": "safpm-004-administer-an-intramuscular-injection-to-a-child",
+  "status": "preserved",
+  "pages": [
+   11,
+   13
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 005",
+  "destination": "safpm-005-do-a-suprapubic-bladder-aspiration-in-an-infant",
+  "status": "preserved",
+  "pages": [
+   14,
+   16
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 006",
+  "destination": "safpm-006-get-intravenous-access-in-a-child",
+  "status": "preserved",
+  "pages": [
+   17,
+   20
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 007",
+  "destination": "safpm-007-establish-an-intraosseous-infusion-in-a-child",
+  "status": "preserved",
+  "pages": [
+   21,
+   23
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 008",
+  "destination": "safpm-008-perform-a-lumbar-puncture-in-a-child",
+  "status": "preserved",
+  "pages": [
+   24,
+   27
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 010",
+  "destination": "safpm-010-do-a-skin-test-for-tuberculosis-in-a-child",
+  "status": "preserved",
+  "pages": [
+   28,
+   31
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 015",
+  "destination": "safpm-015-resuscitate-a-newborn",
+  "status": "preserved",
+  "pages": [
+   32,
+   38
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 016",
+  "destination": "safpm-016-insert-an-umbilical-vein-catheter",
+  "status": "preserved",
+  "pages": [
+   39,
+   41
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 017",
+  "destination": "safpm-017-establish-kangaroo-mother-care-for-preterm-infants",
+  "status": "preserved",
+  "pages": [
+   42,
+   45
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 018",
+  "destination": "safpm-018-manage-phototherapy",
+  "status": "preserved",
+  "pages": [
+   46,
+   49
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 020",
+  "destination": "safpm-020-perform-a-lumbar-puncture-in-an-adult-82-chapter-21-how-to-e",
+  "status": "preserved",
+  "pages": [
+   50,
+   53
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 025",
+  "destination": "safpm-025-use-inhalers-and-spacers",
+  "status": "preserved",
+  "pages": [
+   54,
+   56
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 026",
+  "destination": "safpm-026-do-office-spirometry",
+  "status": "preserved",
+  "pages": [
+   57,
+   60
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 027",
+  "destination": "safpm-027-use-a-peak-expiratory-flow-meter",
+  "status": "preserved",
+  "pages": [
+   61,
+   64
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 029",
+  "destination": "safpm-029-do-a-pleural-tap",
+  "status": "preserved",
+  "pages": [
+   65,
+   66
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 030",
+  "destination": "safpm-030-do-a-pleural-biopsy",
+  "status": "preserved",
+  "pages": [
+   67,
+   69
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 031",
+  "destination": "safpm-031-nebulise-a-patient",
+  "status": "preserved",
+  "pages": [
+   70,
+   72
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 032",
+  "destination": "safpm-032-take-blood-samples-in-adults",
+  "status": "preserved",
+  "pages": [
+   73,
+   80
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 033",
+  "destination": "safpm-033-give-an-injection",
+  "status": "preserved",
+  "pages": [
+   81,
+   85
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 035",
+  "destination": "safpm-035-treat-the-eye",
+  "status": "preserved",
+  "pages": [
+   86,
+   89
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 036",
+  "destination": "safpm-036-remove-a-foreign-body-from-the-nose",
+  "status": "preserved",
+  "pages": [
+   90,
+   92
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 037",
+  "destination": "safpm-037-remove-a-foreign-body-from-the-ear-canal",
+  "status": "preserved",
+  "pages": [
+   93,
+   94
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 038",
+  "destination": "safpm-038-examine-and-treat-the-ear",
+  "status": "preserved",
+  "pages": [
+   95,
+   98
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 040",
+  "destination": "safpm-040-do-a-tonsillectomy",
+  "status": "preserved",
+  "pages": [
+   99,
+   101
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 041",
+  "destination": "safpm-041-drain-a-peritonsillar-abscess-or-quinsy",
+  "status": "preserved",
+  "pages": [
+   102,
+   104
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 042",
+  "destination": "safpm-042-manage-epistaxis-or-a-nose-bleed",
+  "status": "preserved",
+  "pages": [
+   105,
+   107
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 044",
+  "destination": "chapter-044-skin-prick-testing",
+  "status": "preserved",
+  "pages": [
+   108,
+   110
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 045",
+  "destination": "chapter-045-skin-biopsy-cryotherapy-and-electrotherapy",
+  "status": "preserved",
+  "pages": [
+   111,
+   116
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 046",
+  "destination": "chapter-046-excision-of-a-sebaceous-cyst",
+  "status": "preserved",
+  "pages": [
+   117,
+   119
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 047",
+  "destination": "chapter-047-compression-bandaging-for-chronic-venous-ulcers",
+  "status": "preserved",
+  "pages": [
+   120,
+   124
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 048",
+  "destination": "chapter-048-removal-of-an-ingrowing-toenail",
+  "status": "preserved",
+  "pages": [
+   125,
+   127
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 049",
+  "destination": "chapter-049-treatment-of-warts",
+  "status": "preserved",
+  "pages": [
+   128,
+   132
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 056",
+  "destination": "chapter-056-single-screening-ultrasound-in-pregnancy",
+  "status": "preserved",
+  "pages": [
+   133,
+   136
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 060",
+  "destination": "chapter-060-normal-vaginal-delivery",
+  "status": "preserved",
+  "pages": [
+   137,
+   139
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 061",
+  "destination": "chapter-061-assisted-vaginal-delivery",
+  "status": "preserved",
+  "pages": [
+   140,
+   145
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 062",
+  "destination": "chapter-062-caesarean-section",
+  "status": "preserved",
+  "pages": [
+   146,
+   150
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 063",
+  "destination": "chapter-063-episiotomy-and-repair",
+  "status": "preserved",
+  "pages": [
+   151,
+   154
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 064",
+  "destination": "chapter-064-repair-of-a-third-degree-tear",
+  "status": "preserved",
+  "pages": [
+   155,
+   156
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 065",
+  "destination": "chapter-065-manual-removal-of-the-placenta",
+  "status": "preserved",
+  "pages": [
+   157,
+   159
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 066",
+  "destination": "chapter-066-cervical-cancer-screening",
+  "status": "preserved",
+  "pages": [
+   160,
+   162
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 067",
+  "destination": "chapter-067-iucd-insertion",
+  "status": "preserved",
+  "pages": [
+   163,
+   165
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 068",
+  "destination": "chapter-068-mini-laparotomy-tubal-ligation",
+  "status": "preserved",
+  "pages": [
+   166,
+   169
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 069",
+  "destination": "chapter-069-laparoscopic-tubal-ligation",
+  "status": "preserved",
+  "pages": [
+   170,
+   172
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 070",
+  "destination": "chapter-070-medical-termination-of-pregnancy",
+  "status": "preserved",
+  "pages": [
+   173,
+   175
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 071",
+  "destination": "safpm-071-do-a-manual-vacuum-aspiration",
+  "status": "preserved",
+  "pages": [
+   176,
+   179
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 072",
+  "destination": "safpm-072-do-a-laparotomy-for-ectopic-pregnancy",
+  "status": "preserved",
+  "pages": [
+   180,
+   183
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 073",
+  "destination": "safpm-073-do-culdocentesis",
+  "status": "preserved",
+  "pages": [
+   184,
+   185
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 074",
+  "destination": "safpm-074-treat-a-bartholin-s-cyst-or-abscess",
+  "status": "preserved",
+  "pages": [
+   186,
+   188
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 075",
+  "destination": "safpm-075-do-an-endometrial-biopsy",
+  "status": "preserved",
+  "pages": [
+   189,
+   191
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 076",
+  "destination": "safpm-076-do-a-paracervical-block",
+  "status": "preserved",
+  "pages": [
+   192,
+   193
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 078",
+  "destination": "safpm-078-intubate-a-patient-and-manage-the-airway",
+  "status": "preserved",
+  "pages": [
+   194,
+   198
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 079",
+  "destination": "safpm-079-do-a-cricothyroidotomy",
+  "status": "preserved",
+  "pages": [
+   199,
+   201
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 080",
+  "destination": "safpm-080-insert-an-intercostal-drain",
+  "status": "preserved",
+  "pages": [
+   202,
+   204
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 081",
+  "destination": "safpm-081-relieve-a-tension-pneumothorax",
+  "status": "preserved",
+  "pages": [
+   205,
+   206
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 082",
+  "destination": "safpm-082-insert-a-peripheral-line",
+  "status": "preserved",
+  "pages": [
+   207,
+   209
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 083",
+  "destination": "safpm-083-relieve-a-cardiac-tamponade",
+  "status": "preserved",
+  "pages": [
+   210,
+   212
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 086",
+  "destination": "safpm-086-insert-a-nasogastric-tube",
+  "status": "preserved",
+  "pages": [
+   213,
+   215
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 087",
+  "destination": "safpm-087-give-a-blood-transfusion",
+  "status": "preserved",
+  "pages": [
+   216,
+   219
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 089",
+  "destination": "safpm-089-insert-a-central-venous-line",
+  "status": "preserved",
+  "pages": [
+   220,
+   223
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 094",
+  "destination": "fpm-094-how-to-immobilise-the-spine",
+  "status": "preserved",
+  "pages": [
+   224,
+   226
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 096",
+  "destination": "chapter-096-removal-of-percutaneous-foreign-bodies",
+  "status": "preserved",
+  "pages": [
+   227,
+   230
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 097",
+  "destination": "chapter-097-suturing-a-laceration",
+  "status": "preserved",
+  "pages": [
+   231,
+   235
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 098",
+  "destination": "safpm-098-establish-an-intraosseous-infusion-in-an-adult",
+  "status": "preserved",
+  "pages": [
+   236,
+   237
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 099",
+  "destination": "safpm-099-cleanse-and-irrigate-wounds",
+  "status": "preserved",
+  "pages": [
+   238,
+   241
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 101",
+  "destination": "safpm-101-examine-for-and-inject-a-painful-shoulder",
+  "status": "preserved",
+  "pages": [
+   242,
+   245
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 102",
+  "destination": "safpm-102-examine-for-and-inject-tennis-elbow-and-golfer-s-elbow",
+  "status": "preserved",
+  "pages": [
+   246,
+   248
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 103",
+  "destination": "safpm-103-examine-for-and-inject-de-quervain-s-tenosynovitis",
+  "status": "preserved",
+  "pages": [
+   249,
+   251
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 104",
+  "destination": "safpm-104-examine-for-and-inject-carpal-tunnel-syndrome",
+  "status": "preserved",
+  "pages": [
+   252,
+   254
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 107",
+  "destination": "safpm-107-diagnose-and-inject-trochanteric-bursitis",
+  "status": "preserved",
+  "pages": [
+   255,
+   256
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 108",
+  "destination": "safpm-108-examine-aspirate-and-inject-an-inflamed-knee",
+  "status": "preserved",
+  "pages": [
+   257,
+   259
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 111",
+  "destination": "safpm-111-apply-plaster-casts-and-splints",
+  "status": "preserved",
+  "pages": [
+   260,
+   263
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 112",
+  "destination": "safpm-112-apply-traction",
+  "status": "preserved",
+  "pages": [
+   264,
+   268
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 113",
+  "destination": "safpm-113-do-closed-reduction-of-common-limb-fractures",
+  "status": "preserved",
+  "pages": [
+   269,
+   273
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 114",
+  "destination": "safpm-114-reduce-dislocations-of-the-shoulder-elbow-and-hip",
+  "status": "preserved",
+  "pages": [
+   274,
+   279
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 115",
+  "destination": "safpm-115-aspirate-or-excise-ganglia",
+  "status": "preserved",
+  "pages": [
+   280,
+   283
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 116",
+  "destination": "safpm-116-do-a-vasectomy",
+  "status": "preserved",
+  "pages": [
+   284,
+   286
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 117",
+  "destination": "safpm-117-do-a-circumcision",
+  "status": "preserved",
+  "pages": [
+   287,
+   290
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 118",
+  "destination": "safpm-118-manage-haemorrhoids-and-perianal-haematomas",
+  "status": "preserved",
+  "pages": [
+   291,
+   295
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 120",
+  "destination": "fpm-120-how-to-approach-the-care-of-acute-and-chronic-wounds",
+  "status": "preserved",
+  "pages": [
+   296,
+   305
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 121",
+  "destination": "safpm-121-do-fine-needle-aspiration-biopsy-a-core-needle-biopsy-and-ex",
+  "status": "preserved",
+  "pages": [
+   306,
+   309
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 122",
+  "destination": "safpm-122-insert-a-urinary-catheter",
+  "status": "preserved",
+  "pages": [
+   310,
+   314
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 123",
+  "destination": "safpm-123-do-proctoscopy-and-sigmoidoscopy",
+  "status": "preserved",
+  "pages": [
+   315,
+   318
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 124",
+  "destination": "safpm-124-reduce-a-paraphimosis",
+  "status": "preserved",
+  "pages": [
+   319,
+   321
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 125",
+  "destination": "safpm-125-perform-a-ring-block-of-the-penis",
+  "status": "preserved",
+  "pages": [
+   322,
+   323
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 126",
+  "destination": "safpm-126-debride-a-wound",
+  "status": "preserved",
+  "pages": [
+   324,
+   326
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 127",
+  "destination": "chapter-127-incision-and-drainage-of-an-abscess",
+  "status": "preserved",
+  "pages": [
+   327,
+   328
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 128",
+  "destination": "safpm-128-drain-or-remove-a-hydrocoele",
+  "status": "preserved",
+  "pages": [
+   329,
+   332
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 129",
+  "destination": "fpm-129-how-to-do-a-pre-anaesthetic-assessment",
+  "status": "preserved",
+  "pages": [
+   333,
+   337
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 130",
+  "destination": "safpm-130-administer-oxygen",
+  "status": "preserved",
+  "pages": [
+   338,
+   341
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 131",
+  "destination": "safpm-131-check-the-anaesthetic-machine",
+  "status": "preserved",
+  "pages": [
+   342,
+   346
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 132",
+  "destination": "safpm-132-administer-general-anaesthesia",
+  "status": "preserved",
+  "pages": [
+   347,
+   351
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 133",
+  "destination": "safpm-133-do-inhalational-induction",
+  "status": "preserved",
+  "pages": [
+   352,
+   354
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 134",
+  "destination": "fpm-134-how-to-monitor-a-patient-during-anaesthesia",
+  "status": "preserved",
+  "pages": [
+   355,
+   359
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 135",
+  "destination": "fpm-135-how-to-monitor-a-patient-recovering-from-anaesthesia",
+  "status": "preserved",
+  "pages": [
+   360,
+   364
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 136",
+  "destination": "safpm-136-administer-and-reverse-muscle-relaxants",
+  "status": "preserved",
+  "pages": [
+   365,
+   368
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 137",
+  "destination": "safpm-137-administer-regional-anaesthesia-and-local-blocks",
+  "status": "preserved",
+  "pages": [
+   369,
+   372
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 138",
+  "destination": "safpm-138-administer-a-spinal-anaesthetic",
+  "status": "preserved",
+  "pages": [
+   373,
+   376
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 139",
+  "destination": "safpm-139-administer-procedural-sedation-and-analgesia",
+  "status": "preserved",
+  "pages": [
+   377,
+   380
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Colour handbook chapter 140",
+  "destination": "safpm-140-decontaminate-anaesthetic-equipment",
+  "status": "preserved",
+  "pages": [
+   381,
+   385
+  ],
+  "illustrations": "original PDF"
+ },
+ {
+  "source": "Clinical draft 29: Fundamentals of Skin Surgery & Theatre Setup",
+  "destination": "atlas-fundamentals-of-skin-surgery-theatre-setup",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 29: Electrosurgery & Radiosurgery: Hyfrecator vs. Surgitron",
+  "destination": "atlas-electrosurgery-radiosurgery-hyfrecator-vs-surgitron",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 29: Excisions, Biopsies, and Abscess Drainage",
+  "destination": "atlas-excisions-biopsies-and-abscess-drainage",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 29: Paediatric Circumcision Techniques: Plastibell & Gomco Clamp",
+  "destination": "atlas-paediatric-circumcision-techniques-plastibell-gomco-clamp",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 29: Facial Lesion Management & Eyelid Plasma Treatment",
+  "destination": "atlas-facial-lesion-management-eyelid-plasma-treatment",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 29: Facial Assessment for Aesthetic Medicine & Rejuvenation",
+  "destination": "atlas-facial-assessment-for-aesthetic-medicine-rejuvenation",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 31: Neonatal Umbilical Conditions & Management",
+  "destination": "atlas-neonatal-umbilical-conditions-management",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 31: Circumcision: Children & Adults",
+  "destination": "atlas-circumcision-children-adults",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 31: Chapter: Skin Cancer Reconstruction Matrix (Site, Size, & Flap/Graft Selection)",
+  "destination": "atlas-chapter-skin-cancer-reconstruction-matrix-site-size-flap-graft-selection",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 31: Facial Skin Conditions & Targeted Treatment Protocols",
+  "destination": "atlas-facial-skin-conditions-targeted-treatment-protocols",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 31: Medical Fat Reduction: Indications & Modalities",
+  "destination": "atlas-medical-fat-reduction-indications-modalities",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 31: Regenerative Medicine: Prolotherapy, PRP, & Exosomes",
+  "destination": "atlas-regenerative-medicine-prolotherapy-prp-exosomes",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 31: Acute Physical Emergencies: Hair-Thread Tourniquet & Epistaxis",
+  "destination": "atlas-acute-physical-emergencies-hair-thread-tourniquet-epistaxis",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 31: Physical Examination Fundamentals & Blood Pressure Technique",
+  "destination": "atlas-physical-examination-fundamentals-blood-pressure-technique",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 31: Anorectal & Gynaecological In-Office Procedures",
+  "destination": "atlas-anorectal-gynaecological-in-office-procedures",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 31: Catheterisation, Injections & Infusions",
+  "destination": "atlas-catheterisation-injections-infusions",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 33: Vertigo & Nystagmus Assessment: The Dix-Hallpike Test & Epley Manoeuvre",
+  "destination": "atlas-vertigo-nystagmus-assessment-the-dix-hallpike-test-epley-manoeuvre",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 33: High-Yield Procedures from the South African Handbook to Add",
+  "destination": "atlas-high-yield-procedures-from-the-source-handbook-to-add",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 35: Phototherapy & Light-Based Therapies in Dermatology",
+  "destination": "atlas-phototherapy-light-based-therapies-in-dermatology",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 35: Airway Management: Oropharyngeal, Nasopharyngeal & Supraglottic Airways",
+  "destination": "atlas-airway-management-oropharyngeal-nasopharyngeal-supraglottic-airways",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 35: Gastrointestinal Decompression: Nasogastric (NG) & Sengstaken-Blakemore / Linton Tubes",
+  "destination": "atlas-gastrointestinal-decompression-nasogastric-ng-sengstaken-blakemore-linton-tubes",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 35: Emergency Defibrillation & Synchronised Electrical Cardioversion",
+  "destination": "atlas-emergency-defibrillation-synchronised-electrical-cardioversion",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 35: Inhalation Devices: Mechanics, Technique & Common Errors",
+  "destination": "atlas-inhalation-devices-mechanics-technique-common-errors",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 37: Snakebite: Pressure Immobilisation Technique (PIT) & Splinting",
+  "destination": "atlas-snakebite-pressure-immobilisation-technique-pit-splinting",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 37: Marine Envenomations: Tropical Box Jellyfish, Blue-Ringed Octopus & Stingrays",
+  "destination": "atlas-marine-envenomations-tropical-box-jellyfish-blue-ringed-octopus-stingrays",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 37: Tick Removal & Tick Paralysis Management",
+  "destination": "atlas-tick-removal-tick-paralysis-management",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 37: Chronic Foot Ulcers & Complex Wound Bed Preparation",
+  "destination": "atlas-chronic-foot-ulcers-complex-wound-bed-preparation",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 45: Lead Electrocardiography (ECG) Recording",
+  "destination": "atlas-lead-electrocardiography-ecg-recording",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 45: In-Office Spirometry (Handbook Ch. 026)",
+  "destination": "atlas-in-office-spirometry-handbook-ch-026",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 45: Ankle-Brachial Pressure Index (ABPI) by Handheld Doppler",
+  "destination": "atlas-ankle-brachial-pressure-index-abpi-by-handheld-doppler",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 45: Screening Audiometry (Pure-Tone Audiometry & Tuning Fork Tests)",
+  "destination": "atlas-screening-audiometry-pure-tone-audiometry-tuning-fork-tests",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 45: Diagnostic Pneumatic Otoscopy & Tympanometry",
+  "destination": "atlas-diagnostic-pneumatic-otoscopy-tympanometry",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 45: Ophthalmic Slit Lamp Examination & Fluorescein Staining",
+  "destination": "atlas-ophthalmic-slit-lamp-examination-fluorescein-staining",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 45: Point-of-Care Ultrasound (POCUS): eFAST & DVT Screening",
+  "destination": "atlas-point-of-care-ultrasound-pocus-efast-dvt-screening",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 45: Rapid In-Office Urinalysis, Strep A, and Blood Gas / Lactate",
+  "destination": "atlas-rapid-in-office-urinalysis-strep-a-and-blood-gas-lactate",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 47: Point-of-Care Ultrasound: FAST & eFAST Scan Protocol",
+  "destination": "atlas-point-of-care-ultrasound-fast-efast-scan-protocol",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 55: Section 1: General Appearance, Vital Signs & Head/Neck",
+  "destination": "atlas-section-1-general-appearance-vital-signs-head-neck",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 55: Section 2: Cardiorespiratory, Vascular & Nervous Systems",
+  "destination": "atlas-section-2-cardiorespiratory-vascular-nervous-systems",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 55: Section 3: Musculoskeletal Examination (GALS & Joint-by-Joint)",
+  "destination": "atlas-section-3-musculoskeletal-examination-gals-joint-by-joint",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 55: Section 4: Abdominal, Genitourinary, Pelvic & Obstetric Exams",
+  "destination": "atlas-section-4-abdominal-genitourinary-pelvic-obstetric-exams",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 57: Comprehensive Falls Assessment & Mobility Testing",
+  "destination": "atlas-comprehensive-falls-assessment-mobility-testing",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 57: Functional Assessment: ADLs & IADLs",
+  "destination": "atlas-functional-assessment-adls-iadls",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 57: Cognitive Assessment & Dementia Screening",
+  "destination": "atlas-cognitive-assessment-dementia-screening",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 57: Assessment of Decision-Making Capacity",
+  "destination": "atlas-assessment-of-decision-making-capacity",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 57: Gillick Competence & the Fraser Guidelines (Paediatric Consent)",
+  "destination": "atlas-gillick-competence-the-fraser-guidelines-paediatric-consent",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 57: Medical Assessment of Fitness to Drive",
+  "destination": "atlas-medical-assessment-of-fitness-to-drive",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 67: SECTION 1: ENT PROCEDURES & EMERGENCY TECHNIQUES",
+  "destination": "atlas-section-1-ent-procedures-emergency-techniques",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 67: SECTION 2: SKIN SURGERY & LOCAL FLAPS",
+  "destination": "atlas-section-2-skin-surgery-local-flaps",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 75: Split Earlobe Repair (Partial & Complete Clefts)",
+  "destination": "atlas-split-earlobe-repair-partial-complete-clefts",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 75: Embedded Earring / Stuck Stud Removal (Adults & Children)",
+  "destination": "atlas-embedded-earring-stuck-stud-removal-adults-children",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 75: Emergency Ring Removal Techniques",
+  "destination": "atlas-emergency-ring-removal-techniques",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 75: Hair Tourniquet Syndrome Removal",
+  "destination": "atlas-hair-tourniquet-syndrome-removal",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 75: Fish Hook Removal: The 4 Classic Techniques",
+  "destination": "atlas-fish-hook-removal-the-4-classic-techniques",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 75: Palm Frond, Cactus Spine & Organic Foreign Body Removal",
+  "destination": "atlas-palm-frond-cactus-spine-organic-foreign-body-removal",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 105: Practice Procedure Atlas: Chapter 051",
+  "destination": "atlas-practice-procedure-atlas-chapter-051",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 107: Diagnostic Office Spirometry & Bronchodilator Reversibility Testing",
+  "destination": "atlas-diagnostic-office-spirometry-bronchodilator-reversibility-testing",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 167: Snakebite limb splinting",
+  "destination": "atlas-snakebite-limb-splinting",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 193: Airway Management & Rapid Sequence Intubation (DET 021)",
+  "destination": "det-021-airway-management-rapid-sequence-intubation",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 193: Central Venous Line Insertion — Seldinger (DET 022)",
+  "destination": "det-022-central-venous-line-seldinger",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 193: Distal Radius Fracture: Haematoma Block, Reduction & Splint (DET 034)",
+  "destination": "det-034-distal-radius-fracture-reduction-splint",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 195: Elbow Dislocation: Reduction & Posterior Long-Arm Splint (DET 033)",
+  "destination": "det-033-elbow-dislocation-reduction-splint",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 195: Ankle Fracture-Dislocation: Reduction & Backslab Splint (DET 035)",
+  "destination": "det-035-ankle-fracture-reduction-splint",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 195: Transfusion & Massive Haemorrhage Protocols (DET 029, 030, 031)",
+  "destination": "det-029-blood-components-indications",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 199: Femoral Nerve Block (RFDS 4.1)",
+  "destination": "atlas-femoral-nerve-block-rfds-4-1",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 199: Bier's Block / Intravenous Regional Anaesthesia (RFDS 4.3)",
+  "destination": "atlas-bier-s-block-intravenous-regional-anaesthesia-rfds-4-3",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 199: Intraosseous Puncture & Infusion — EZ-IO (RFDS 2.1)",
+  "destination": "atlas-intraosseous-puncture-infusion-ez-io-rfds-2-1",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 199: Umbilical Vessel Catheterisation (RFDS 2.10)",
+  "destination": "atlas-umbilical-vessel-catheterisation-rfds-2-10",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 201: Infant & Paediatric Orotracheal Intubation (RFDS 1.6)",
+  "destination": "atlas-infant-paediatric-orotracheal-intubation-rfds-1-6",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 201: Application of the Hare Traction Splint (RFDS 3.3)",
+  "destination": "atlas-application-of-the-hare-traction-splint-rfds-3-3",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 203: Subclavian Venipuncture — Infraclavicular Approach (RFDS 2.3)",
+  "destination": "atlas-subclavian-venipuncture-infraclavicular-approach-rfds-2-3",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 203: Two-Person Helmet Removal (RFDS 3.2)",
+  "destination": "atlas-two-person-helmet-removal-rfds-3-2",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 203: Principles of Spinal Immobilisation & Log-Rolling (RFDS 3.4)",
+  "destination": "atlas-principles-of-spinal-immobilisation-log-rolling-rfds-3-4",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 205: Arterial Cannulation & Invasive Pressure Monitoring (RFDS 2.7 & 2.8)",
+  "destination": "atlas-arterial-cannulation-invasive-pressure-monitoring-rfds-2-7-2-8",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 205: Emergency Pericardiocentesis (RFDS 2.9)",
+  "destination": "atlas-emergency-pericardiocentesis-rfds-2-9",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 205: Emergency Dental Nerve Blocks (RFDS 4.4 & 4.5)",
+  "destination": "atlas-emergency-dental-nerve-blocks-rfds-4-4-4-5",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 207: Foot & Ankle Nerve Blocks (RFDS 4.6)",
+  "destination": "atlas-foot-ankle-nerve-blocks-rfds-4-6",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 207: Intercostal Nerve Block (RFDS 4.2)",
+  "destination": "atlas-intercostal-nerve-block-rfds-4-2",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 207: Emergency Venous Cutdown (RFDS 2.5)",
+  "destination": "atlas-emergency-venous-cutdown-rfds-2-5",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 209: Emergency Airway Rescue: Needle Cricothyroidotomy & Melker Conversion (RFDS 1.10 & 1.13)",
+  "destination": "atlas-emergency-airway-rescue-needle-cricothyroidotomy-melker-conversion-rfds-1-10-1-13",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 209: Femoral Venous Cannulation (RFDS 2.6)",
+  "destination": "atlas-femoral-venous-cannulation-rfds-2-6",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 209: Adult Suprapubic Catheterisation (RFDS 5.1)",
+  "destination": "atlas-adult-suprapubic-catheterisation-rfds-5-1",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 211: Manual Intraosseous Puncture — Cook IO Needle (RFDS 2.2)",
+  "destination": "atlas-manual-intraosseous-puncture-cook-io-needle-rfds-2-2",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 211: Intubating Laryngeal Mask Airway — Fastrach (RFDS 1.8 & 1.9)",
+  "destination": "atlas-intubating-laryngeal-mask-airway-fastrach-rfds-1-8-1-9",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 211: Paediatric Airway Management: OPA & NPA (RFDS 1.2 & 1.3)",
+  "destination": "atlas-paediatric-airway-management-opa-npa-rfds-1-2-1-3",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 213: Two-Person Bag-Valve-Mask (BVM) Ventilation (RFDS 1.4)",
+  "destination": "atlas-two-person-bag-valve-mask-bvm-ventilation-rfds-1-4",
+  "status": "preserved"
+ },
+ {
+  "source": "Clinical draft 213: Rigid Cervical Collar Sizing & Application (Stifneck / Ambu Perfit) (RFDS 3.1)",
+  "destination": "atlas-rigid-cervical-collar-sizing-application-stifneck-ambu-perfit-rfds-3-1",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/2.5_venous-cutdown.md",
+  "destination": "atlas-venous-cutdown",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/2.2_intraosseous-puncture-infusion-cook-needle.md",
+  "destination": "atlas-intraosseous-puncture-infusion-cook-needle",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.16_chest-tube-insertion.md",
+  "destination": "atlas-chest-tube-insertion",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.8_intubating-laryngeal-mask-airway.md",
+  "destination": "atlas-intubating-laryngeal-mask-airway",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/4.5_dental-blocks-mandibular-infiltration.md",
+  "destination": "atlas-dental-blocks-mandibular-infiltration",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.10_needle-cricothyroidotomy.md",
+  "destination": "atlas-needle-cricothyroidotomy",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.3_nasopharyngeal-airway-insertion.md",
+  "destination": "atlas-nasopharyngeal-airway-insertion",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/2.3_subclavian-venipuncture-infraclavicular-approach.md",
+  "destination": "atlas-subclavian-venipuncture-infraclavicular-approach",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/4.6_foot-block.md",
+  "destination": "atlas-foot-block",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.6_infant-orotracheal-intubation.md",
+  "destination": "atlas-infant-orotracheal-intubation",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/2.7_arterial-cannulation.md",
+  "destination": "atlas-arterial-cannulation",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/3.2_helmet-removal.md",
+  "destination": "atlas-helmet-removal",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.1_oropharyngeal-airway-insertion-adults.md",
+  "destination": "atlas-oropharyngeal-airway-insertion-adults",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/3.4_principles-of-spinal-immobilisation-and-log-rollin.md",
+  "destination": "atlas-principles-of-spinal-immobilisation-and-log-rolling",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/2.10_umbilical-vessel-catheterization.md",
+  "destination": "atlas-umbilical-vessel-catheterization",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.7_laryngeal-mask-airway.md",
+  "destination": "atlas-laryngeal-mask-airway",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.4_bag-valve-mask-ventilation-two-person.md",
+  "destination": "atlas-bag-valve-mask-ventilation-two-person",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/4.4_dental-blocks-maxillary-infiltration.md",
+  "destination": "atlas-dental-blocks-maxillary-infiltration",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/3.1_application-of-stifneck-cervical-collar.md",
+  "destination": "atlas-application-of-stifneck-cervical-collar",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/4.1_femoral-nerve-block.md",
+  "destination": "atlas-femoral-nerve-block",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/3.3_application-of-the-hare-traction-splint.md",
+  "destination": "atlas-application-of-the-hare-traction-splint",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.12_scalpel-finger-cannula-technique.md",
+  "destination": "atlas-scalpel-finger-cannula-technique",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/2.4_internal-jugular-venipuncture-middle-or-central-ro.md",
+  "destination": "atlas-internal-jugular-venipuncture-middle-or-central-route",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/4.3_bier-s-block.md",
+  "destination": "atlas-bier-s-block",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/2.6_femoral-venous-cannulation.md",
+  "destination": "atlas-femoral-venous-cannulation",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/5.1_suprapubic-catheterization-adults.md",
+  "destination": "atlas-suprapubic-catheterization-adults",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.13_melker-cricothyroidotomy-conversion-technique.md",
+  "destination": "atlas-melker-cricothyroidotomy-conversion-technique",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/2.9_pericardiocentesis.md",
+  "destination": "atlas-pericardiocentesis",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/2.1_intraosseous-puncture-infusion-ez-io.md",
+  "destination": "atlas-intraosseous-puncture-infusion-ez-io",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.14_surgical-cricothyroidotomy.md",
+  "destination": "atlas-surgical-cricothyroidotomy",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.2_oropharyngeal-airway-insertion-children.md",
+  "destination": "atlas-oropharyngeal-airway-insertion-children",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/4.2_intercostal-block.md",
+  "destination": "atlas-intercostal-block",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.5_adult-orotracheal-intubation.md",
+  "destination": "atlas-adult-orotracheal-intubation",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.11_scalpel-bougie-technique.md",
+  "destination": "atlas-scalpel-bougie-technique",
+  "status": "preserved"
+ },
+ {
+  "source": "rfds_part3/1.15_needle-thoracocentesis.md",
+  "destination": "atlas-needle-thoracocentesis",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 1",
+  "destination": "tele-001-the-art-and-challenge-of-teleconsultation",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 2",
+  "destination": "tele-002-pre-consultation-setup-the-automated-booking-notification",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 3",
+  "destination": "tele-003-voicemail-and-unanswered-call-expressions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 4",
+  "destination": "tele-004-greetings-and-opening-expressions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 5",
+  "destination": "tele-005-setting-the-identity-verification-agenda",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 6",
+  "destination": "tele-006-the-core-three-identifiers",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 7",
+  "destination": "tele-007-verifying-email-and-phone-number",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 8",
+  "destination": "tele-008-handling-an-identity-discrepancy",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 9",
+  "destination": "tele-009-reactions-to-a-successfully-confirmed-identity",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 10",
+  "destination": "tele-010-goodbyes-and-closing-expressions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 11",
+  "destination": "tele-011-linking-expressions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 12",
+  "destination": "tele-012-transitioning-expressions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 13",
+  "destination": "tele-013-changing-topic-expressions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 14",
+  "destination": "tele-014-signposting-expressions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 15",
+  "destination": "tele-015-checking-understanding-expressions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 16",
+  "destination": "tele-016-empathy-statements",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 17",
+  "destination": "tele-017-safety-netting-language",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 18",
+  "destination": "tele-018-shared-decision-making-expressions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 19",
+  "destination": "tele-019-escripts-and-email-generating-sending-and-confirming",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 20",
+  "destination": "tele-020-digital-medical-certificates",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 21",
+  "destination": "tele-021-addressing-voice-volume-issues",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 22",
+  "destination": "tele-022-bad-line-and-poor-connection-phrases",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 23",
+  "destination": "tele-023-moving-to-a-better-spot-for-signal",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 24",
+  "destination": "tele-024-final-scope-check",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 25",
+  "destination": "tele-025-wrapping-up-the-consultation",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 26",
+  "destination": "tele-026-transitioning-out-and-releasing-the-patient",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 27",
+  "destination": "tele-027-follow-up-expressions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 28",
+  "destination": "tele-028-explaining-a-diagnosis-a-worked-example",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 29",
+  "destination": "tele-029-results-discussions",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 30",
+  "destination": "tele-030-breaking-bad-news-remotely",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 31",
+  "destination": "tele-031-motivational-interviewing-language",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 32",
+  "destination": "tele-032-natural-english-for-gps-idioms-small-talk-and-common-fixes",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 33",
+  "destination": "tele-033-key-phrasal-verb-distinctions-in-telehealth",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 34",
+  "destination": "tele-034-sensitive-questioning-nationality-and-background",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 35",
+  "destination": "tele-035-sensitive-questioning-work-education-faith-and-family",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 36",
+  "destination": "tele-036-dual-format-intake-toolkit-written-form-and-verbal-script",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 37",
+  "destination": "tele-037-realistic-doctor-patient-dialogues",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 38",
+  "destination": "tele-038-full-consultation-worked-example-voicemail-to-goodbye",
+  "status": "preserved"
+ },
+ {
+  "source": "Teleconsultation chapter 39",
+  "destination": "tele-039-practice-exercises-for-self-study",
+  "status": "preserved"
+ },
+ {
+  "source": "Diagnostic archive: ENT",
+  "destination": "atlas-diagnostic-atlas-ent",
+  "status": "preserved",
+  "descriptions": 25
+ },
+ {
+  "source": "Diagnostic archive: Oral and neck",
+  "destination": "atlas-diagnostic-atlas-oral-and-neck",
+  "status": "preserved",
+  "descriptions": 50
+ },
+ {
+  "source": "Diagnostic archive: ECG and spirometry",
+  "destination": "atlas-diagnostic-atlas-ecg-and-spirometry",
+  "status": "preserved",
+  "descriptions": 50
+ },
+ {
+  "source": "Diagnostic archive: Neurology, audiology, hands and feet",
+  "destination": "atlas-diagnostic-atlas-neurology-audiology-hands-and-feet",
+  "status": "preserved",
+  "descriptions": 50
+ },
+ {
+  "source": "Batch_4_Full_Text.md",
+  "destination": "atlas-diagnostic-atlas-vascular-and-neurological-signs",
+  "status": "preserved"
+ },
+ {
+  "source": "Reconstruction_Supplement.md",
+  "destination": "atlas-diagnostic-atlas-reconstruction-supplement",
+  "status": "preserved"
+ },
+ {
+  "source": "Create GP Practice Set",
+  "destination": "atlas-gp-fellowship-practice-stations",
+  "status": "preserved"
+ }
+]

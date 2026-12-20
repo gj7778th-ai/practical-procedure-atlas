@@ -1,0 +1,46 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Detailed teaching draft in original wording based on an orthopaedic emergency procedures text, with general-knowledge notes marked. Not a substitute for supervised training. Verify doses and protocols locally.\n\nNail bed injuries range from simple subungual haematoma to stellate lacerations with distal phalanx tuft fractures. Management depends on the extent of the injury.\n\n![Nail bed repair](/__l5e/assets-v1/63f8c453-8c39-432c-8852-158a208bff6c/set9-6.svg)"
+  },
+  {
+   "heading": "Decision guide",
+   "md": "- **Haematoma under 25% of the nail bed:** observe, or trephinate if painful.\n- **Haematoma over 25%:** remove the nail plate to inspect the nail bed and repair any laceration.\n- **Lacerations (simple or stellate):** repair with suture or tissue adhesive (2-octylcyanoacrylate).\n- Associated distal phalanx tuft fractures usually need no specific treatment: nail bed repair tends to reduce them and they heal."
+  },
+  {
+   "heading": "Equipment",
+   "md": "1% lidocaine without adrenaline for a digital block, 10 mL syringe, 25–27 G needle, a 0.5- or 1-inch Penrose drain as finger tourniquet, povidone-iodine, basin, sterile drapes, laceration tray (iris scissors, small needle driver, forceps, small elevator), 6-0 absorbable monofilament suture, 6-0 nylon, tissue adhesive if chosen, a non-adherent (paraffin-gauze) dressing, gauze and wrap, finger splint, loupe magnification if possible."
+  },
+  {
+   "heading": "Technique",
+   "md": "1. Patient supine, hand palm down on an arm board or small table.\n2. Irrigate the finger copiously with saline; prepare with povidone-iodine; apply a sterile drape.\n3. Digital block covering all four digital nerves (2 mL per nerve; see DET 032).\n4. Apply the Penrose drain as a tourniquet from distal to proximal, anchored at the base of the finger. **Note the time and remove it afterwards.**\n5. Remove the nail plate: slide iris scissors between the plate and the nail bed and open and close the tips to release it systematically; save the plate for later.\n6. Assess the laceration; irrigate and debride lightly; gently reduce any displaced tissue.\n7. Repair the nail bed with fine absorbable sutures, or oppose the edges and use tissue adhesive.\n8. **Interposition:** replace the cleaned nail plate (kept in povidone-iodine) under the eponychial fold, or use the foil from a suture pack, to prevent adhesions and guide new nail growth; secure it.\n9. Dress with a non-adherent layer, gauze and wrap; splint for protection."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Magnification makes small repairs easier and neater.\n- Keep the nail plate sterile and ready.\n- Photograph before and after."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Forgetting the finger tourniquet on.\n- Crushing the nail bed with forceps.\n- Leaving the nail fold unsupported, causing adhesions.\n- Missing an open fracture."
+  },
+  {
+   "heading": "Aftercare and follow-up",
+   "md": "- Elevate; analgesia; keep the dressing clean and dry.\n- Review in a few days; remove the nail plate or foil as advised.\n- Tetanus status and whether antibiotics are needed for an open tuft fracture (general knowledge: follow local protocol).\n- Warn that the new nail may be ridged or deformed and takes months to grow."
+  },
+  {
+   "heading": "Complications",
+   "md": "Infection, nail deformity or ridging, nail adhesions (synechiae), non-adherence, tourniquet injury, persistent pain."
+  }
+ ],
+ "checklist": [
+  "Injury extent assessed and X-ray if needed",
+  "Digital block of all four nerves",
+  "Tourniquet time noted",
+  "Nail plate removed and saved",
+  "Bed repaired with suture or adhesive",
+  "Interposition placed",
+  "Dressing and splint",
+  "Tetanus and aftercare advice"
+ ]
+}

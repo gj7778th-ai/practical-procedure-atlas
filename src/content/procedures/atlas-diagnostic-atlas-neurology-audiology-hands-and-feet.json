@@ -1,0 +1,205 @@
+{
+ "sections": [
+  {
+   "heading": "2173. Normal alpha rhythm",
+   "md": "Posterior 8–13 Hz rhythm attenuating on eye opening."
+  },
+  {
+   "heading": "2174. Three Hz spike-wave",
+   "md": "Typical absence seizure association."
+  },
+  {
+   "heading": "2175. Polyspike-wave",
+   "md": "Generalised epileptiform activity, including juvenile myoclonic epilepsy."
+  },
+  {
+   "heading": "2176. Hypsarrhythmia",
+   "md": "Chaotic high amplitude slow waves and multifocal spikes."
+  },
+  {
+   "heading": "2177. Temporal epileptiform discharges",
+   "md": "Temporal spikes or sharp waves."
+  },
+  {
+   "heading": "2178. Triphasic waves",
+   "md": "Generalised periodic discharges seen in encephalopathies."
+  },
+  {
+   "heading": "2179. Burst suppression",
+   "md": "Alternating bursts and suppressed EEG activity."
+  },
+  {
+   "heading": "2180. EMG denervation",
+   "md": "Fibrillation potentials and positive sharp waves."
+  },
+  {
+   "heading": "2181. Myopathic EMG",
+   "md": "Small short motor units with early recruitment."
+  },
+  {
+   "heading": "2182. Neurogenic EMG",
+   "md": "Large long motor units with reduced recruitment."
+  },
+  {
+   "heading": "2183. Conductive hearing loss",
+   "md": "Air-bone gap."
+  },
+  {
+   "heading": "2184. Sensorineural hearing loss",
+   "md": "Elevated air and bone thresholds without significant gap."
+  },
+  {
+   "heading": "2185. Noise-induced hearing loss",
+   "md": "Often a 4 kHz notch."
+  },
+  {
+   "heading": "2186. Type A tympanogram",
+   "md": "Normal pressure and compliance."
+  },
+  {
+   "heading": "2187. Type As",
+   "md": "Reduced compliance."
+  },
+  {
+   "heading": "2188. Type Ad",
+   "md": "Excessive compliance."
+  },
+  {
+   "heading": "2189. Type B",
+   "md": "Flat tracing; interpret ear canal volume."
+  },
+  {
+   "heading": "2190. Type C",
+   "md": "Negative middle ear pressure."
+  },
+  {
+   "heading": "2191. Parkinsonian gait",
+   "md": "Shuffling, reduced arm swing and freezing."
+  },
+  {
+   "heading": "2192. Hemiplegic gait",
+   "md": "Circumduction of affected leg."
+  },
+  {
+   "heading": "2193. Cerebellar gait",
+   "md": "Broad based irregular gait."
+  },
+  {
+   "heading": "2194. Steppage gait",
+   "md": "Excessive hip and knee flexion compensating for foot drop."
+  },
+  {
+   "heading": "2195. Trendelenburg gait",
+   "md": "Contralateral pelvic drop during stance."
+  },
+  {
+   "heading": "2196. Scissoring gait",
+   "md": "Excessive hip adduction with spasticity."
+  },
+  {
+   "heading": "2197. Pill rolling tremor",
+   "md": "Resting thumb and finger tremor."
+  },
+  {
+   "heading": "2198. Asterixis",
+   "md": "Brief lapses in sustained muscle contraction."
+  },
+  {
+   "heading": "2199. Clubbing",
+   "md": "Loss of nail fold angle and bulbous distal digits."
+  },
+  {
+   "heading": "2200. Heberden nodes",
+   "md": "DIP bony enlargement."
+  },
+  {
+   "heading": "2201. Bouchard nodes",
+   "md": "PIP bony enlargement."
+  },
+  {
+   "heading": "2202. Ulnar deviation",
+   "md": "Ulnar drift at MCP joints."
+  },
+  {
+   "heading": "2203. Swan neck",
+   "md": "PIP hyperextension and DIP flexion."
+  },
+  {
+   "heading": "2204. Boutonniere",
+   "md": "PIP flexion and DIP hyperextension."
+  },
+  {
+   "heading": "2205. Mallet finger",
+   "md": "Loss of active DIP extension."
+  },
+  {
+   "heading": "2206. Dupuytren contracture",
+   "md": "Palmar fascial cords and flexion contracture."
+  },
+  {
+   "heading": "2207. Ulnar claw",
+   "md": "MCP hyperextension and IP flexion, mainly fourth and fifth digits."
+  },
+  {
+   "heading": "2208. Thenar wasting",
+   "md": "Median nerve dysfunction with impaired opposition."
+  },
+  {
+   "heading": "2209. Wrist drop",
+   "md": "Weak wrist and finger extension."
+  },
+  {
+   "heading": "2210. Raynaud phenomenon",
+   "md": "Episodic pallor, cyanosis or reactive erythema."
+  },
+  {
+   "heading": "2211. Sclerodactyly",
+   "md": "Tight thickened digital skin."
+  },
+  {
+   "heading": "2212. Dactylitis",
+   "md": "Diffuse swelling of whole digit."
+  },
+  {
+   "heading": "2213. Hallux valgus",
+   "md": "Lateral great toe deviation."
+  },
+  {
+   "heading": "2214. Hallux rigidus",
+   "md": "Painful restricted first MTP dorsiflexion."
+  },
+  {
+   "heading": "2215. Hammer toe",
+   "md": "Predominant PIP flexion."
+  },
+  {
+   "heading": "2216. Claw toes",
+   "md": "MTP hyperextension and IP flexion."
+  },
+  {
+   "heading": "2217. Pes cavus",
+   "md": "High medial arch."
+  },
+  {
+   "heading": "2218. Pes planus",
+   "md": "Reduced medial arch on weight bearing."
+  },
+  {
+   "heading": "2219. Charcot neuroarthropathy",
+   "md": "Warm swollen neuropathic foot; urgent assessment and offloading."
+  },
+  {
+   "heading": "2220. Podagra",
+   "md": "Acute first MTP inflammation; exclude infection."
+  },
+  {
+   "heading": "2221. Neuropathic plantar ulcer",
+   "md": "Pressure site ulcer with callus and sensory loss."
+  },
+  {
+   "heading": "2222. Ischaemic foot ulcer",
+   "md": "Distal ulcer with impaired arterial perfusion."
+  }
+ ],
+ "checklist": []
+}

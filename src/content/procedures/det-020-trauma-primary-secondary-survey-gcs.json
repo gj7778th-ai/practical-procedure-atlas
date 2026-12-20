@@ -1,0 +1,39 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Detailed teaching draft in original wording from your source manual chapters. Not a substitute for supervised training. Verify drugs, doses and protocols against current Australian guidance.\n\nUse a fixed order so life threats are found and treated in sequence, not noticed at the end. The primary survey is C-ABCDE, with treatment as you go. The secondary survey is a full history and examination once the patient is stable.\n\n![Trauma survey](/__l5e/assets-v1/6d810886-9b5e-48ae-aafa-23afca50d0fb/set6-1.svg)"
+  },
+  {
+   "heading": "Primary survey: C-ABCDE",
+   "md": "**C – Catastrophic bleeding:** control with direct pressure by gloved hand and gauze, then a pressure bandage.\n\n**A – Airway and C-spine:** normal speech means a patent airway. Look for jaw, laryngeal or glottic injury, foreign bodies, depressed consciousness. Keep strict cervical spine protection (manual immobilisation or a rigid collar) throughout. Intubate if the airway is compromised or unprotected, oxygenation or ventilation is inadequate, GCS is under 9, the patient is combative, loss of the airway is imminent, or you need to control the airway for treatment.\n\n**B – Breathing:** inspect for distress, accessory muscle use, chest wall disruption, paradoxical movement; palpate the trachea, emphysema and tenderness; percuss and listen for pneumothorax or haemothorax. Give oxygen if saturation is below 94%.\n- Tension pneumothorax: needle, then drain.\n- Open pneumothorax: dressing taped on three sides, then a drain.\n- Massive haemothorax: two large-bore lines, blood, drain.\n- Flail chest: analgesia, intubate and ventilate if gas exchange stays poor.\n\n**C – Circulation:** assess level of consciousness, pulse, skin colour, pressure and capillary refill. Hunt for sources: external, chest, abdomen, pelvis, long bones. Two large-bore lines, bloods for cross-match, pregnancy test in every woman of child-bearing age, and control bleeding.\n\n**D – Disability:** AVPU (Alert, Voice, Pain, Unresponsive), pupils and a quick GCS. **E – Exposure:** undress fully, then keep the patient warm."
+  },
+  {
+   "heading": "Glasgow Coma Scale",
+   "md": "| Eyes | Score |\n|---|---|\n| Open spontaneously | 4 |\n| To voice | 3 |\n| To pain | 2 |\n| None | 1 |\n\n| Verbal | Score |\n|---|---|\n| Oriented | 5 |\n| Confused | 4 |\n| Inappropriate words | 3 |\n| Incomprehensible sounds | 2 |\n| None | 1 |\n\n| Motor | Score |\n|---|---|\n| Obeys commands | 6 |\n| Localises pain | 5 |\n| Withdraws | 4 |\n| Abnormal flexion | 3 |\n| Extension | 2 |\n| None | 1 |\n\nRecord as E + V + M = total. Start with a greeting, then ask a question, then a command, and only then apply a painful stimulus (earlobe pinch or supra-orbital pressure). Record the best response. Tracheostomy, an ET tube or facial injury invalidate the verbal score. A total of 8 or less means severe injury and is a reason to consider intubation. Use the scale mainly to follow trends."
+  },
+  {
+   "heading": "Secondary survey",
+   "md": ".\n**History (AMPLE):** Allergies, Medications, Past illness or pregnancy, Last meal, Events and environment. Ask about deaths at the scene, the patient's position and ejection: these point to high-energy injury.\n\n**Examination, region by region:**\n- **Head and face:** wounds, skull-base signs (bruising behind an ear or around both eyes, clear fluid from nose or ear), pupils, full neurology.\n- **Cervical spine:** keep immobilised until cleared clinically or by imaging; CT if the patient is unconscious or confused.\n- **Chest:** full re-evaluation for tension pneumothorax, open wound, flail chest, tamponade, aortic injury.\n- **Abdomen:** repeated examination, ultrasound or other imaging.\n- **Pelvis, rectum, vagina:** haematoma, urethral bleeding; stabilise an unstable pelvis; **do not catheterise** with blood at the meatus or a high-riding prostate.\n- **Limbs and back:** pulses, nerves, deformity, log roll."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Treat what you find: do not wait for the end of the survey.\n- Repeat the primary survey whenever the patient changes.\n- Tell the receiving team the mechanism, the times and what you have done."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Fixating on an obvious injury and missing a worse one.\n- Releasing C-spine protection too early.\n- Forgetting hypothermia and exposure.\n- Missing pregnancy."
+  }
+ ],
+ "checklist": [
+  "Catastrophic bleeding controlled",
+  "Airway open, C-spine protected",
+  "Breathing assessed and treated",
+  "Circulation, access, bloods, pregnancy test",
+  "AVPU and GCS recorded",
+  "Patient exposed and kept warm",
+  "AMPLE history taken",
+  "Head-to-toe secondary survey",
+  "Handover with mechanism and times"
+ ]
+}

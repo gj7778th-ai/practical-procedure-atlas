@@ -1,0 +1,38 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Written from your source transfusion chapter and general medical knowledge (marked). Verify thresholds, doses and procedures against the Australian National Blood Authority patient blood management guidelines, your blood service and your hospital policy. Teaching draft.\n\nIn life-threatening bleeding, treatment is surgical or procedural control of the source plus early, balanced replacement of red cells, plasma, platelets and fibrinogen. Most hospitals use a massive transfusion protocol (MTP): know yours.\n\n![Massive transfusion](/__l5e/assets-v1/1219a2a9-1606-48a6-926f-4d0a8f021568/set8-5.svg)"
+  },
+  {
+   "heading": "Definitions (general knowledge)",
+   "md": "Replacement of a blood volume within 24 hours, or more than about 10 units of red cells in 24 hours, or more than about 4 units in an hour with ongoing loss. Many protocols are triggered by clinical judgement and predictors, not waiting for definitions."
+  },
+  {
+   "heading": "What you do",
+   "md": "1. **Control the source:** pressure, tourniquet, pelvic binder, urgent surgery or radiology.\n2. Two large-bore lines (central line if needed); activate the MTP; send urgent group, cross-match, full blood count, coagulation tests, fibrinogen, calcium, arterial gas.\n3. Give red cells with plasma and platelets in a balanced ratio set by your MTP, early fibrinogen or cryoprecipitate, and calcium.\n4. Give tranexamic acid early in trauma where indicated.\n5. Keep the patient warm; warm products when giving more than 10 units, never above 37 °C (source).\n6. Use group O red cells (RhD-negative for women of child-bearing age) until the group is known; use whole blood only in the circumstances the source gives.\n7. Monitor blood pressure, heart rate, temperature, urine output, ionised calcium, potassium, acid–base status and coagulation (viscoelastic testing if available).\n8. Stop the protocol as soon as bleeding is controlled; then restore normal targets."
+  },
+  {
+   "heading": "Complications to expect",
+   "md": "Hypothermia, acidosis, coagulopathy (the lethal triad), hypocalcaemia from citrate, hyperkalaemia, transfusion reactions and overload, acute lung injury, dilutional coagulopathy."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Decide early; waiting for numbers delays treatment.\n- Call the lab and the surgeon: communication saves lives.\n- Assign one person to record units and times."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Treating only with red cells and crystalloid.\n- Letting the patient get cold.\n- Forgetting calcium and fibrinogen.\n- Continuing the protocol after control of bleeding."
+  }
+ ],
+ "checklist": [
+  "Source of bleeding addressed",
+  "MTP activated",
+  "Large-bore access",
+  "Balanced products and early fibrinogen",
+  "Calcium and tranexamic acid considered",
+  "Warming and monitoring",
+  "Group O until group known",
+  "Protocol stopped when bleeding controlled"
+ ]
+}

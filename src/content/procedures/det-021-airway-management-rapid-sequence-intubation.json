@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Detailed teaching draft in original wording from your source manual chapters. Not a substitute for supervised training. Verify drugs, doses and protocols against current Australian guidance.\n\nBegin every emergency with the airway. Rapid sequence intubation (RSI) is the usual technique when a difficult airway is not anticipated. It is for trained, equipped clinicians; ask for anaesthetic help early.\n\n![Airway management](/__l5e/assets-v1/67baec57-8710-4737-a66a-e97b8e2cc626/set6-2.svg)"
+  },
+  {
+   "heading": "Indications",
+   "md": "- Airway obstruction or threat (GCS below 8, inhalation burns).\n- Apnoea, hypoventilation, flail chest with contusion.\n- Severe shock; protection from aspiration; general anaesthesia; head injury needing controlled ventilation; evacuation of secretions."
+  },
+  {
+   "heading": "Equipment",
+   "md": "| Item | Notes |\n|---|---|\n| Suction | Always working |\n| Laryngoscope | Check light; keep a back-up with a shorter handle or straight blade |\n| Tubes | Adult male 7.5-8.5, female 7-8; cuffs checked; one size larger and smaller ready |\n| Children | (Age ÷ 4) + 4 up to 12 years, uncuffed in the source |\n| Introducer / bougie | For railroading the tube |\n| Magill forceps, strapping, bag-valve-mask, oxygen | |\n| Rescue device | Laryngeal mask of the right size |\n| Front-of-neck kit | Scalpel and a size 5-6 cuffed tube |"
+  },
+  {
+   "heading": "Prepare the patient",
+   "md": "1. Connect saturation, pressure and ECG monitors.\n2. Without neck injury, place the head in the sniffing position (neck flexed, head extended), with a pillow if needed.\n3. With suspected neck injury, an assistant holds the head and neck in line; use jaw thrust, not head-tilt chin-lift.\n4. Pre-oxygenate: 1–2 minutes if cardiorespiratory function is normal, at least 5 minutes if poor; use a mask with reservoir if breathing, or a bag-valve-mask if not."
+  },
+  {
+   "heading": "Medication (doses from the source; follow your local protocol)",
+   "md": "- A deeply comatose patient (GCS 3) may be intubated without drugs.\n- Induction: etomidate 0.2–0.3 mg/kg IV for cardiovascular stability.\n- Muscle relaxant: suxamethonium 1–1.5 mg/kg IV; avoid in hyperkalaemia, such as renal failure, burns older than 24 hours and severe muscle injury."
+  },
+  {
+   "heading": "Cricoid pressure",
+   "md": "Controversial. It may worsen a cervical spine injury, impair the view, risk oesophageal injury if the patient vomits, and not reliably prevent regurgitation. If used (for example in pregnancy or obesity), apply firm backward and upward pressure just before induction."
+  },
+  {
+   "heading": "Technique outline",
+   "md": "1. Optimal position, pre-oxygenation, equipment checked, plan A, B and C agreed.\n2. Give induction drug then relaxant; wait for relaxation.\n3. Open the mouth, insert the laryngoscope, lift the epiglottis, see the cords.\n4. Pass the tube through the cords under direct vision; inflate the cuff.\n5. Confirm: direct view, end-tidal CO2, bilateral chest movement and air entry, saturation; then a chest X-ray.\n6. Secure the tube, ventilate, sedate and continue monitoring.\n7. If you cannot intubate or oxygenate: use the rescue device and front-of-neck access without delay (DET 017)."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Brief the team: roles, drugs, backup, who calls for help.\n- Between attempts, re-oxygenate; do not persist in failing attempts.\n- Keep the bougie and rescue device within reach."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Poor pre-oxygenation.\n- No back-up laryngoscope or suction.\n- Oesophageal intubation unrecognised.\n- Delay in front-of-neck access.\n- Using suxamethonium where it is dangerous."
+  },
+  {
+   "heading": "Complications",
+   "md": "Hypoxia, aspiration, oesophageal or endobronchial intubation, injury to teeth, larynx or neck, hypotension, awareness."
+  },
+  {
+   "heading": "Clinical teaching supplement — draft 193",
+   "md": "> **Editorial teaching draft.** Read alongside the source chapter and the safety clarifications. Specialist procedures require appropriate training, facilities and supervised competence.\n\n### 1. Indications & Preparation\n* **Indications:** Failure of airway maintenance/protection (GCS ≤ 8, pooling secretions), failure of oxygenation/ventilation, impending airway compromise (inhalation burn, neck expanding haematoma), combativeness impeding critical diagnostics/management.\n* **Pre-intubation Assessment (LEMON):**\n  * **L**ook externally (facial trauma, beard, micrognathia).\n  * **E**valuate 3-3-2 rule (3 finger-breadths mouth opening, 3 hyoid-mental distance, 2 thyroid-to-hyoid distance).\n  * **M**allampati score.\n  * **O**bstruction / Obesity.\n  * **N**eck mobility (cervical collar in trauma requires manual in-line stabilisation).\n\n### 2. Equipment Tray & \"SOAP ME\" Preparation\n| Acronym | Required Equipment |\n| :--- | :--- |\n| **S**uction | Two rigid Yankauer suckers tested, placed under right shoulder |\n| **O**xygen | High-flow nasal prongs (15 L/min flush apnoeic oxygenation) + BVM with PEEP valve |\n| **A**irways | ETT sizes (7.0, 7.5, 8.0) checked; 10 mL syringe; malleable stylet or bougie loaded; Mac 3 & 4 or video laryngoscope blade tested; i-gel/LMA backup |\n| **P**harmacology | Induction agent, neuromuscular blocker, vasopressor drawn and labelled; post-intubation sedation |\n| **M**onitoring | Continuous waveform capnography ($EtCO_2$), SpO₂, continuous ECG, automated NIBP cycling q2min |\n| **E**scape | Scalpel, bougie, size 6.0 ETT for surgical airway (front-of-neck access) ready on sterile field |\n\n### 3. Step-by-Step RSI Sequence: The 7 \"P\"s\n\n```text\nTime (T minus):\nT - 10 min: Preparation (SOAP ME, team brief, assign roles)\nT - 5 min:  Pre-oxygenation (3 min tidal breathing or 8 vital capacity breaths on 100% O2)\nT - 3 min:  Pre-treatment / Optimisation (fluid bolus, push-dose metaraminol/ephedrine)\nT - 0 min:  Paralysis with Induction (ketamine 1.5–2 mg/kg IV + rocuronium 1.2–1.5 mg/kg IV)\nT + 45 sec: Protection & Positioning (\"ear-to-sternal notch\" sniffing position)\nT + 60 sec: Placement with Proof (videolaryngoscopy / direct, bougie, tube passage, EtCO2)\nT + 2 min:  Post-intubation Management (secure tube, initiate lung-protective ventilator)\n```\n\n1. **Pre-oxygenation:** Apply 15 L/min $O_2$ via non-rebreather mask; concurrently apply nasal prongs at 15 L/min (apnoeic diffusion oxygenation continued throughout laryngoscopy).\n2. **Induction & Paralysis (Rapid Push):**\n   * *Induction:* Ketamine 1.5–2.0 mg/kg IV (ideal in shock/trauma) or Propofol 1.5–2.0 mg/kg IV (if haemodynamically robust).\n   * *Paralytic:* Rocuronium 1.2–1.6 mg/kg IV (first line, fast onset 45s, lasts 45–60 min) or Suxamethonium 1.5–2.0 mg/kg IV (onset 45s, contraindicated in hyperkalaemia, malignant hyperthermia, denervation injuries).\n3. **Laryngoscopy & Passage:**\n   * Remove cervical collar front; hold manual in-line stabilisation.\n   * Introduce blade from right mouth corner, sweep tongue left.\n   * Advance into valeculla; lift forward and upward along handle axis (never pry on teeth).\n   * Visualise arytenoids and vocal cords (Cormack-Lehane Grade I/II).\n   * Advance coudé-tip bougie through cords until tracheal clicks or bronchial hold-up are felt.\n   * Rail-road lubricated ETT over bougie rotating 90° counter-clockwise.\n   * Depth: 21 cm at teeth for women, 23 cm for men.\n4. **Verification & Proof:**\n   * **Gold Standard:** Continuous square-wave waveform capnography ($EtCO_2$) for ≥ 6 consecutive breaths.\n   * Secondary checks: bilateral equal chest rise, bilateral breath sounds auscultated in axillae, silence over epigastrium.\n   * Inflate cuff to 20–30 cm $H_2O$ with manometer. Secure with tape/holder.\n\n---"
+  }
+ ],
+ "checklist": [
+  "Indication clear; difficult airway anticipated?",
+  "Team briefed, plans A B and C",
+  "Monitors on, suction ready",
+  "Pre-oxygenation completed",
+  "Neck protected if injury suspected",
+  "Drugs given in correct sequence",
+  "Tube placement confirmed (CO2 plus exam plus film)",
+  "Secured and ventilated"
+ ]
+}

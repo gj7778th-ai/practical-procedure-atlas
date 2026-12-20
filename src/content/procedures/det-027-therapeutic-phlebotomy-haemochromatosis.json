@@ -1,0 +1,62 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Source coverage in your uploads is thin for this topic (PRP: outline only; phlebotomy and donation: almost nothing). Practical steps below are general medical knowledge in original wording and are marked for verification. Not a substitute for supervised training or your blood service's protocols.\n\nIn hereditary haemochromatosis iron accumulates in the liver, heart, pancreas and joints. Removing blood removes iron, because the body uses stored iron to replace the red cells. The aim is to lower stored iron to a safe range, then keep it there.\n\n![Therapeutic phlebotomy](/__l5e/assets-v1/8b971583-d1f6-4145-b791-5750d08fc89d/set7-2.svg)"
+  },
+  {
+   "heading": "Indications",
+   "md": "- Confirmed haemochromatosis (usually a high ferritin and transferrin saturation with genotype or specialist confirmation) and the clinician's plan to treat.\n- Secondary iron overload that is suitable for phlebotomy (for example some porphyria cutanea tarda cases), on specialist advice."
+  },
+  {
+   "heading": "Do not proceed without advice",
+   "md": "- Unexplained anaemia, active heart failure or significant cardiac disease, pregnancy, haemodynamic instability, or iron overload from transfusion or erythropoiesis disorders that need chelation instead.\n- Raised ferritin from inflammation, alcohol or fatty liver without proven iron overload: do not assume haemochromatosis."
+  },
+  {
+   "heading": "Before the first session",
+   "md": "1. Diagnosis and plan documented by a doctor, with baseline haemoglobin, ferritin, transferrin saturation and liver tests.\n2. Consider genetic testing, family screening and liver assessment (including elastography) per specialist advice.\n3. Explain the schedule, the donation-style procedure, and warning signs."
+  },
+  {
+   "heading": "Typical schedule (general knowledge, verify against your haemochromatosis guideline)",
+   "md": "- **Induction:** about 450–500 mL (often one unit) per session, weekly or fortnightly, until ferritin reaches the target.\n- **Target:** commonly ferritin about 50–100 µg/L; confirm locally.\n- **Maintenance:** a unit every few months to keep ferritin in range, adjusted by haemoglobin and ferritin results.\n- Check haemoglobin before each session and hold if it falls below your local threshold; recheck ferritin and transferrin saturation regularly."
+  },
+  {
+   "heading": "Equipment",
+   "md": "Collection set with a large-bore needle and bag (or a collection system supplied by the service), scales or volume markings, antiseptic, gloves, dressing, tourniquet, chair or bed that reclines, fluids and a snack, emergency equipment for faints."
+  },
+  {
+   "heading": "Step by step",
+   "md": "1. Identify the patient; check the plan, the last result and any symptoms.\n2. Measure pulse and blood pressure; confirm haemoglobin is above the hold threshold.\n3. Position the patient comfortably, supine or reclining.\n4. Apply the tourniquet; choose a large antecubital vein; clean with antiseptic as per policy and allow it to dry; do not re-palpate.\n5. Insert the needle, secure it, release the tourniquet and collect the target volume while checking flow, weight and the patient's colour.\n6. Withdraw the needle; apply firm pressure, then a dressing; seal and label the bag as the service requires (therapeutic blood may be discarded or donated depending on eligibility).\n7. Rest 10–15 minutes, give fluid and a snack, and check for dizziness before they stand.\n8. Record volume, time, observations and next appointment."
+  },
+  {
+   "heading": "Aftercare advice",
+   "md": "- Drink extra fluids; avoid strenuous exercise and hot baths for the rest of the day.\n- Do not take iron or vitamin C supplements; limit alcohol; avoid raw shellfish (infection risk in iron overload).\n- Lie down if faint; seek help if chest pain, breathlessness or persistent dizziness."
+  },
+  {
+   "heading": "Blood donation link",
+   "md": "In Australia, people with haemochromatosis may be able to give blood through the national blood service's therapeutic donor program if they meet eligibility rules. Ask the service; do not assume."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Keep a record chart of ferritin, haemoglobin and sessions.\n- Treat the patient in a place with someone able to manage a faint.\n- Screen first-degree relatives."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Treating raised ferritin without a diagnosis.\n- Over-frequent venesection causing anaemia.\n- Ignoring liver and cardiac assessment.\n- Letting the patient leave straight after the procedure."
+  },
+  {
+   "heading": "Complications",
+   "md": "Vasovagal syncope, haematoma, arterial puncture, nerve injury, iron deficiency or anaemia if over-treated, fatigue."
+  }
+ ],
+ "checklist": [
+  "Diagnosis and plan confirmed",
+  "Haemoglobin above hold threshold",
+  "Vitals checked",
+  "Large-bore access with aseptic technique",
+  "Target volume collected and recorded",
+  "Rest, fluids, observation",
+  "Ferritin and Hb monitoring planned",
+  "Advice on supplements, alcohol and shellfish"
+ ]
+}

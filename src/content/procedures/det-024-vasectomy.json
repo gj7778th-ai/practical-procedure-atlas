@@ -1,0 +1,49 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Detailed teaching draft in original wording from your source manual chapters. Not a substitute for supervised training. Verify drugs, doses and protocols against current Australian guidance.\n\nVasectomy is permanent contraception. It is usually done under local anaesthetic by a trained operator after careful counselling.\n\n![Vasectomy](/__l5e/assets-v1/3f820197-446e-4494-bf7b-ef6e2b2cf5bf/set6-5.svg)"
+  },
+  {
+   "heading": "Counselling and consent",
+   "md": "- It is permanent; do not offer reversal as a reason to proceed.\n- It is almost always successful but sterility cannot be guaranteed.\n- Sterility is not immediate: it can take up to eight weeks, and semen analysis confirms it.\n- Discuss the alternative of female sterilisation and other contraception, and document consent."
+  },
+  {
+   "heading": "Anaesthesia",
+   "md": "Local anaesthetic is usual. General anaesthesia may be chosen for an anxious patient or after previous inguinoscrotal surgery."
+  },
+  {
+   "heading": "Technique: midline scrotal raphe incision",
+   "md": "1. Supine, prepare and shave the area.\n2. Raise a wheal of 1% lignocaine and make a 2–3 cm incision in the raphe.\n3. Infiltrate deeper tissues layer by layer, waiting a few minutes between.\n4. Lift the vas with tissue forceps and infiltrate its sheath.\n5. Open the sheath and isolate the vas between two artery forceps at least 1 cm apart.\n6. Excise the segment; the cut ends are typically conical.\n7. Ligate the testicular end and replace it within its sheath.\n8. Turn the proximal end back on itself and ligate it so it lies outside the sheath.\n9. Repeat on the other side.\n10. Close with 2/0 absorbable sutures including the dartos layer."
+  },
+  {
+   "heading": "Technique: alternative, over the lateral neck of the scrotum",
+   "md": "1. Find the vas by pinching it between thumb and finger on the lateral side of the scrotal neck.\n2. Incise the skin directly over it and hold it with tissue forceps before it slips away.\n3. Continue as above: open the sheath, isolate, excise, ligate, turn back, repeat on the other side.\nThe source suggests the alternative is best done under general anaesthesia."
+  },
+  {
+   "heading": "Aftercare",
+   "md": "Scrotal support for about 48 hours, analgesia and warnings about swelling, bruising and infection. Semen analysis at 6–8 weeks to confirm sterility; continue other contraception until confirmed."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Spend time on counselling; it prevents later regret and complaints.\n- Keep a clear record of the consent discussion and the follow-up plan."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Ligating or excising the wrong structure: confirm the vas by its firm cord-like feel and conical cut ends.\n- Skipping follow-up semen analysis.\n- Not giving contraception advice for the interim."
+  },
+  {
+   "heading": "Complications",
+   "md": "Haematoma, infection, sperm granuloma, chronic scrotal pain, early failure and, rarely, late recanalisation."
+  }
+ ],
+ "checklist": [
+  "Counselling and written consent",
+  "Anaesthetic plan",
+  "Vas identified and isolated between clamps",
+  "Segment excised and ends ligated",
+  "Dartos closure",
+  "Scrotal support and written advice",
+  "Semen analysis at 6-8 weeks arranged"
+ ]
+}

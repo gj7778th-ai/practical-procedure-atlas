@@ -1,0 +1,205 @@
+{
+ "sections": [
+  {
+   "heading": "2123. Normal sinus rhythm",
+   "md": "Sinus P wave before each QRS; regular 60–100 bpm in adults."
+  },
+  {
+   "heading": "2124. Sinus bradycardia",
+   "md": "Sinus rate below 60 bpm."
+  },
+  {
+   "heading": "2125. Sinus tachycardia",
+   "md": "Sinus rate above 100 bpm."
+  },
+  {
+   "heading": "2126. Respiratory sinus arrhythmia",
+   "md": "Cyclical RR variation with breathing."
+  },
+  {
+   "heading": "2127. Left axis deviation",
+   "md": "Frontal QRS axis −30 to −90 degrees."
+  },
+  {
+   "heading": "2128. Right axis deviation",
+   "md": "Frontal QRS axis +90 to +180 degrees."
+  },
+  {
+   "heading": "2129. Atrial fibrillation",
+   "md": "Irregularly irregular rhythm without consistent discrete P waves."
+  },
+  {
+   "heading": "2130. Atrial flutter",
+   "md": "Organised atrial activity, often sawtooth waves."
+  },
+  {
+   "heading": "2131. AVNRT",
+   "md": "Regular narrow complex tachycardia; retrograde P waves may be hidden."
+  },
+  {
+   "heading": "2132. Orthodromic AVRT",
+   "md": "Antegrade AV nodal and retrograde accessory pathway conduction."
+  },
+  {
+   "heading": "2133. WPW pattern",
+   "md": "Short PR, delta wave and widened QRS."
+  },
+  {
+   "heading": "2134. Focal atrial tachycardia",
+   "md": "Abnormal P morphology with organised atrial activity."
+  },
+  {
+   "heading": "2135. Multifocal atrial tachycardia",
+   "md": "At least three P morphologies with irregular tachycardia."
+  },
+  {
+   "heading": "2136. Premature atrial contraction",
+   "md": "Early abnormal P wave."
+  },
+  {
+   "heading": "2137. Junctional escape",
+   "md": "Usually 40–60 bpm; absent or retrograde P waves."
+  },
+  {
+   "heading": "2138. Premature ventricular complex",
+   "md": "Early broad QRS, often compensatory pause."
+  },
+  {
+   "heading": "2139. Ventricular bigeminy",
+   "md": "Alternating normal and premature ventricular beats."
+  },
+  {
+   "heading": "2140. Ventricular trigeminy",
+   "md": "Every third beat is a PVC."
+  },
+  {
+   "heading": "2141. Monomorphic VT",
+   "md": "Broad complex tachycardia with uniform morphology."
+  },
+  {
+   "heading": "2142. Torsades de pointes",
+   "md": "Polymorphic VT associated with prolonged QT."
+  },
+  {
+   "heading": "2143. Ventricular fibrillation",
+   "md": "Chaotic electrical activity; immediate resuscitation."
+  },
+  {
+   "heading": "2144. Accelerated idioventricular rhythm",
+   "md": "Ventricular rhythm often 50–110 bpm."
+  },
+  {
+   "heading": "2145. First degree AV block",
+   "md": "PR greater than 200 ms; all P waves conducted."
+  },
+  {
+   "heading": "2146. Mobitz I",
+   "md": "Progressive PR prolongation then dropped QRS."
+  },
+  {
+   "heading": "2147. Mobitz II",
+   "md": "Dropped QRS without progressive PR prolongation."
+  },
+  {
+   "heading": "2148. 2:1 AV block",
+   "md": "Alternate P waves not conducted."
+  },
+  {
+   "heading": "2149. Complete heart block",
+   "md": "Independent atrial and ventricular activity."
+  },
+  {
+   "heading": "2150. RBBB",
+   "md": "Broad QRS with terminal R prime in V1 and broad lateral S."
+  },
+  {
+   "heading": "2151. LBBB",
+   "md": "Broad QRS with lateral R waves and predominantly negative V1."
+  },
+  {
+   "heading": "2152. Left anterior fascicular block",
+   "md": "Left axis deviation with qR aVL and inferior rS."
+  },
+  {
+   "heading": "2153. Left posterior fascicular block",
+   "md": "Right axis deviation after excluding other causes."
+  },
+  {
+   "heading": "2154. Bifascicular block",
+   "md": "RBBB with fascicular block."
+  },
+  {
+   "heading": "2155. Anterior STEMI",
+   "md": "Anterior precordial ST elevation."
+  },
+  {
+   "heading": "2156. Inferior STEMI",
+   "md": "ST elevation II, III, aVF."
+  },
+  {
+   "heading": "2157. Lateral STEMI",
+   "md": "ST elevation I, aVL, V5 or V6."
+  },
+  {
+   "heading": "2158. Posterior infarction",
+   "md": "ST depression V1–V3; assess posterior leads."
+  },
+  {
+   "heading": "2159. Right ventricular infarction",
+   "md": "Right-sided ST elevation, particularly V4R."
+  },
+  {
+   "heading": "2160. Wellens pattern",
+   "md": "Biphasic or deeply inverted anterior T waves; urgent assessment."
+  },
+  {
+   "heading": "2161. De Winter pattern",
+   "md": "Upsloping ST depression with tall symmetric precordial T waves."
+  },
+  {
+   "heading": "2162. Pericarditis",
+   "md": "Diffuse ST elevation and PR depression may occur."
+  },
+  {
+   "heading": "2163. Brugada type 1",
+   "md": "Coved right precordial ST elevation with negative T wave."
+  },
+  {
+   "heading": "2164. Long QT",
+   "md": "Prolonged corrected QT; arrhythmic risk."
+  },
+  {
+   "heading": "2165. Hyperkalaemia",
+   "md": "Peaked T waves, possible QRS widening; normal ECG does not exclude it."
+  },
+  {
+   "heading": "2166. Hypokalaemia",
+   "md": "Flattened T waves and prominent U waves."
+  },
+  {
+   "heading": "2167. Normal flow-volume loop",
+   "md": "Rapid peak and smooth descending expiratory limb."
+  },
+  {
+   "heading": "2168. Obstructive loop",
+   "md": "Scooped expiratory limb."
+  },
+  {
+   "heading": "2169. Suspected restrictive loop",
+   "md": "Reduced volume; confirm with TLC."
+  },
+  {
+   "heading": "2170. Fixed upper airway obstruction",
+   "md": "Both limbs flattened."
+  },
+  {
+   "heading": "2171. Variable extrathoracic obstruction",
+   "md": "Inspiratory flattening."
+  },
+  {
+   "heading": "2172. Variable intrathoracic obstruction",
+   "md": "Expiratory flattening."
+  }
+ ],
+ "checklist": []
+}

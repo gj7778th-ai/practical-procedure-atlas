@@ -1,0 +1,53 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Source coverage in your uploads is thin for this topic (PRP: outline only; phlebotomy and donation: almost nothing). Practical steps below are general medical knowledge in original wording and are marked for verification. Not a substitute for supervised training or your blood service's protocols.\n\nPRP is an autologous, blood-derived preparation with concentrated platelets and growth factors. Preparations differ widely in platelet concentration, white-cell content, activation and processing, so results from one system do not automatically apply to another. It should not be marketed as a proven cure for degenerative or inflammatory conditions.\n\n![PRP preparation](/__l5e/assets-v1/f78a9784-d9e9-4f2e-9a37-d154c23085f1/set7-1.svg)"
+  },
+  {
+   "heading": "Types of preparation (from your sources)",
+   "md": "| Preparation | Characteristic |\n|---|---|\n| Leukocyte-rich PRP | More white cells |\n| Leukocyte-poor PRP | Fewer white cells |\n| Platelet-rich fibrin (PRF) | Fibrin-based platelet preparation |\n| Injectable PRF | Injectable before fibrin forms |\n| Activated PRP | Platelets activated before use |\n| Non-activated PRP | No deliberate exogenous activation |"
+  },
+  {
+   "heading": "Evidence summary (from your sources)",
+   "md": "| Use | Evidence |\n|---|---|\n| Androgenetic alopecia | Promising but heterogeneous |\n| Acne scars | Possible adjunctive benefit |\n| Facial rejuvenation | Limited and variable |\n| Knee osteoarthritis | Mixed; selected cases |\n| Tendinopathies | Condition-specific and inconsistent: tennis elbow inconsistent, rotator cuff variable, Achilles no convincing benefit, plantar fasciitis possible benefit |\n| Chronic wounds | Selected specialist use |\n| Hair transplantation | Possible adjunct |\n| Vitiligo | Investigational |\n| Erectile dysfunction | Investigational, not an established treatment |"
+  },
+  {
+   "heading": "Requirements for any PRP procedure (from your sources)",
+   "md": "- A validated collection and processing system.\n- Aseptic technique.\n- Correct patient identification.\n- Informed consent that states the evidence honestly.\n- Suitable anatomical guidance and documented follow-up."
+  },
+  {
+   "heading": "Who is unsuitable (general knowledge, verify)",
+   "md": "- Low platelet count or platelet function disorder; anticoagulant or antiplatelet therapy that cannot be paused; active infection at the site or systemic infection.\n- Malignancy at the treatment site; haemodynamic instability; pregnancy (usually avoided).\n- Unrealistic expectations or inability to commit to follow-up."
+  },
+  {
+   "heading": "Step by step (general knowledge, verify against the kit instructions)",
+   "md": "1. Assess, consent, record medicines (ask about NSAIDs, aspirin, anticoagulants) and agree realistic goals.\n2. Label the tubes. Draw blood aseptically into the tubes and anticoagulant specified by the system, in the volume the kit specifies.\n3. Centrifuge exactly as the kit instructs (speed, time, single or double spin); balance the machine.\n4. Under aseptic conditions, collect the platelet-rich layer with the dedicated device, avoiding red cells; keep a record of volume and preparation type.\n5. Prepare the site and give local anaesthetic away from the injection plane if the site allows; some clinicians avoid mixing anaesthetic into the PRP.\n6. Inject with the technique for the condition, such as small intradermal or subcutaneous scalp injections in a grid, intra-articular injection under ultrasound or landmark guidance, or peritendinous infiltration under ultrasound.\n7. Dress, give written aftercare, and arrange follow-up and repeat sessions as the protocol states."
+  },
+  {
+   "heading": "Aftercare and expectations",
+   "md": "Expect soreness and swelling for a day or more. Advise on avoiding new anti-inflammatory medicines if your protocol says so, on activity restrictions for joints and tendons, and on hair or skin care. Document outcome measures so benefit is judged honestly."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Use the same system and technique so results can be compared.\n- Put numbers on baseline symptoms or photographs.\n- Be honest that evidence differs by use."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Oversell or treat as a universal cure.\n- Using an unvalidated kit or open system with poor sterility.\n- Giving PRP into infected or unsuitable tissue.\n- Injecting without imaging when needed for safety."
+  },
+  {
+   "heading": "Complications",
+   "md": "Pain, bruising, infection, bleeding and injury to adjacent structures (from your sources); also a flare of symptoms and, rarely, allergic or vasovagal reactions."
+  }
+ ],
+ "checklist": [
+  "Evidence discussed honestly; consent signed",
+  "Contraindications and medicines checked",
+  "Validated system, identity checks",
+  "Aseptic draw and processing per kit",
+  "Preparation type and volume recorded",
+  "Guided injection with appropriate technique",
+  "Aftercare and follow-up arranged"
+ ]
+}

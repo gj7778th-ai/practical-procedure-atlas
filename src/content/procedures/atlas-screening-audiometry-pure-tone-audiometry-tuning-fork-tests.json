@@ -1,0 +1,9 @@
+{
+ "sections": [
+  {
+   "heading": "Clinical teaching supplement — draft 45",
+   "md": "> **Editorial teaching draft.** Read alongside the source chapter and the safety clarifications. Specialist procedures require appropriate training, facilities and supervised competence.\n\n```text\nRinne & Weber Tuning Fork Algorithm (512 Hz Fork)\n=================================================\nWeber Test (Fork on vertex):\n  - Normal: Heard equally in both ears.\n  - Lateralises to AFFECTED ear: Conductive hearing loss (wax, fluid, otosclerosis).\n  - Lateralises to UNAFFECTED (normal) ear: Sensorineural hearing loss.\n\nRinne Test (Mastoid vs. Ear Canal):\n  - Normal (Positive): Air Conduction (AC) > Bone Conduction (BC)\n  - Conductive Loss (Negative): Bone Conduction (BC) > Air Conduction (AC)\n```\n\n### A. Pure-Tone Audiometry (PTA) Protocol\n1. Conduct testing in a quiet, sound-attenuated room.\n2. Fit circumaural headphones (Red on Right ear, Blue on Left ear).\n3. Instruct patient to raise their hand or push the response button whenever they hear a tone, no matter how faint.\n4. Test air conduction frequencies: **$1000\\text{ Hz}$ first** (most reliable), then $2000$, $4000$, $8000\\text{ Hz}$, followed by low tones ($500$, $250\\text{ Hz}$).\n5. **Threshold Determination (Modified Hughson-Westlake Method):**\n   * Start at an audible intensity ($40\\text{--}50\\text{ dB}$).\n   * Decrease in $10\\text{ dB}$ steps until the tone is inaudible.\n   * Increase in $5\\text{ dB}$ steps until the tone is heard again.\n   * The hearing threshold is defined as the lowest intensity at which the patient responds to $\\ge 50\\%$ of ascents.\n6. Plot thresholds on an audiogram (Circles for Right, Crosses for Left). Normal hearing is $\\le 20\\text{ dB HL}$ across all frequencies.\n\n---"
+  }
+ ],
+ "checklist": []
+}

@@ -1,0 +1,9 @@
+{
+ "sections": [
+  {
+   "heading": "Communication and clinical safety",
+   "md": "\n\nBefore the voice call, the clinic's automated system typically dispatches a secure text or email setting the operational boundaries of the appointment — where the patient should be, what to have ready, and when to expect the call.\n\nPurpose\n\nExample Message\n\nBooking confirmation (SMS/email)\n\nAppointment Confirmation: You have a Telehealth Consultation booked with Dr [Name] today. Please ensure you are situated in a quiet, completely private room with strong mobile reception. Have your photo identification ready on hand. The doctor will attempt to call you within a 15-minute window of your scheduled time.\n\n"
+  }
+ ],
+ "checklist": []
+}

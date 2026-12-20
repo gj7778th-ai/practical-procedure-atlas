@@ -1,0 +1,45 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Detailed teaching draft in original wording from your source manual chapters. Not a substitute for supervised training. Verify drugs, doses and protocols against current Australian guidance.\n\nGood wound care starts with clean wounds. Effective cleansing and removal of dead tissue lower infection and improve healing, and are worth the time.\n\n![Wound care](/__l5e/assets-v1/6b950b1f-f0a9-4182-9434-9d2cf88dec5a/set6-6.svg)"
+  },
+  {
+   "heading": "Preparation",
+   "md": "- Hand hygiene; gloves and eye protection.\n- **Hair:** clip, never shave (shaving causes micro-wounds and raises infection); never clip or shave eyebrows.\n- **Anaesthesia first,** because cleansing hurts.\n- Topical anaesthetics suit scalp and face; avoid them on fingers, toes, ears and nose. EMLA is contraindicated on open wounds; LAC near mucous membranes is toxic.\n- Buffered lignocaine stings less: for example 1 mL of sodium bicarbonate with 9 mL of 1% lignocaine (use within the shelf life stated in the source); a smaller needle and slow injection also help."
+  },
+  {
+   "heading": "Cleansing and irrigation",
+   "md": "1. Wash the skin around the wound.\n2. Irrigate with generous volumes of saline under moderate pressure to flush bacteria and debris.\n3. **Do not soak wounds:** it is ineffective.\n4. Keep strong antiseptics out of open tissue; use dilute povidone-iodine or chlorhexidine on surrounding skin.\n5. Remove all non-adherent foreign bodies and loose material."
+  },
+  {
+   "heading": "Types of debridement",
+   "md": "| Method | Notes |\n|---|---|\n| Autolytic | Occlusive dressings let the body soften slough; painless, slower, watch for infection |\n| Enzymatic | Collagenase dressings; fast, minimal damage to healthy tissue, expensive |\n| Mechanical | Water under pressure; soaking is not recommended |\n| Biological | Maggots feed on dead tissue only |\n| Surgical | Fastest and most controlled; under anaesthesia at bedside or in theatre |"
+  },
+  {
+   "heading": "Surgical debridement step by step",
+   "md": "1. Informed consent; consider prophylactic antibiotics; sterile environment and equipment ready.\n2. Provide local, regional or general anaesthesia as appropriate.\n3. Scrub the skin, irrigate the wound with saline, clean normal skin with antiseptic without letting it enter the wound.\n4. Handle tissue gently; control bleeding by pressure, ligation or cautery.\n5. Debride superficial structures first, then deeper tissue, alternating debridement with irrigation.\n6. Dead muscle is dark, fragile and does not contract when pinched; remove it.\n7. Remove stones, grass, glass and clothing; cut away adherent dead tissue with scalpel or scissors.\n8. Decide on delayed primary closure or healing by secondary intention for contaminated wounds."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Debride until bleeding tissue is reached, but save viable tissue.\n- Photograph and describe the wound before and after.\n- Plan dressings and review at the time of surgery."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Closing a dirty wound.\n- Over-aggressive debridement of viable tissue.\n- Neglecting tetanus status.\n- Missing a retained foreign body."
+  },
+  {
+   "heading": "Aftercare",
+   "md": "Tetanus prophylaxis, analgesia, dressings, review for infection, and delayed closure if appropriate."
+  }
+ ],
+ "checklist": [
+  "Tetanus status checked",
+  "Anaesthesia given",
+  "Hair clipped, not shaved",
+  "Generous irrigation, no soaking",
+  "All foreign bodies removed",
+  "Dead tissue removed superficial to deep",
+  "Dressing and review planned"
+ ]
+}

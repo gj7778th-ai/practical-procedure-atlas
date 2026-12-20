@@ -1,0 +1,41 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Written from your source transfusion chapter and general medical knowledge (marked). Verify thresholds, doses and procedures against the Australian National Blood Authority patient blood management guidelines, your blood service and your hospital policy. Teaching draft.\n\nA transfusion reaction is any potentially adverse sign or symptom that appears after the start of a transfusion. Act first, classify second: stop the transfusion every time.\n\n![Reaction response](/__l5e/assets-v1/1d3ac5ec-ccfb-4792-baaa-8ccf8cf950ab/set8-4.svg)"
+  },
+  {
+   "heading": "Look for (source)",
+   "md": "Rigors, chills, fever, pain, respiratory distress, hypotension, haemoglobinuria, oliguria or anuria, jaundice, rash, itch, anaphylaxis."
+  },
+  {
+   "heading": "Immediate response (source)",
+   "md": "1. **Stop the transfusion immediately.**\n2. Disconnect the administration set.\n3. Keep the vein open with normal saline through a **new** drip set.\n4. Contact the transfusion service for advice."
+  },
+  {
+   "heading": "Then (general knowledge, verify)",
+   "md": "5. Assess airway, breathing and circulation; give oxygen and fluids as needed; call senior help.\n6. Recheck patient identity against the unit; a mismatch means a possible acute haemolytic reaction.\n7. Keep the bag, giving set and any remaining product; send them with new patient samples, and blood cultures if bacterial contamination is possible.\n8. Treat the cause, monitor closely, and report the reaction according to your hospital system."
+  },
+  {
+   "heading": "Types and clues",
+   "md": "| Reaction | Clues | Notes |\n|---|---|---|\n| Acute haemolytic (ABO incompatibility) | Fever, chest or loin pain, anxiety, hypotension, haemoglobinuria, bleeding | Emergency; usually an identification error |\n| Febrile non-haemolytic | Fever and chills, otherwise well | Stop, exclude other causes, treat symptoms |\n| Allergic | Itch, urticaria | Often settles; may restart per policy after review |\n| Anaphylaxis | Bronchospasm, stridor, hypotension, swelling | Treat as anaphylaxis: adrenaline and resuscitation |\n| TRALI | Acute hypoxia within hours, bilateral lung infiltrates | Not heart failure; support oxygenation |\n| TACO (overload) | Breathlessness, hypertension, raised JVP, rising fluid balance | Slow or stop, sit up, diuretic |\n| Bacterial contamination | Rigors, high fever, shock | Culture bag and patient; antibiotics |\n| Delayed haemolytic | Fever, anaemia, jaundice days later | Look for new antibodies |"
+  },
+  {
+   "heading": "Tips",
+   "md": "- Never restart a transfusion with a possible haemolytic or severe reaction.\n- Record exactly what you saw and when.\n- Keep patients with cardiac or renal disease under longer observation."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Treating the fever and carrying on.\n- Throwing away the bag and set.\n- Using the same drip set after a reaction.\n- Missing TACO in an elderly or cardiac patient."
+  }
+ ],
+ "checklist": [
+  "Transfusion stopped",
+  "Set disconnected, saline through a new set",
+  "ABC assessment",
+  "Identity rechecked",
+  "Unit and samples retained and sent",
+  "Senior and transfusion service contacted",
+  "Reaction documented and reported"
+ ]
+}

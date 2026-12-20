@@ -1,0 +1,46 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Source coverage in your uploads is thin for this topic (PRP: outline only; phlebotomy and donation: almost nothing). Practical steps below are general medical knowledge in original wording and are marked for verification. Not a substitute for supervised training or your blood service's protocols.\n\nBlood for transfusion must be collected by an accredited blood service under strict donor selection, testing and traceability. This sheet explains what happens, how to counsel donors, and how to prevent and manage reactions. It does not authorise clinics to collect blood for transfusion.\n\n![Blood donation](/__l5e/assets-v1/5d21fa49-ed51-4dcf-ab60-3c45d4f377ef/set7-3.svg)"
+  },
+  {
+   "heading": "Donor screening",
+   "md": "- Questionnaire on health, medicines, travel, risk factors and recent procedures.\n- Identity check and consent.\n- Haemoglobin test and basic observations; minimum weight and haemoglobin set by the blood service (use their current rules, not a clinic rule).\n- Explain eligibility rules honestly; people with haemochromatosis, recent travel or certain medicines may or may not be eligible."
+  },
+  {
+   "heading": "Procedure outline (general knowledge)",
+   "md": "1. Seat or recline the donor comfortably; check identity against the bag and sample labels.\n2. Choose a good antecubital vein; apply a tourniquet briefly.\n3. Clean the skin as the service requires and let it dry; do not touch the site again.\n4. Insert a large-bore needle connected to a closed collection bag; secure it and release the tourniquet.\n5. Mix the bag gently during collection, observe flow and the donor's colour, and talk to the donor.\n6. Stop when the target volume is reached; remove the needle and apply pressure and a dressing.\n7. Rest the donor 10–15 minutes with fluid and a snack, and check before they leave."
+  },
+  {
+   "heading": "Faint prevention and management (supported by your skin-surgery text)",
+   "md": "- Some donors faint after leaving the chair: one study of donors who fainted found about one in six did so 5 to 30 minutes after donation, and another found several faints occurred after the donor left the site and returned to work.\n- Advise fluids, a snack, avoidance of hot environments, strenuous exercise and driving machinery immediately after, and sitting down if they feel unwell.\n- If faint: lay flat, raise the legs, loosen clothing, give fluids when alert, tense and release leg and arm muscles to raise pressure, and observe until fully recovered; call emergency help if there is chest pain, seizure or no recovery."
+  },
+  {
+   "heading": "Other adverse effects",
+   "md": "Bruising or haematoma, arterial puncture, nerve irritation, delayed bleeding, light-headedness, fatigue, iron depletion in frequent donors."
+  },
+  {
+   "heading": "Aftercare advice",
+   "md": "Keep the dressing on for several hours, avoid heavy lifting with that arm for the day, eat well and drink extra fluids, and report fever or illness soon after donating so the service can act."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Talk to donors: conversation helps spot early symptoms and relaxes them.\n- Check drivers and heavy-machinery workers are safe to leave.\n- Provide donors with contact numbers."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Skipping the observation period.\n- Using a clinic collection set for transfusion blood.\n- Re-palpating the site after cleaning.\n- Failing to document identification and reactions."
+  }
+ ],
+ "checklist": [
+  "Eligibility screening done by the service",
+  "Identity and consent confirmed",
+  "Haemoglobin and observations acceptable",
+  "Aseptic venepuncture",
+  "Collection monitored, target volume reached",
+  "Rest, fluids, snack for 10-15 minutes",
+  "Faint advice and aftercare given",
+  "Reactions recorded"
+ ]
+}

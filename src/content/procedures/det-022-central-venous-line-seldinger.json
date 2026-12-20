@@ -1,0 +1,54 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Detailed teaching draft in original wording from your source manual chapters. Not a substitute for supervised training. Verify drugs, doses and protocols against current Australian guidance.\n\nA central line gives secure access for irritant drugs, monitoring and resuscitation. It reaches the superior vena cava via the internal jugular or subclavian vein. Use the Seldinger technique and monitoring throughout. Training and, if available, ultrasound guidance are expected.\n\n![Central line](/__l5e/assets-v1/f9fb2018-7487-4351-8117-11446929e893/set6-3.svg)"
+  },
+  {
+   "heading": "Indications",
+   "md": "Noxious medicines, monitoring devices, rapid large-volume access, and when peripheral access fails."
+  },
+  {
+   "heading": "Preparation",
+   "md": "- Monitoring: continuous ECG and saturation.\n- Position: 15° head-down for neck access, head turned away from the side of insertion (if no neck injury); rolled towel between the scapulae for subclavian access.\n- Full barrier precautions: cap, mask, gown, sterile gloves, large drape. In an emergency without full asepsis, replace the line as soon as possible.\n- Local anaesthetic: 1% lignocaine, maximum 4.5 mg/kg per the source; avoid over-infiltration that distorts landmarks."
+  },
+  {
+   "heading": "General technique",
+   "md": "1. Prepare skin, drape widely.\n2. Introduce an 18 G needle on a 10 mL syringe, with gentle negative pressure.\n3. Free flow of dark, non-pulsatile blood: you are in a vein.\n4. Remove the syringe and occlude the hub to prevent air entering.\n5. Feed the guide wire through the needle while watching the monitor for arrhythmia. **Never force it.**\n6. Remove the needle, holding the wire at all times.\n7. Nick the skin beside the wire; feed the dilator over the wire into the subcutaneous tissue; remove the dilator.\n8. Thread the catheter over the wire; the tip should lie at the SVC and right atrium junction; remove the wire.\n9. Aspirate and flush each lumen; listen for equal breath sounds.\n10. Suture, dress, and obtain a chest X-ray for position and pneumothorax or haemothorax. If too deep, pull back slightly."
+  },
+  {
+   "heading": "Internal jugular routes",
+   "md": "**Anterior:** insertion point lies in front of the sternal head of sternocleidomastoid; palpate the carotid about 5 cm above the sternum, vein lateral to it; needle lateral to your fingers at 30° to the skin, towards the same-side nipple.\n**Central:** at the apex of the triangle between the two heads of sternocleidomastoid and the clavicle; 30° towards the same-side nipple.\n**Posterior:** at the posterior edge of sternocleidomastoid at the junction of the middle and lower thirds; pass under the muscle towards the sternal notch."
+  },
+  {
+   "heading": "Current practice note (general knowledge, verify)",
+   "md": "Real-time ultrasound guidance and checklists are now widely expected for central lines, with a documented insertion checklist. Check your service's policy."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Control the wire like a baton: never let go.\n- Stay still and organised; air embolism and arterial puncture are avoidable.\n- Document depth, site, attempts and confirmation."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Losing the guide wire in the vein.\n- Letting air in through an open hub.\n- Using the line before an X-ray (except in an emergency).\n- Insertion on the same side as a possible lung injury."
+  },
+  {
+   "heading": "Complications",
+   "md": "Pneumothorax, haemothorax, arterial puncture, air embolism, arrhythmia, infection, thrombosis, catheter malposition or migration."
+  },
+  {
+   "heading": "Clinical teaching supplement — draft 193",
+   "md": "> **Editorial teaching draft.** Read alongside the source chapter and the safety clarifications. Specialist procedures require appropriate training, facilities and supervised competence.\n\n### 1. Indications & Site Selection\n* **Indications:** Vasopressor/inotrope infusions, hypertonic solutions, lack of peripheral access in critical illness, central venous pressure monitoring, transvenous pacing.\n* **Sites:**\n  * **Right Internal Jugular (RIJ):** First choice (straight trajectory to superior vena cava, lower pneumothorax risk, readily accessible with ultrasound).\n  * **Subclavian Vein:** Lower infection rate, high patient comfort; higher pneumothorax risk.\n  * **Femoral Vein:** Fast in cardiac arrest resuscitation; higher thrombosis and infection rate.\n\n### 2. Anatomy & Ultrasound Landmarks (Right Internal Jugular)\n\n```text\nNeck Cross-Section (Ultrasound Probe Transverse):\n                 Anterior Skin\n       ┌───────────────────────────────┐\n       │     Sternocleidomastoid       │\n       │  (between sternal & clav heads│\n       └──────────────┬────────────────┘\n                      ▼\n             ┌─────────────────┐\n  Lateral    │   Internal      │   Medial\n  ───────────┤   Jugular Vein  ├───────────\n             │  (compressible) │  ┌───────────────┐\n             └─────────────────┘  │ Carotid Art.  │\n                                  │ (pulsatile,   │\n                                  │  non-compress)│\n                                  └───────────────┘\n```\n\n### 3. Step-by-Step Procedure (Dynamic Ultrasound Guidance)\n1. **Preparation:** Patient in 15° Trendelenburg (engorges IJ vein, prevents air embolism). Head rotated slightly left (< 45°). Full sterile drape, gown, mask, cap, chlorhexidine 2% in 70% alcohol skin prep.\n2. **Ultrasound Scan:** Place high-frequency linear vascular probe in sterile sheath. Identify RIJ (thin-walled, compressible, oval) lateral to common carotid artery (thick-walled, round, pulsatile, non-compressible).\n3. **Local Anaesthesia:** Infiltrate 3–5 mL 1% lignocaine into subcutaneous tissue and down to anterior vein wall under direct ultrasound visualisation.\n4. **Venipuncture:**\n   * Mount 18G introducer needle on 5 mL syringe with 1 mL sterile saline.\n   * Advance needle under real-time out-of-plane or in-plane ultrasound tracking until the tip indents and punctures the anterior wall (\"flash\" of dark venous blood).\n   * Aspirate easily with free non-pulsatile flow.\n5. **Guidewire Insertion (Seldinger Step 1):**\n   * Stabilise needle hub completely. Remove syringe; cover hub with thumb.\n   * Thread J-tip guidewire through needle. It must advance smoothly with **zero resistance** to 15–20 cm depth.\n   * *Safety Check:* Observe ECG monitor for ectopy (withdraw wire 2 cm if arrhythmias occur). Confirm wire within vein lumen on ultrasound.\n6. **Dilation & Catheter Placement (Seldinger Step 2):**\n   * Remove needle over wire, holding wire securely at skin.\n   * Make a 2–3 mm nick in skin with #11 scalpel blade, cutting edge directed away from wire.\n   * Pass vascular dilator over wire; advance through skin and fascia with a firm twisting motion just entering the vein. **Never advance dilator beyond wire tip.** Withdraw dilator.\n   * Thread multi-lumen catheter over wire. Ensure distal guidewire emerges from the brown hub before catheter tip enters skin.\n   * Advance catheter to preset depth: **12–15 cm for Right IJ**, 15–18 cm for Left IJ, 18–20 cm for Femoral.\n7. **Completion & Anchoring:**\n   * Remove guidewire completely; count wire exit.\n   * Aspirate blood and flush all lumens with heparinised or sterile saline.\n   * Suture catheter wings with 2-0 silk. Apply chlorhexidine patch and transparent occlusive dressing. Confirm tip location on chest X-ray at the cavoatrial junction.\n\n---"
+  }
+ ],
+ "checklist": [
+  "Indication and side chosen",
+  "Monitoring and barrier precautions",
+  "Position and landmarks",
+  "Blood return confirmed venous",
+  "Wire passed without force",
+  "Dilator, catheter, tip position",
+  "Aspirated, flushed, secured",
+  "Chest X-ray reviewed"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "sections": [
+  {
+   "heading": "Communication and clinical safety",
+   "md": "\n\nIdentifier\n\nDoctor's Question\n\nFull name\n\nCould you please state your full legal name and spell your surname out loud for me?\n\nDate of birth\n\nAnd what is your exact date of birth, including the day, month, and year?\n\nAddress / record number\n\nLastly, could you confirm the first line of your current home address, or your patient record number?\n\n"
+  }
+ ],
+ "checklist": []
+}

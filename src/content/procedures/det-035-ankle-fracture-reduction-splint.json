@@ -1,0 +1,54 @@
+{
+ "sections": [
+  {
+   "heading": "Overview",
+   "md": "> Detailed teaching draft in original wording based on an orthopaedic emergency procedures text, with general-knowledge notes marked. Not a substitute for supervised training. Verify doses and protocols locally.\n\nThe aim of closed reduction is to restore the ankle mortise with the talar dome centred under the tibial plafond. Early correction prevents cartilage damage, skin pressure injury and prolonged swelling.\n\n![Ankle reduction](/__l5e/assets-v1/032ed0fe-899c-474d-97c5-dcb95f6cf6d7/set9-4.svg)"
+  },
+  {
+   "heading": "Indications",
+   "md": "Displaced, unstable ankle fractures or fracture-dislocations; any ankle with skin tenting or neurovascular compromise needs urgent realignment."
+  },
+  {
+   "heading": "Before reduction",
+   "md": "- Examine skin (blisters, open wounds), pulses, sensation and the compartments.\n- X-ray to define the pattern (for example supination–external rotation).\n- Give analgesia; consider sedation.\n- Treat open wounds first; open fractures need theatre care."
+  },
+  {
+   "heading": "Reduction",
+   "md": "1. Patient supine, injured leg supported by an assistant or the ankle off the end of the bed.\n2. Apply a force opposite to the one that caused the injury: for example a pronation-internal rotation force to a supination-external rotation fracture.\n3. For a displaced supination-external rotation stage IV fracture: one hand on the medial lower leg as counter-force, the other pushing the lateral ankle medially until the talus is felt to move into position.\n4. Apply cotton padding, then repeat a gentler reduction manoeuvre because the padding helps hold the talus reduced.\n5. For very unstable fractures use Quigley's traction: stockinette pulled up to the thigh and held; the distal end is brought over the opposite shoulder or tied to the IV pole to apply pronation and internal rotation; supplement with manual reduction."
+  },
+  {
+   "heading": "Posterior splint with U component",
+   "md": "1. Materials: 4-inch plaster rolls (size to patient), cotton padding, lukewarm water, elastic bandage, protective pads.\n2. Hold the ankle in the position the reduction needs (generally neutral dorsiflexion unless the pattern requires otherwise: confirm).\n3. Pad generously, especially the heel, malleoli and fibular head area; smooth every crease.\n4. Lay plaster down the back of the leg and under the heel, up both sides as a stirrup (U), mould around the malleoli.\n5. Wrap with an elastic bandage; keep the leg elevated."
+  },
+  {
+   "heading": "After reduction",
+   "md": "Post-reduction X-ray; neurovascular check; non-weight-bearing; orthopaedic follow-up within days; warning signs for compartment syndrome."
+  },
+  {
+   "heading": "Tips",
+   "md": "- Treat blisters and swelling early: surgery may need to be delayed.\n- Use padding with the second manoeuvre: it keeps the position."
+  },
+  {
+   "heading": "Pitfalls",
+   "md": "- Reducing without pain control.\n- Splinting over open wounds.\n- Pressure sores from poor padding.\n- Missing associated injuries (proximal fibula, foot)."
+  },
+  {
+   "heading": "Complications",
+   "md": "Loss of reduction, skin necrosis, compartment syndrome, neurovascular injury, malunion, post-traumatic arthritis."
+  },
+  {
+   "heading": "Clinical teaching supplement — draft 195",
+   "md": "> **Editorial teaching draft.** Read alongside the source chapter and the safety clarifications. Specialist procedures require appropriate training, facilities and supervised competence.\n\n### 1. Urgency & Mechanism\n* A dislocated ankle with skin tenting is an **orthopaedic emergency**. Prolonged displacement leads to skin necrosis, conversion to an open fracture, and irreversible neurovascular compromise.\n* **Pre-reduction Exam:** Check dorsalis pedis and posterior tibial pulses, capillary refill, and sensation in the sole (tibial n.) and first web space (deep peroneal n.).\n\n```text\nAnkle Reduction Vectors:\n              Counter-Traction at Knee (Assistant: knee flexed 45–90°)\n                         ▲\n                         │\n                        ┌┴┐ (Tibia/Fibula)\n                        │ │\n                        └┬┘\n                         │\n                         ▼ (Axial traction on heel)\n                ┌────────┴────────┐\n                │     Calamus     │ ◄── Operator draws calcaneus forward\n                │    (Talus)      │     (anterior translation) while reversing deformity\n                └─────────────────┘\n```\n\n### 2. Step-by-Step Reduction Technique\n1. **Analgesia:** Intravenous procedural sedation or haematoma block (10–15 mL 1% plain lignocaine directly into the medial and lateral fracture/joint spaces).\n2. **Knee Flexion (Relax Gastrocnemius):** Assistant flexes the patient's knee to 45–90° and holds the proximal calf to provide counter-traction. This completely relaxes the Achilles tendon.\n3. **Axial Traction:** Operator grasps the heel with one hand (cupping the calcaneus) and the midfoot/dorsum with the other hand. Apply firm, steady longitudinal traction along the line of the tibia.\n4. **Reversal of Deformity:**\n   * For typical posterior and lateral dislocation: maintain axial traction, draw the calcaneus forward (anterior translation), and correct lateral displacement and external rotation.\n   * Bring the ankle into a neutral position (90° dorsiflexion).\n5. **Palpation of Talar Dome:** Feel for smooth restoration of the talar dome within the ankle mortise.\n\n### 3. Splint Application (Posterior Slab + U-Slab / Sugar-Tong)\n1. While holding the ankle strictly at 90° (neutral dorsiflexion):\n2. Apply stockinette and Webril padding from below the fibular neck down to the tips of the toes. Pad the Achilles tendon, heel, and medial/lateral malleoli generously.\n3. **Posterior Slab:** 12 layers of 15 cm plaster from the metatarsal heads, around the heel, up to 5 cm below the fibular head (avoiding the common peroneal nerve).\n4. **U-Slab (Stirrup):** 10 layers of 10 cm plaster running under the heel and up both medial and lateral sides of the calf to provide rotational stability.\n5. Wrap with crepe bandages. Mould the plaster by applying pressure over the supramalleolar region with the palms.\n6. Verify pulses and obtain immediate post-reduction X-rays.\n\n---"
+  }
+ ],
+ "checklist": [
+  "Skin and neurovascular status recorded",
+  "X-ray pattern identified",
+  "Analgesia given",
+  "Reduction opposite to the injury force",
+  "Padding then second manoeuvre",
+  "Posterior U splint moulded",
+  "Post-reduction film and nerve check",
+  "Orthopaedic follow-up and elevation advice"
+ ]
+}
