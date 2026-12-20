@@ -219,14 +219,35 @@
     "kind": "sheet",
     "source": "Skin Surgery Master Handbook",
     "difficulty": null,
-    "summary": "Method Indications Contraindications Technique Pearls \n :--- :--- :--- :--- \n Punch Biopsy (3–4 mm) Inflammatory dermatoses, suspected BCC/SCC, annular rash Pigmented lesions suspected of melanoma (unless small) Twirl between thumb",
+    "summary": "Comprehensive practical guide to selecting and performing punch, shave, saucerisation and incisional skin biopsies, with melanoma safety, anatomical planning, specimen handling, haemostasis, complications and result follow-up.",
     "plates": [
       "01",
       "07"
     ],
     "slug": "sheet-006-shave-punch-incisional-biopsies",
-    "keywords": "actinic annular before beneath between biopsy blade breslow complete contraindications curve depth dermablade dermatoses ellipse excision finger impractical incisional including index indications inflammatory invasive keratosis large lesion lesions melanoma method normal palpable pearls perpendicular pigmented punch punching risks sample saucerisation scoop seborrhoeic shave small straightforward stretch superficial suspected technique thickest thumb transecting transition tumours twirl unless where yield",
-    "cards": [],
+    "keywords": "skin biopsy punch shave saucerisation incisional excisional melanoma Breslow thickness histopathology specimen handling pathology request skin lesion RSTL local anaesthesia haemostasis wound closure dermatology skin surgery Australian practice",
+    "cards": [
+      {
+        "q": "What is the key principle when selecting a skin biopsy technique?",
+        "a": "Choose the method that answers the clinical question and provides adequate representative tissue, depth and architecture. A partial biopsy does not establish clear margins.",
+        "h": "Clinical purpose and biopsy planning"
+      },
+      {
+        "q": "What is the preferred diagnostic approach for a lesion suspicious for melanoma?",
+        "a": "An appropriately planned complete full-thickness excisional biopsy with a narrow clinical margin when feasible, following current melanoma guidance. Seek specialist advice if complete excision is impractical.",
+        "h": "Choosing the method — decision framework"
+      },
+      {
+        "q": "Why should a punch specimen be handled gently?",
+        "a": "Crush or traction artefact can distort tissue and impair histological interpretation. Elevate gently and divide the deep attachment under direct vision.",
+        "h": "Punch biopsy — landmarks and technique"
+      },
+      {
+        "q": "What must happen after a skin biopsy is sent to pathology?",
+        "a": "Track the specimen, assign responsibility for reviewing the report, communicate the result and document the follow-up or definitive management plan.",
+        "h": "Specimen orientation, handling and pathology request"
+      }
+    ],
     "hasChecklist": true
   },
   {
