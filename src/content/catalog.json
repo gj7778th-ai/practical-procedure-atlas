@@ -258,73 +258,33 @@
     "kind": "sheet",
     "source": "Skin Surgery Master Handbook",
     "difficulty": null,
-    "summary": "- Apical Angle: Must be 30 degrees or less. An angle > 30° causes severe tissue redundancy (\"dog-ears\" / standing cones) at each pole upon closure.\n- Length-to-Width Ratio: Must be at least 3:1 to 4:1 (Length = 3 to 4 times the width of the",
+    "summary": "Practical guide to planning and performing elliptical skin excision, including lesion risk assessment, margin selection principles, anatomical marking, ellipse geometry, specimen orientation, closure, histology and follow-up. Margin decisions must follow current lesion-specific guidance.",
     "plates": [
       "01",
       "07"
     ],
     "slug": "sheet-007-excisional-biopsy-elliptical-excision",
-    "keywords": "across angle angling apical basal bevelled blade breslow carcinoma cause causes cleanly clear clinical closure cones creates cutaneous defect degrees depression depth dermis diameter differentiated dog-ears edges entire excision extend high-risk incision including infiltrative invasive inversion least length length-to-width lentigo limbs local low-risk maligna margin margins melanoma micrographic morphoeic nodular peripheral perpendicular plane poorly ratio redundancy scalp scalpel sclerosing severe specimen squamous standing strictly subcutaneous superficial surface surgery through times tissue trunk width",
+    "keywords": "excisional biopsy elliptical excision skin surgery ellipse design dog ear standing cone apical angle length width ratio relaxed skin tension lines margins BCC SCC melanoma specimen orientation histopathology wound closure undermining haemostasis",
     "cards": [
       {
-        "q": "Apical Angle",
-        "a": "Must be 30 degrees or less. An angle > 30° causes severe tissue redundancy (\"dog-ears\" / standing cones) at each pole upon closure.",
-        "h": "Geometric Rules of the Surgical Ellipse"
+        "q": "What is the purpose of an excisional biopsy?",
+        "a": "To remove the entire lesion with an appropriate clinical margin and depth for histopathological assessment; whether it is definitive treatment depends on diagnosis and histological clearance.",
+        "h": "Purpose, scope and clinical decision"
       },
       {
-        "q": "Length-to-Width Ratio",
-        "a": "Must be at least 3:1 to 4:1 (Length = 3 to 4 times the width of the defect including margins).",
-        "h": "Geometric Rules of the Surgical Ellipse"
+        "q": "How should margins be selected for skin cancer excision?",
+        "a": "Use lesion-specific current guidance, considering subtype, risk category, size, site and borders. Do not apply a single fixed margin table to all BCC, SCC or melanoma lesions.",
+        "h": "Choosing margins — do not use a universal table"
       },
       {
-        "q": "Incision Plane",
-        "a": "Scalpel blade held strictly perpendicular (90°) to the skin surface. Angling the blade creates bevelled edges that cause scar depression and inversion.",
-        "h": "Geometric Rules of the Surgical Ellipse"
+        "q": "What is a common starting length-to-width ratio for an ellipse?",
+        "a": "Around 3:1 is a common design starting point, not an absolute rule. Site, laxity, closure vector and tension determine the final design.",
+        "h": "Geometry of the ellipse — practical design"
       },
       {
-        "q": "Depth",
-        "a": "Excision must extend cleanly through the dermis into the superficial subcutaneous fat across the entire specimen bed.",
-        "h": "Geometric Rules of the Surgical Ellipse"
-      },
-      {
-        "q": "Nodular Basal Cell Carcinoma (< 20 mm)",
-        "a": "3 to 4 mm clear peripheral margin.",
-        "h": "Standard Oncological Excision Margins"
-      },
-      {
-        "q": "Infiltrative, Morphoeic, Sclerosing BCC",
-        "a": "5 to 10 mm clear margin (or Mohs micrographic surgery).",
-        "h": "Standard Oncological Excision Margins"
-      },
-      {
-        "q": "Cutaneous Squamous Cell Carcinoma (Low-risk, trunk/limbs)",
-        "a": "4 to 6 mm clear margin.",
-        "h": "Standard Oncological Excision Margins"
-      },
-      {
-        "q": "High-Risk SCC (Lips, ears, scalp, diameter > 20 mm, poorly differentiated)",
-        "a": "6 to 10 mm clear margin.",
-        "h": "Standard Oncological Excision Margins"
-      },
-      {
-        "q": "Melanoma in situ (Lentigo Maligna)",
-        "a": "5 to 10 mm clinical margin.",
-        "h": "Standard Oncological Excision Margins"
-      },
-      {
-        "q": "Invasive Melanoma (pT1a, < 0.8 mm)",
-        "a": "10 mm (1 cm) wide local excision.",
-        "h": "Standard Oncological Excision Margins"
-      },
-      {
-        "q": "Invasive Melanoma (pT1b–pT2, 0.8–2.0 mm)",
-        "a": "10 to 20 mm margin.",
-        "h": "Standard Oncological Excision Margins"
-      },
-      {
-        "q": "Invasive Melanoma (> 2.0 mm Breslow depth)",
-        "a": "20 mm (2 cm) margin.",
-        "h": "Standard Oncological Excision Margins"
+        "q": "Why orient an excision specimen?",
+        "a": "A clearly documented orientation helps the pathologist report the location of involved or close margins and can guide any further excision.",
+        "h": "Specimen orientation and pathology request"
       }
     ],
     "hasChecklist": true
