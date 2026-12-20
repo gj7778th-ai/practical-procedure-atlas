@@ -1,36 +1,73 @@
 {
- "sections": [
-  {
-   "heading": "Key points",
-   "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- Choose the biopsy to answer the question: inflammatory rash or tumour type, or full removal.\n- Do not sample a suspicious pigmented lesion by shave or punch: excise it with margins.\n\n![Biopsy methods](/__l5e/assets-v1/b16e5cff-ec25-410b-a5ab-cd6b3091b3b2/fundamentals-06.svg)"
-  },
-  {
-   "heading": "Punch biopsy",
-   "md": "1. Mark the site; choose a representative area, including the edge of a rash or tumour where relevant.\n2. Anaesthetise.\n3. Stretch the skin at right angles to the lines of tension.\n4. Press and rotate the punch down to fat; lift the core with fine forceps, avoiding crushing, and snip its base.\n5. Control bleeding; close with a suture if needed, which is often necessary because small holes hide the bleeding point.\n- Punches range from 2 to 8 mm; 4 mm is a practical minimum for histology."
-  },
-  {
-   "heading": "Shave and incisional",
-   "md": "- Shave: superficial lesions only, with a flexible blade or scalpel held flat.\n- Incisional: a wedge from the most informative part of a larger lesion.\n- Note that a small bread-loaf slice examines only a fraction of a margin, so a biopsy does not clear a tumour."
-  },
-  {
-   "heading": "Specimen handling",
-   "md": "- Fix promptly in the correct medium.\n- Label with identifiers, site and laterality; give clinical details and a differential on the form.\n- Record every specimen in a log and use a returned receipt system so none is lost."
-  },
-  {
-   "heading": "Pitfalls",
-   "md": "- Punching a pigmented lesion.\n- Choosing a crushed or necrotic area.\n- Closing over bleeding without finding the source.\n- Unlabelled or unlogged specimens."
-  },
-  {
-   "heading": "Earlier handbook text — Procedure Selection Matrix",
-   "md": "| Method | Indications | Contraindications | Technique Pearls |\n| :--- | :--- | :--- | :--- |\n| **Punch Biopsy (3–4 mm)** | Inflammatory dermatoses, suspected BCC/SCC, annular rash | Pigmented lesions suspected of melanoma (unless small) | Twirl between thumb & index finger; stretch skin perpendicular to RSTL before punching to yield an ellipse |\n| **Shave / Saucerisation** | Seborrhoeic keratosis, superficial BCC, actinic keratosis | Suspected invasive melanoma (risks transecting Breslow depth) | Flex #15 blade or Dermablade into a curve; scoop beneath base of lesion |\n| **Incisional Biopsy** | Large tumours (>2 cm) where complete excision is impractical | Lesions where complete excision is straightforward | Sample the thickest palpable edge including transition to normal skin |"
-  }
- ],
- "checklist": [
-  "Right biopsy type for the question",
-  "Representative site marked",
-  "Anaesthesia and skin stretch right",
-  "Specimen not crushed",
-  "Haemostasis and closure",
-  "Labelled, logged and sent"
- ]
+  "sections": [
+    {
+      "heading": "Clinical purpose and biopsy planning",
+      "md": "A skin biopsy establishes or refines a diagnosis, assesses a suspected neoplasm, or obtains tissue for microbiology or other testing. Select the technique according to the clinical question, lesion morphology, site and information required by the pathologist. A partial sample is not automatically therapeutic and does not establish clear tumour margins.\n\nDocument site and laterality, dimensions, colour, border, surface, ulceration, induration, fixation, symptoms and evolution. Consider dermoscopy where trained. Review anticoagulants, bleeding risk, allergies, immunosuppression and wound-healing risks. Explain alternatives, scarring, bleeding, infection, sensory change, sampling error and possible further surgery."
+    },
+    {
+      "heading": "Choosing the method — decision framework",
+      "md": "**Punch biopsy:** cylindrical full-thickness sample, useful for inflammatory dermatoses and selected tumours where dermis and subcutis are needed.\n\n**Shave biopsy:** tangential removal of a clinically superficial raised lesion when deep invasion is not suspected.\n\n**Saucerisation / deep shave:** deeper scoop-shaped removal for selected lesions by trained clinicians; it must not transect a lesion when depth assessment is essential.\n\n**Incisional biopsy:** representative partial sample of a large, complex or anatomically difficult lesion when complete excision is not appropriate initially.\n\n**Excisional biopsy:** complete full-thickness removal when indicated and feasible. For a lesion suspicious for melanoma, arrange an appropriately planned complete excisional biopsy with a narrow clinical margin when feasible, following current melanoma guidance. Avoid superficial shave or small punch sampling that may transect the lesion and compromise Breslow thickness assessment. If complete excision is impractical, seek specialist advice."
+    },
+    {
+      "heading": "Assessment, consent and preparation",
+      "md": "Confirm patient identity, lesion and site; review the referral question and prior pathology. Explain the procedure, expected scar, wound care, result pathway and possible further treatment. Obtain and document consent. Check allergies, local anaesthetic history, anticoagulant/antiplatelet medicines, bleeding disorders, infection risk and comorbidities. Do not stop prescribed anticoagulants without an individualised plan.\n\nPrepare lighting, aseptic field, antiseptic, sterile gloves, appropriate punch/blade/scalpel, forceps, scissors, local anaesthetic, haemostasis materials, sutures if needed, dressing and correctly labelled specimen containers. Confirm the required pathology medium before sampling. Special tests may require fresh tissue or a specific transport medium."
+    },
+    {
+      "heading": "Site selection and marking",
+      "md": "For inflammatory dermatoses, select an active representative area and avoid excoriated, infected, heavily treated or necrotic tissue unless those changes are the target. For neoplasia, sample viable representative tissue and include a diagnostically useful transition zone where appropriate. Avoid taking only the necrotic centre of an ulcerated lesion.\n\nMark before anaesthetic distorts anatomy. Consider relaxed skin tension lines, cosmetic units, free margins, joints, neurovascular structures and the direction of any future definitive excision. Confirm laterality verbally and on the request form."
+    },
+    {
+      "heading": "Local anaesthesia and safe field technique",
+      "md": "Infiltrate an appropriate local anaesthetic using a dose suitable for the patient, site and planned procedure. Aspirate where appropriate, inject slowly and allow time for effect. Test sensation before incision. Avoid excessive infiltration directly into a small lesion if it may distort assessment. Use adrenaline-containing preparations only when clinically appropriate and consistent with current guidance.\n\nCleanse the skin and maintain aseptic technique. Position the patient for stable access. Protect adjacent structures and maintain a sharps-safe working method."
+    },
+    {
+      "heading": "Punch biopsy — landmarks and technique",
+      "md": "A punch produces a cylindrical full-thickness specimen. Select a diameter that yields enough tissue; 3–4 mm is commonly used, but size depends on site and diagnostic question.\n\n1. Mark the representative site.\n2. Stretch skin perpendicular to relaxed skin tension lines where appropriate; this tends to create an oval defect.\n3. Hold the punch perpendicular to the skin and rotate with controlled downward pressure through dermis into superficial subcutaneous fat. Avoid uncontrolled plunge.\n4. Withdraw and gently elevate the specimen by its edge with fine forceps, avoiding crush artefact.\n5. Divide the deep attachment with fine scissors or blade under direct vision; do not pull the specimen.\n6. Transfer promptly into the correct labelled container.\n7. Achieve haemostasis. Close with an appropriate suture when needed; selected small defects may heal by secondary intention.\n\nInspect the wound, confirm haemostasis and dress. If tissue is inadequate or the diagnosis remains uncertain, arrange further assessment."
+    },
+    {
+      "heading": "Shave biopsy — superficial lesions",
+      "md": "Shave biopsy is suited to selected raised, superficial lesions when a tangential specimen answers the clinical question. It is not appropriate when deep invasion or accurate tumour thickness assessment is required.\n\n1. Confirm suitability and that melanoma is not a realistic concern requiring another pathway.\n2. Mark the lesion and plan depth and direction.\n3. Anaesthetise beneath the lesion and allow effect.\n4. Stabilise skin and use a controlled tangential movement with a suitable blade.\n5. Include sufficient tissue for histology; avoid collecting only surface keratin or crust.\n6. Transfer without crushing, achieve haemostasis and dress.\n\nA superficial shave can transect a deeper tumour. Reconsider the method for indurated, ulcerated, fixed, rapidly changing or otherwise suspicious lesions."
+    },
+    {
+      "heading": "Saucerisation / deep shave",
+      "md": "Saucerisation removes a deeper, bowl-shaped portion of tissue and may be used for selected lesions by clinicians with appropriate training. The operator must understand the diagnostic question and ensure the specimen includes the relevant lesion and depth.\n\nDo not use saucerisation as a casual substitute for a properly planned excisional biopsy when melanoma is suspected. Partial or transected sampling can impair accurate tumour-depth measurement. Follow current Australian melanoma guidance; if complete removal with an appropriate narrow margin is impractical, seek specialist advice."
+    },
+    {
+      "heading": "Incisional biopsy — representative wedge",
+      "md": "Incisional biopsy removes only part of a lesion. It is useful when a lesion is large, complete excision would cause substantial morbidity, or a diagnostic sample is needed before definitive treatment. It does not clear the lesion.\n\nChoose viable representative tissue, including the transition between abnormal and normal tissue where diagnostically useful. For a heterogeneous lesion, target the most informative region rather than a necrotic centre. Plan a narrow ellipse or wedge that can be incorporated into later definitive excision when malignancy is possible. Align with local tension lines and reconstructive considerations.\n\nMake a controlled full-thickness incision to obtain adequate dermis and, when required, subcutaneous tissue. Handle gently, orient if margins matter, achieve haemostasis and close appropriately. Tell the pathologist that the specimen is incisional and identify the sampled site."
+    },
+    {
+      "heading": "Specimen orientation, handling and pathology request",
+      "md": "Use the correct container and fixative for routine histopathology; do not assume all tissue belongs in formalin. Some investigations require fresh tissue, transport medium or direct laboratory coordination. Confirm before sampling.\n\nTransfer promptly without crushing, stretching or drying. If orientation matters, use an agreed marking method and explain it on the request. Label at the bedside with at least two patient identifiers, anatomical site and laterality. Include lesion duration/evolution, morphology, size, relevant history, differential diagnosis, biopsy method, exact site and orientation details.\n\nMaintain a specimen log and tracking system. Confirm dispatch and ensure the result is reviewed, communicated and acted upon."
+    },
+    {
+      "heading": "Haemostasis, closure and wound care",
+      "md": "Choose haemostasis according to site, vessel size and patient risk: sustained direct pressure, appropriate topical measures, electrosurgery where trained, or ligation/suture. Identify the bleeding source rather than closing over persistent bleeding. Reassess after closure.\n\nClosure depends on defect size, site, tension and technique. Punch wounds may need a simple suture or may heal by secondary intention if small and suitable. Shave wounds are generally managed with haemostasis and dressing. Incisional wounds usually require skin closure appropriate to depth and tension. Avoid excessive tension and distortion.\n\nGive written wound-care instructions and warning signs: persistent bleeding, increasing pain, spreading erythema, warmth, purulent discharge, fever, wound separation or unexpected swelling. Arrange suture removal according to site and local protocol."
+    },
+    {
+      "heading": "Complications and diagnostic pitfalls",
+      "md": "Complications include bleeding, haematoma, infection, pain, delayed healing, dehiscence, poor scar, pigmentary change, nerve injury, sampling error and non-diagnostic tissue.\n\nCommon pitfalls: sampling only crust or necrosis; specimen too superficial or small; crush artefact or drying; shave/punch where full architecture or depth is needed; incorrect orientation or labelling; assuming a partial biopsy has clear margins; and failing to reconcile a benign report with a suspicious clinical picture.\n\nIf clinical suspicion and histology disagree, contact the pathologist, review clinical/dermoscopic findings and arrange repeat or complete sampling or specialist referral as appropriate. A reassuring report does not override persistent high-risk clinical concern."
+    },
+    {
+      "heading": "Documentation, results and follow-up",
+      "md": "Record indication, lesion description and dimensions, site/laterality, method and instrument size, consent, relevant risks, local anaesthetic agent/concentration/volume, aseptic preparation, specimen details, haemostasis, closure, dressing, complications and advice. Include photographs where appropriate and consented.\n\nDocument the pathology request and tracking plan. Assign responsibility for checking and communicating results. Explain the result in context, arrange definitive management or referral when indicated, and document completion. If tissue is inadequate, margins cannot be assessed, or the report does not explain the clinical appearance, pursue clarification or further sampling."
+    },
+    {
+      "heading": "Competency and safety checklist",
+      "md": "- [ ] Clinical question defined and biopsy method appropriate.\n- [ ] Melanoma or invasive malignancy considered; unsuitable shave/punch avoided.\n- [ ] Lesion, site, laterality and dimensions documented and marked.\n- [ ] Consent, allergies, bleeding risk and medicines reviewed.\n- [ ] Correct instruments, anaesthetic and specimen containers prepared.\n- [ ] Site prepared aseptically and local anaesthesia tested.\n- [ ] Representative tissue obtained at adequate depth without crush artefact.\n- [ ] Specimen transferred promptly, correctly labelled and oriented if required.\n- [ ] Haemostasis achieved and closure/dressing appropriate.\n- [ ] Wound-care and red-flag advice provided.\n- [ ] Pathology tracking, result communication and follow-up responsibility documented."
+    }
+  ],
+  "checklist": [
+    "Clinical question and biopsy method confirmed",
+    "Suspicious pigmented lesion assessed; melanoma pathway considered",
+    "Site, laterality, dimensions and representative target marked",
+    "Consent and relevant risks reviewed",
+    "Correct instruments, anaesthetic and specimen medium prepared",
+    "Aseptic technique and effective local anaesthesia confirmed",
+    "Specimen adequate, representative and handled without crush artefact",
+    "Specimen labelled, oriented if required and pathology request completed",
+    "Haemostasis, closure and dressing completed",
+    "Aftercare and warning signs explained",
+    "Result tracking and patient follow-up assigned"
+  ]
 }
