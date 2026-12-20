@@ -31,6 +31,30 @@
   {
    "heading": "Earlier handbook text — Facial Aesthetic Units",
    "md": "- Forehead, Temples, Eyelids, Nose (dorsum, sidewalls, tip, alae), Cheeks, Lips (cutaneous & vermilion), Chin, and Neck.\n- *Reconstructive Rule:* Always align surgical scars within or parallel to aesthetic unit boundaries (e.g. melolabial fold, preauricular crease, vermilion border, mental crease)."
+  },
+  {
+   "heading": "Understand the terminology",
+   "md": "| Term | Meaning | Practical relevance |\n|---|---|---|\n| **Langer lines** | Historical lines mapped from skin cleavage behaviour in cadaveric tissue. | Useful background, but not a stand-alone guide to incision placement in a living patient. |\n| **Relaxed skin tension lines (RSTLs)** | Lines along which relaxed skin tends to crease or show least resistance to deformation; appearance varies by site and patient. | Incisions parallel to local RSTLs generally experience less perpendicular tension. |\n| **Wrinkle / expression lines** | Dynamic creases produced by repeated muscle activity and facial expression. | Observe at rest and during movement; they may guide placement but are not identical to every RSTL. |\n| **Aesthetic-unit boundaries** | Natural transitions between facial subunits, such as the alar-facial groove or melolabial fold. | A scar may be less conspicuous when placed within a unit or along a natural boundary, provided function and closure tension remain acceptable. |\n\n**Core principle:** no diagram replaces examination of the individual patient. Skin laxity, age, sun damage, prior scars, anatomy, movement and the direction of the planned closure all matter."
+  },
+  {
+   "heading": "Pre-operative marking and incision planning",
+   "md": "1. Confirm the diagnosis, indication, site, consent, relevant photographs and any need for histology before designing the incision.\n2. Examine the site in a natural posture, first at rest and then during relevant movement. For facial lesions, ask the patient to raise the eyebrows, close the eyes gently, smile, purse the lips and turn the head as appropriate.\n3. Perform the pinch test in several directions. Compare the ease of approximation and the resulting crease; avoid interpreting one pinch as a universal line map.\n4. Mark the lesion and planned margins according to the clinical indication. Do not compromise required oncological margins or adequate exposure for cosmetic alignment.\n5. Plan the long axis of an ellipse with attention to local RSTLs, relaxed skin tension, available laxity and nearby free margins.\n6. Assess the predicted closure. If the wound edges cannot meet without distortion or excessive tension, reconsider the design, undermining strategy or reconstructive option before incision.\n7. Mark key landmarks and planned dog-ear management. Recheck symmetry and function with the patient in the normal position.\n8. Photograph or document the final design when clinically appropriate and consistent with consent and local policy."
+  },
+  {
+   "heading": "Ellipse design and closure vectors",
+   "md": "- The long axis of a fusiform excision is commonly aligned with local RSTLs where feasible, but lesion orientation, margins, anatomy and closure tension take priority.\n- A commonly taught starting geometry is an elongated ellipse with pointed ends; the exact length-to-width ratio is not a fixed rule and must be adapted to the site and tissue laxity.\n- Avoid acute tips that are too short or broad, which may leave dog ears; avoid excessive length where a more suitable design or reconstruction is indicated.\n- Consider the direction in which closure tension will pull. Distortion of eyelids, lips, nostrils, brows or other free margins is a major warning sign.\n- Undermining may help distribute tension when appropriate, but it must respect vascular supply, nerves and the anatomical plane.\n- If primary closure would cause unacceptable tension or functional distortion, consider a local flap, graft, secondary intention healing or specialist referral according to the defect and operator competence."
+  },
+  {
+   "heading": "Regional planning — practical checks",
+   "md": "| Region | Examine and mark | Important caution |\n|---|---|---|\n| **Forehead** | Horizontal creases, brow position and movement; compare both sides. | Avoid a closure vector that elevates or depresses the brow asymmetrically. |\n| **Periocular** | Lids, canthi, relaxed creases and skin laxity. | Even small amounts of tension can cause lid retraction, ectropion or margin distortion; seek experienced support for complex defects. |\n| **Nose** | Dorsum, sidewall, tip, ala and alar-facial groove; identify subunit boundaries. | Protect the alar rim and nasal valve; avoid notching or airway compromise. |\n| **Cheek** | Natural folds, cheek mobility and nearby eyelid and lip. | Assess the effect of vertical and oblique traction on the lower lid and oral commissure. |\n| **Lip and chin** | Vermilion border, philtral landmarks, oral commissure and mental crease. | Precise landmark alignment is essential; avoid distortion of the vermilion or mouth opening. |\n| **Neck** | Transverse creases, skin laxity and movement with rotation and extension. | Check the planned scar in more than one head position. |\n| **Trunk and back** | Relaxed creases, skin mobility, local tension and direction of movement. | Midline and high-tension areas may need a different plan; do not apply a single orientation rule to every site. |\n| **Limbs** | Skin lines, joint creases, limb position and movement. | Avoid contracture-prone placement across flexural creases where alternatives are feasible. |"
+  },
+  {
+   "heading": "Common errors and corrective thinking",
+   "md": "- **Using a generic diagram as the only guide:** reassess the patient's own relaxed skin and movement lines.\n- **Marking only with the patient supine:** examine the site in its normal functional posture as well.\n- **Ignoring free margins:** predict how closure tension may displace the eyelid, lip, nostril or brow.\n- **Prioritising cosmetic alignment over adequate margins:** clinical clearance and safe exposure take precedence.\n- **Assuming undermining removes all tension:** it redistributes tension and has anatomical limits.\n- **Choosing primary closure by habit:** if the defect cannot close without distortion or undue tension, pause and reconsider reconstruction or referral.\n- **Failing to reassess after local anaesthetic:** injection-related swelling and distortion can change the appearance of landmarks; preserve and use the pre-injection marks."
+  },
+  {
+   "heading": "Clinical documentation and competency checklist",
+   "md": "Document the site and lesion, indication and planned margins, relevant functional examination, observed relaxed and dynamic lines, pinch-test findings, chosen incision orientation, anticipated closure vector, nearby free margins at risk, reconstructive alternatives considered and any reason for referral. Record consent and photographs where appropriate.\n\n**Competency standard:** the learner should be able to explain why the proposed line was selected, demonstrate that closure is likely to be tension-conscious, identify structures at risk of distortion and recognise when the defect exceeds their competence."
   }
  ],
  "checklist": [
@@ -38,6 +62,14 @@
   "Patient posture and grimace checked",
   "Design drawn before anaesthetic",
   "Scar on a unit border or wrinkle line where possible",
-  "Vermilion or eyelid margin marked if relevant"
+  "Vermilion or eyelid margin marked if relevant",
+  "Distinguish Langer lines, RSTLs and dynamic wrinkle lines",
+  "Examine the site at rest and during relevant movement",
+  "Perform and interpret pinch testing in several directions",
+  "Mark lesion and required margins before local anaesthetic",
+  "Plan ellipse orientation and anticipated closure vector",
+  "Check eyelid, lip, alar rim, brow and joint distortion risks",
+  "Consider alternatives if primary closure is under excessive tension",
+  "Document design rationale and referral decision where relevant"
  ]
 }
