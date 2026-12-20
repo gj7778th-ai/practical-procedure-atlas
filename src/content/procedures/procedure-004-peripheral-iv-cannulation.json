@@ -1,9 +1,68 @@
 {
- "sections": [
-  {
-   "heading": "About this procedure",
-   "md": "This procedure is held in your **original source manual** (source pages 25–27). The page images, figures and tables are shown in the source companion below. A rewritten Australian-practice sheet has not yet been recovered for this procedure.\n\n> Historical recommendations in the source must not be treated as current Australian protocols."
-  }
- ],
- "checklist": []
+  "sections": [
+    {
+      "heading": "Purpose and clinical decision",
+      "md": "Peripheral intravenous cannulation (PIVC) provides short-term access for prescribed fluids, medicines, blood products and selected investigations. Confirm that peripheral access is appropriate for the therapy, expected duration and required flow. Vesicants, irritants, extremes of pH/osmolality or prolonged therapy may require specialist vascular access. Consider oral, enteral, subcutaneous or other routes where suitable. In resuscitation, repeated peripheral attempts must not delay intraosseous or other emergency access."
+    },
+    {
+      "heading": "Pre-procedure assessment and consent",
+      "md": "Confirm patient identity, indication, prescription and consent. Explain the procedure and expected discomfort. Check allergies, previous difficult access, previous complications, vascular devices, AV fistula/graft, lymphoedema, prior axillary surgery, vascular disease, thrombosis, infection, burns, trauma and limb restrictions. Assess urgency and choose an appropriate operator. Consider patient comfort, positioning, analgesia and support for children or people with communication needs."
+    },
+    {
+      "heading": "Equipment and preparation",
+      "md": "Prepare a suitable safety-engineered cannula, tourniquet, approved skin antiseptic, gloves, sterile transparent dressing, primed extension set/needleless connector, compatible flush, gauze and sharps container. Select the smallest gauge that meets the clinical need; larger-bore devices are reserved for therapies requiring higher flow. Check packaging, expiry, device integrity and compatibility. Use hand hygiene and aseptic non-touch technique."
+    },
+    {
+      "heading": "Anatomical assessment and site selection",
+      "md": "Inspect and palpate both upper limbs where appropriate. Prefer a straight, palpable, compressible vein with adequate length and a stable dressing surface.\n\n| Site | Assessment landmarks | Considerations |\n|---|---|---|\n| Dorsal hand | Dorsal metacarpal venous network | Accessible, but may be uncomfortable and restrict hand movement |\n| Cephalic-side forearm | Radial/lateral forearm vein course | Often practical; avoid wrist and elbow flexion points |\n| Basilic-side forearm | Medial/ulnar forearm | Assess course and nearby structures; avoid deep blind attempts |\n| Antecubital fossa | Median cubital and adjacent veins | Useful in urgent access, but flexion can kink or dislodge the catheter |\n| Paediatric hand/forearm | Superficial visible or palpable veins | Use age-appropriate equipment and securement |\n| Foot/leg | Superficial veins when upper-limb access unsuitable | Consider perfusion, mobility, infection and local policy |\n\nAvoid or seek specialist advice for limbs with AV fistula/graft, significant lymphoedema, active infection, burns, trauma, impaired perfusion or known thrombosis. Prior breast/axillary surgery is not a universal automatic prohibition; follow current local guidance and individual assessment. Avoid joints, bruised or sclerosed segments, bifurcations where possible, and sites where dressings cannot be secured."
+    },
+    {
+      "heading": "Vein assessment — practical examination",
+      "md": "1. Support the limb and provide adequate lighting.\n2. Apply a tourniquet proximal to the proposed site, distending veins without compromising arterial circulation. Check distal colour, warmth and comfort.\n3. Inspect skin integrity, bruising, inflammation and visible vein course.\n4. Palpate with the index finger: assess compressibility, direction, depth, mobility and refill. Do not cannulate a pulsatile structure.\n5. If needed, lower the limb, apply gentle warmth or encourage hand opening and closing. Avoid vigorous slapping and prolonged tourniquet time.\n6. Release the tourniquet if the site is unsuitable or distal circulation is affected.\n7. For difficult access, escalate early to an experienced operator or trained ultrasound-guided cannulator rather than making repeated blind attempts."
+    },
+    {
+      "heading": "Standard insertion technique",
+      "md": "Follow the organisation's approved cannulation protocol and the specific device instructions.\n\n1. Confirm patient, indication, allergies, site and consent.\n2. Perform hand hygiene; prepare the skin with approved antiseptic and allow it to dry fully.\n3. Apply tourniquet and stabilise the vein by gently stretching skin distal to the intended entry point.\n4. Insert bevel-up using the device-appropriate angle and technique. Observe for flashback; adjust angle and advance as directed by the device.\n5. Once venous entry is confirmed, advance the catheter using the manufacturer's method. Never force it or reinsert a needle into a partially advanced catheter.\n6. Release the tourniquet, withdraw the needle safely and activate the safety mechanism immediately.\n7. Connect the primed extension/connector using aseptic non-touch technique.\n8. Secure with a sterile transparent dressing, leaving the insertion site visible.\n9. Flush gently with compatible solution according to policy. Stop if pain, swelling, leakage or unusual resistance occurs; never force a flush.\n10. Dispose of the sharp immediately and document site, side, gauge, date/time, operator, attempts and complications."
+    },
+    {
+      "heading": "Confirmation of placement and patency",
+      "md": "Flashback supports venous entry but does not alone prove that the catheter is fully intravascular. Confirm placement using the device-specific method and local policy. During a gentle flush, inspect for swelling, leakage, blanching or increasing pain and ask about burning, tightness or paraesthesia. Do not use the cannula if placement is uncertain or extravasation is suspected. Blood return may be absent in a functioning peripheral cannula; interpret it alongside clinical assessment and local policy, not as the sole test."
+    },
+    {
+      "heading": "Difficult access and ultrasound-guided PIVC",
+      "md": "After an unsuccessful attempt, reassess the vein and site rather than repeatedly puncturing the same area. Consider a more experienced operator, alternative site, longer catheter or ultrasound guidance. A trained ultrasound operator should identify the vein in short and long axis, assess depth, diameter, compressibility and adjacent arteries/nerves, and select a catheter long enough to leave an adequate intravascular segment. Maintain awareness of the needle tip; visualising the shaft alone is insufficient. Confirm catheter position and patency and secure against dislodgement. Escalate for repeated difficult access, urgent treatment or therapy unsuitable for a short peripheral cannula."
+    },
+    {
+      "heading": "Paediatric and neonatal considerations",
+      "md": "Use age- and size-appropriate equipment and an experienced operator. Explain the procedure to the child and caregiver in developmentally appropriate language. Consider topical/local analgesia, comfort positioning, distraction and caregiver support according to urgency and local policy. Assess hand and forearm sites; avoid compromising circulation or mobility. Secure carefully while keeping the site visible and avoiding circumferential dressings that impair perfusion. Reassess frequently because children may not reliably report pain or swelling."
+    },
+    {
+      "heading": "Complications — recognition and response",
+      "md": "| Complication | Findings | Response |\n|---|---|---|\n| Infiltration | Swelling, coolness, discomfort, slowed infusion or leakage of non-vesicant fluid | Stop infusion; assess extent and limb; remove/manage device per policy |\n| Extravasation | Pain, burning, swelling, blistering or discolouration after vesicant/irritant | Stop immediately; do not flush; leave cannula initially if aspiration/antidote may be required; follow drug-specific protocol and escalate |\n| Phlebitis | Pain, erythema, warmth, tenderness or palpable venous cord | Stop use, assess and remove as indicated |\n| Infection | Increasing redness, discharge, fever or systemic illness | Stop use, assess and escalate |\n| Haematoma | Bruising, swelling or bleeding | Release tourniquet, remove device if required, apply pressure and reassess |\n| Arterial puncture | Pulsatile blood or arterial pressure characteristics | Stop, remove and apply pressure according to site/policy; escalate persistent bleeding |\n| Nerve irritation | Electric-shock pain, paraesthesia or weakness | Stop immediately; withdraw/reassess; escalate persistent deficit |\n| Occlusion/dislodgement | Resistance, leakage, no flow or altered catheter length | Do not force flush; assess and discontinue/replace as indicated |\n| Thrombosis | Limb swelling, pain, colour change or venous distension | Stop use and obtain urgent assessment |\n\nFor extravasation, follow the specific drug protocol: management may include aspiration, antidote, elevation, thermal treatment or specialist review. Do not apply generic hot/cold treatment to every agent."
+    },
+    {
+      "heading": "Ongoing care, review and removal",
+      "md": "Inspect the site and assess pain, tenderness, swelling, redness, leakage, dressing integrity and function at the frequency required by local policy and before each use. Disinfect access ports using the approved product and contact time. Keep the dressing clean, dry, intact and transparent. Review the indication regularly and remove promptly when no longer required, malfunctioning, infected or complicated. Replace according to current local policy and clinical indication, not an outdated fixed schedule. On removal, apply pressure until haemostasis, inspect catheter completeness and document."
+    },
+    {
+      "heading": "Documentation and patient advice",
+      "md": "Record indication, consent, site and side, vein assessment, cannula gauge/type, date/time, operator, number of attempts, antiseptic/aseptic preparation, flush/patency assessment, dressing, patient tolerance, complications and escalation. Ask the patient to report pain, burning, swelling, leakage, redness, wet/loose dressing, numbness, coolness or colour change. Advise them not to pull, bend or manipulate the cannula and to keep the dressing clean and dry."
+    },
+    {
+      "heading": "Competency and safety checklist",
+      "md": "- [ ] Indication and prescribed therapy confirmed.\n- [ ] Patient identity, consent, allergies and relevant history checked.\n- [ ] Limb restrictions and vascular access history reviewed.\n- [ ] Vein course, depth, compressibility and surrounding anatomy assessed.\n- [ ] Appropriate cannula gauge, length and equipment selected.\n- [ ] Hand hygiene, skin antisepsis and aseptic technique performed.\n- [ ] Cannula inserted using device-specific technique and safety mechanism activated.\n- [ ] Tourniquet released and patency assessed without force.\n- [ ] Dressing secure, insertion site visible and line labelled as required.\n- [ ] Site, device, attempts, operator, response and complications documented.\n- [ ] Ongoing review and prompt removal when no longer indicated arranged."
+    }
+  ],
+  "checklist": [
+    "Indication and prescribed therapy confirmed",
+    "Patient identity, consent, allergies and history checked",
+    "Limb restrictions and vascular access history reviewed",
+    "Vein course and site suitability assessed",
+    "Appropriate cannula and equipment selected",
+    "Aseptic technique and skin antisepsis completed",
+    "Placement and patency confirmed without force",
+    "Dressing secure and site visible",
+    "Cannula labelled and documented",
+    "Ongoing review and removal plan established"
+  ]
 }
