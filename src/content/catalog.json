@@ -3204,21 +3204,42 @@
   {
     "code": "Procedure 005",
     "num": 5,
-    "title": "Intraosseous access",
+    "title": "Intraosseous Access — Emergency Vascular Access",
     "section": "paediatrics",
     "kind": "source",
     "source": "Source manual",
     "difficulty": null,
-    "summary": "This procedure is held in your original source manual (source pages 28–29). The page images, figures and tables are shown in the source companion below. A rewritten Australian-practice sheet has not yet been recovered for this procedure",
+    "summary": "Emergency IO access guide covering indications, contraindications, tibial and humeral landmarks, device selection, insertion principles, placement confirmation, infusion monitoring, complications and transition to definitive access.",
     "plates": [],
     "sourcePdf": {
       "file": "procedures_001-030_source_companion",
       "page": 12
     },
     "slug": "procedure-005-intraosseous-access",
-    "keywords": "african australian australian-practice below companion current figures historical images manual original pages procedure protocols recommendations recovered rewritten sheet shown source south tables treated",
-    "cards": [],
-    "hasChecklist": false
+    "keywords": "intraosseous IO access emergency vascular access resuscitation shock cardiac arrest proximal tibia distal tibia proximal humerus distal femur sternal device landmarks paediatric growth plate needle length powered driver manual insertion marrow aspiration flush patency extravasation compartment syndrome analgesia removal definitive access",
+    "cards": [
+      {
+        "q": "When should IO access be considered?",
+        "a": "In a time-critical emergency when IV access cannot be obtained promptly or is impractical; repeated IV attempts must not delay life-saving treatment.",
+        "h": "Purpose, indications and scope"
+      },
+      {
+        "q": "What are important local contraindications?",
+        "a": "Avoid insertion through fracture, infected or burned skin, a recently attempted IO site, or a site with relevant hardware or pathology. Assess growth plates in children.",
+        "h": "Contraindications, cautions and site selection"
+      },
+      {
+        "q": "Does marrow aspiration have to be obtained to confirm placement?",
+        "a": "No. Aspiration may support placement but can be absent despite correct positioning. Assess stability, controlled flush, site and limb findings together.",
+        "h": "Confirming placement and patency"
+      },
+      {
+        "q": "What are key signs of IO extravasation or compartment syndrome?",
+        "a": "Swelling, leakage, coolness, escalating pain, tense tissue, pain on passive stretch, paraesthesia or impaired perfusion. Stop infusion and urgently reassess.",
+        "h": "Complications and immediate response"
+      }
+    ],
+    "hasChecklist": true
   },
   {
     "code": "Procedure 006",
