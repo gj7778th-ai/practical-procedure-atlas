@@ -1,7 +1,7 @@
 # Complete the outstanding GP Procedures Atlas work
 
 ## Goal
-Put all outstanding uploaded material and chat-drafted clinical chapters into GP Atlas, organise them logically, complete the illustrations and revision questions, and save the finished app through Git sync. This is one complete scope, delivered in ordered batches rather than another round of drafts in chat.
+Put all outstanding uploaded material and chat-drafted clinical chapters into GP Atlas, organise them logically, complete the illustrations and revision questions, and save the finished app through Git sync. Deliver this scope in ordered batches, not further chat drafts.
 
 ## Confirmed starting point
 - The catalogue contains 228 entries. Detailed sheets DET 001–019 are registered, including Batches 3–5.
