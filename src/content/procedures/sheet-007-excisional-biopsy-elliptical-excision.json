@@ -1,40 +1,70 @@
 {
- "sections": [
-  {
-   "heading": "Key points",
-   "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- A long, thin ellipse (diamond) closes in a line without dog-ears.\n- Length at least three times the width; four times if the tip angle is near 30°.\n- Orient every malignant specimen with a marker suture and record it on the request form.\n\n![Elliptical excision](/__l5e/assets-v1/52d0e4f3-6e0c-4c4d-b260-4be633cad026/fundamentals-07.svg)"
-  },
-  {
-   "heading": "Step by step",
-   "md": "1. Mark the lesion, the margin you plan and the ellipse along the skin lines.\n2. Anaesthetise and wait for adrenaline.\n3. Cut with the blade angled slightly outward through skin and fat.\n4. Lift the specimen with a hook or forceps by one end; avoid crushing the tissue.\n5. Place a marker stitch at the agreed site.\n6. Undermine as needed, achieve haemostasis, close in layers.\n7. Dress and give written aftercare."
-  },
-  {
-   "heading": "Tips",
-   "md": "- When in doubt, lengthen the ellipse; it lowers mid-wound tension.\n- A straight line heals better than a flap, so use a flap only when an ellipse will not do.\n- A crescentic (unequal) excision can be closed by adjusting suture spacing."
-  },
-  {
-   "heading": "Pitfalls",
-   "md": "- A short, fat ellipse that leaves standing cones of skin.\n- No marker suture, which makes re-excision a guessing game.\n- Margins chosen without a plan for the lesion type."
-  },
-  {
-   "heading": "Stop and rethink",
-   "md": "- Margins cannot be cleared or closure will distort a free margin: plan a flap or refer."
-  },
-  {
-   "heading": "Earlier handbook text — Geometric Rules of the Surgical Ellipse",
-   "md": "- **Apical Angle:** Must be **30 degrees or less**. An angle > 30° causes severe tissue redundancy (\"dog-ears\" / standing cones) at each pole upon closure.\n- **Length-to-Width Ratio:** Must be at least **3:1 to 4:1** (Length = 3 to 4 times the width of the defect including margins).\n- **Incision Plane:** Scalpel blade held strictly perpendicular (90°) to the skin surface. Angling the blade creates bevelled edges that cause scar depression and inversion.\n- **Depth:** Excision must extend cleanly through the dermis into the superficial subcutaneous fat across the entire specimen bed."
-  },
-  {
-   "heading": "Earlier handbook text — Standard Oncological Excision Margins",
-   "md": "- **Nodular Basal Cell Carcinoma (< 20 mm):** 3 to 4 mm clear peripheral margin.\n- **Infiltrative, Morphoeic, Sclerosing BCC:** 5 to 10 mm clear margin (or Mohs micrographic surgery).\n- **Cutaneous Squamous Cell Carcinoma (Low-risk, trunk/limbs):** 4 to 6 mm clear margin.\n- **High-Risk SCC (Lips, ears, scalp, diameter > 20 mm, poorly differentiated):** 6 to 10 mm clear margin.\n- **Melanoma in situ (Lentigo Maligna):** 5 to 10 mm clinical margin.\n- **Invasive Melanoma (pT1a, < 0.8 mm):** 10 mm (1 cm) wide local excision.\n- **Invasive Melanoma (pT1b–pT2, 0.8–2.0 mm):** 10 to 20 mm margin.\n- **Invasive Melanoma (> 2.0 mm Breslow depth):** 20 mm (2 cm) margin."
-  }
- ],
- "checklist": [
-  "Design marked along skin lines",
-  "Length at least 3 to 4 times width",
-  "Margins planned for the lesion type",
-  "Marker suture placed and recorded",
-  "Specimen labelled",
-  "Layered closure planned"
- ]
+  "sections": [
+    {
+      "heading": "Purpose, scope and clinical decision",
+      "md": "Excisional biopsy removes an entire lesion with a surrounding rim of clinically normal tissue and adequate depth for histopathological assessment. Elliptical excision is a common design for lesions that can be removed and closed primarily without unacceptable distortion or tension. It may be diagnostic, therapeutic, or both, depending on the lesion and planned margins.\n\nBefore proceeding, define the clinical question and whether the lesion should be excised in primary care or referred. Consider lesion type, size, site, risk features, patient factors, anticipated defect, reconstructive options and local referral pathways. A technically successful ellipse is not necessarily oncologically adequate."
+    },
+    {
+      "heading": "Pre-operative assessment and planning",
+      "md": "Record lesion duration, evolution, symptoms, dimensions, morphology, site and laterality. Examine for ulceration, induration, fixation, poorly defined borders, recurrence and regional features where relevant. Review dermoscopy where trained, prior pathology, previous treatment, immunosuppression, anticoagulant/antiplatelet therapy, bleeding history, allergies, diabetes, smoking and wound-healing risks.\n\nExplain alternatives, expected scar, bleeding, infection, dehiscence, sensory or functional change, incomplete excision, further surgery and possible referral. Obtain consent and document the agreed plan. Do not stop anticoagulant or antiplatelet treatment without an individualised risk assessment."
+    },
+    {
+      "heading": "Choosing margins — do not use a universal table",
+      "md": "Margins depend on the diagnosis, histological subtype, risk category, anatomical site, lesion size, prior treatment, clinical borders and applicable current Australian guidance. The margin required for a diagnostic excision is not necessarily the definitive wide-excision margin. Avoid applying a single fixed margin table to all BCC, SCC or melanoma lesions.\n\nFor suspected melanoma, diagnostic excision is generally planned as a complete full-thickness excisional biopsy with a narrow clinical margin when feasible, followed by definitive management based on histology and staging. Do not perform an unplanned wide excision before diagnosis and staging. For confirmed melanoma, definitive wide local excision margins are determined by Breslow thickness and current melanoma guidelines; specialist multidisciplinary pathways should guide treatment.\n\nFor BCC and cutaneous SCC, assess low- versus high-risk features and whether complete excision with appropriate margins and reliable histological assessment is feasible. High-risk, recurrent, poorly defined, aggressive-subtype, large or anatomically critical lesions may require specialist assessment or margin-controlled surgery. If unsure, seek advice rather than relying on memorised numerical margins."
+    },
+    {
+      "heading": "Anatomical assessment and site marking",
+      "md": "Identify relaxed skin tension lines, cosmetic subunits, nearby free margins and structures at risk. Consider eyelids, nose, lips, ears, digits, joints, genitalia and areas where even small distortion can impair function or cosmesis. Palpate lesion boundaries and assess mobility over deeper structures. Mark the lesion and planned clinical margin before local anaesthetic infiltration.\n\nPlan the long axis of the ellipse to align with local tension lines where possible and to permit closure without pulling on a free margin or crossing a joint in a high-tension direction. Mark both apices and the full incision line. Include a realistic plan for the defect after the lesion and margins are removed, not just the visible lesion diameter."
+    },
+    {
+      "heading": "Geometry of the ellipse — practical design",
+      "md": "A traditional ellipse has two tapered apices and a central width determined by the lesion plus planned margins. A length-to-width ratio around 3:1 is a common starting design principle, but it is not an absolute rule: site, tissue laxity, lesion shape, closure vector and the ability to revise the ends all matter. A longer ellipse can reduce standing cones but creates a longer scar.\n\nAim for smooth, tapered apices rather than abrupt sharp points. The included apical angle is often designed at approximately 30 degrees or less to reduce standing-cone deformity, but geometry alone does not guarantee a good closure. Avoid an unnecessarily short, broad ellipse. Use pinch testing and assess the direction of skin movement before committing to the incision."
+    },
+    {
+      "heading": "Anaesthesia, asepsis and equipment",
+      "md": "Prepare appropriate lighting, sterile instruments, skin antiseptic, sterile gloves, local anaesthetic, syringe and needle, scalpel, fine forceps, scissors, haemostasis equipment, sutures, specimen container and dressings. Confirm the correct pathology medium and request requirements in advance.\n\nInfiltrate local anaesthetic around and beneath the planned field using an appropriate dose for the patient and site. Use adrenaline only when appropriate and consistent with current guidance. Allow time for effect and test sensation. Cleanse the skin and maintain aseptic technique. Mark orientation before the field is obscured or distorted."
+    },
+    {
+      "heading": "Incision and specimen removal",
+      "md": "1. Reconfirm patient, lesion, site, laterality, planned margin and orientation.\n2. Stabilise the skin and make controlled incisions along the marked ellipse. Maintain a consistent incision plane appropriate to the lesion and planned specimen; avoid unintended beveling that compromises margin interpretation or closure.\n3. Continue through the dermis to the planned deep plane. For many routine cutaneous excisions this includes superficial subcutaneous tissue, but depth must be tailored to the lesion and anatomy. Do not blindly dissect near important structures.\n4. Free the specimen with controlled dissection, minimising crush and thermal artefact. Avoid grasping the lesion itself when possible.\n5. Remove the specimen intact where feasible. Do not fragment or incise through the lesion unless the planned procedure specifically requires it.\n6. Orient the specimen if needed with a clearly documented suture or other agreed method. Transfer promptly to the correct container."
+    },
+    {
+      "heading": "Specimen orientation and pathology request",
+      "md": "If orientation is important, use a simple, pre-agreed suture code (for example, a designated stitch at a named pole) and write the exact code on the request form and specimen label. Do not assume the pathologist can infer orientation. Include patient identifiers, exact site and laterality, lesion dimensions, clinical diagnosis/differential, relevant history, previous treatment, planned margin and any specific concern.\n\nPlace routine histology specimens in the correct fixative unless the laboratory has instructed otherwise. Special investigations may require fresh tissue or another medium. Confirm the specimen is correctly labelled at the bedside, logged and dispatched. Document who is responsible for checking the result and communicating it to the patient."
+    },
+    {
+      "heading": "Wound assessment, undermining and closure",
+      "md": "Before closure, inspect the defect, identify and control bleeding, and assess whether the edges approximate without excessive tension or distortion. Undermine only as much as needed, in an appropriate anatomical plane, and avoid undermining where it risks important nerves, vessels or other structures. Reassess the effect on nearby free margins and functional landmarks.\n\nUse layered closure when needed to reduce dead space and offload tension from the skin. Select suture material and technique according to depth, site, tension and local practice. Approximate edges accurately without strangulation, inversion or excessive eversion. If primary closure would distort a free margin, impair function or create unacceptable tension, stop and reconsider a flap, graft, staged procedure or referral rather than forcing closure."
+    },
+    {
+      "heading": "Haemostasis, dressing and aftercare",
+      "md": "Use direct pressure, appropriate ligation/suture or electrosurgery by trained operators to achieve haemostasis. Check for ongoing bleeding before dressing and after closure. Apply a dressing appropriate to the site and wound. Provide written advice on dressing care, activity, bathing, expected healing, scar care and the planned suture-removal interval according to site and local protocol.\n\nExplain red flags: persistent bleeding, rapidly increasing swelling, severe or worsening pain, spreading erythema, warmth, purulent discharge, fever, wound separation, altered sensation or impaired movement. Provide a clear route for urgent review."
+    },
+    {
+      "heading": "Complications and common technical errors",
+      "md": "Potential complications include bleeding, haematoma, infection, wound dehiscence, delayed healing, hypertrophic or widened scar, contour depression, dog-ear/standing-cone deformity, sensory or functional injury, incomplete excision and need for further surgery.\n\nCommon errors include inaccurate margin planning, ellipse too short and broad, poor alignment with local tension lines, unintended beveling, inconsistent depth, crushing or fragmenting the specimen, absent or ambiguous orientation, inadequate haemostasis, excessive undermining and closure under high tension. A neat-looking closure does not prove histological clearance."
+    },
+    {
+      "heading": "Histology, definitive management and follow-up",
+      "md": "Review the pathology report against the original clinical concern. Confirm diagnosis, subtype, depth where relevant, and peripheral/deep margin status. Understand that margin interpretation and sampling methods have limitations; seek clarification from pathology if the report is unclear or discordant.\n\nIf margins are involved or close in a clinically important context, or if aggressive/high-risk features are reported, plan further management in accordance with current guidance and specialist advice. For melanoma, follow the appropriate staging and definitive wide-excision pathway. Communicate results, document the plan and ensure the patient is not lost to follow-up."
+    },
+    {
+      "heading": "Competency and safety checklist",
+      "md": "- [ ] Clinical indication and diagnostic/therapeutic intent established.\n- [ ] Lesion risk features and referral need assessed.\n- [ ] Margin plan appropriate to lesion and current guidance.\n- [ ] Site, laterality, tension lines and nearby structures assessed.\n- [ ] Ellipse and closure vector marked; pinch test performed where useful.\n- [ ] Consent, allergies, medicines and bleeding/wound risks reviewed.\n- [ ] Correct anaesthetic, instruments and specimen container prepared.\n- [ ] Controlled full-thickness excision performed at planned depth.\n- [ ] Specimen removed intact and oriented if required.\n- [ ] Haemostasis and tension-appropriate closure achieved.\n- [ ] Aftercare and red flags explained; follow-up arranged.\n- [ ] Histology tracked, reviewed, communicated and acted upon."
+    }
+  ],
+  "checklist": [
+    "Indication and excision intent confirmed",
+    "Lesion risk and referral criteria assessed",
+    "Margin plan checked against current guidance",
+    "Site, laterality, tension lines and anatomy marked",
+    "Ellipse and closure vector planned",
+    "Consent and relevant patient risks reviewed",
+    "Aseptic preparation and anaesthesia completed",
+    "Specimen excised intact at planned depth",
+    "Orientation and pathology labelling completed",
+    "Haemostasis and appropriate closure achieved",
+    "Aftercare and follow-up explained",
+    "Histology result tracking and action assigned"
+  ]
 }
