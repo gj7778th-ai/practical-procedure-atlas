@@ -5,6 +5,14 @@
       "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- The aim is the minimum support that lets the wound heal, with edges slightly everted.\n- Needle enters and leaves the skin at 90°, so tension is spread through the full skin thickness.\n\n![Suture patterns](/__l5e/assets-v1/07b1a0fe-5e56-45de-86c0-2ad81e4ce402/fundamentals-05.svg)"
     },
     {
+      "heading": "Running subcuticular suture: needle path and application",
+      "md": "![Running subcuticular suture: needle path and application](/images/procedures/running-subcuticular-needle-path-steps.png)\n\nUse for selected clean linear wounds in which deep closure has already relieved tension. Start with an appropriate secure buried anchor or a removable external end. Take small equal longitudinal intradermal bites on alternating wound faces at consistent depth, gently approximate, and secure the finish. The exposed removable ends in the illustration need securing in actual practice. Avoid relying on this stitch for tension-bearing closure. [DermNet suturing techniques](https://dermnetnz.org/topics/suturing-techniques)."
+    },
+    {
+      "heading": "Subcuticular suture: absorbable versus removable",
+      "md": "![Subcuticular suture: absorbable versus removable](/images/procedures/subcuticular-absorbable-vs-removable.png)\n\nThe lower views are schematic longitudinal projections of the thread below the epidermis, not literal transverse anatomy. Absorbable monofilament (e.g. poliglecaprone) with a secure buried finish needs no routine removal. Removable monofilament requires secure accessible ends: assess wound healing, cut an end as close as possible to its skin exit (red marker is illustrative), and gently withdraw from the opposite end. Do not pull against unexpected resistance. Long lines may use planned intermediate external loops. [British Society for Dermatological Surgery workshop manual](https://bsds.org.uk/wp-content/uploads/2024/05/BSDS-ASW-Manual-2024.pdf)."
+    },
+    {
       "heading": "Removing simple interrupted sutures",
       "md": "![Removing simple interrupted sutures](/images/procedures/interrupted-suture-removal-clinical-steps.png)\n\nAssess healing and use aseptic technique. Lift the knot, cut a single limb next to its skin entry, and remove by the knot. Inspect the removed stitch, reassess wound edges after each removal, and stop if separation occurs. Support the wound as indicated. [DermNet](https://dermnetnz.org/topics/suturing-techniques)."
     },
