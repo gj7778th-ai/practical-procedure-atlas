@@ -81,12 +81,7 @@ Commit the completed work in meaningful batches after verification. The user con
 Verify the repository/latest commit through the connection panel or an authorised provider connection. If unconnected, complete and commit the app; GitHub delivery waits on the user’s connection. Never push manually or assume sync succeeded. Publishing is separate.
 
 ## Technical details
-- Keep the existing TanStack Start app, lazy-loaded chapter JSON bodies and catalogue metadata.
-- Extend the section/group definitions and existing navigation rather than introducing a second app or router.
-- Store question banks separately from flashcard metadata; lazy-load larger banks and chapter collections where appropriate.
-- Use a repeatable one-off import with a source-to-destination manifest and content comparisons. Never overwrite repository metadata, generated files or existing unique source text.
-- No sign-in, shared user accounts or new cloud storage for bookmarks is required for this scope. Retain device-only bookmark/checklist behaviour.
-- Before implementation, consult the relevant folder guides and media, PDF, content-size, browser-checking and download guidance.
+Keep TanStack Start and lazy-loaded chapter JSON. Extend existing navigation and store question banks separately. Use repeatable imports with a source manifest; protect generated files and repository metadata. Retain device-only bookmarks/checklists; no new accounts or database are needed. Consult relevant folder, media, PDF, content-size, browser and download guidance before implementation.
 
 ## Completion criteria
 Every item in the coverage register is either incorporated and checked or explicitly named with its external blocker. All supplied unique clinical text and illustrations are accounted for, chapters are logically organised, the four clinical question sets work in GP Atlas, tests and app checks pass, and app commits are saved. Report the actual final chapter count and verified GitHub link/status, not an estimated total or an assumed connection.
