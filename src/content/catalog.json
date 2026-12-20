@@ -112,7 +112,7 @@
    "07"
   ],
   "slug": "sheet-002-relaxed-skin-tension-lines-rstls-cosmetic-units",
-  "keywords": "aesthetic align always border boundaries bundles cadavers cheeks collagen contraction crease cutaneous directions dorsum during dynamic eyelids folding folds follow forehead forms gently langer lines mapped melolabial mental minimal motion musculature natural originally parallel perpendicular pinch pinches preauricular produced reconstructive relaxed represents resistance rstls scars sidewalls static surgical temples tension underlying vermilion within",
+  "keywords": "aesthetic align always border boundaries bundles cadavers cheeks collagen contraction crease cutaneous directions dorsum during dynamic eyelids folding folds follow forehead forms gently langer lines mapped melolabial mental minimal motion musculature natural originally parallel perpendicular pinch pinches preauricular produced reconstructive relaxed represents resistance rstls scars sidewalls static surgical temples tension underlying vermilion within incision design elliptical excision fusiform closure vectors dog ear dog-ear pinch test relaxed skin wrinkle lines aesthetic subunits forehead periocular eyelid nose nasal ala cheek lip vermilion chin neck trunk back limbs tension free margin reconstruction flap graft secondary intention marking preoperative",
   "cards": [
    {
     "q": "Langer Lines",
@@ -128,6 +128,31 @@
     "q": "The Pinch Test",
     "a": "Gently pinch skin in two perpendicular directions. The axis that pinches with minimal resistance and forms natural folds represents the RSTL.",
     "h": "Biomechanics of Skin Tension"
+   },
+   {
+    "q": "How do RSTLs differ from Langer lines?",
+    "a": "Langer lines are historical cadaver-derived cleavage lines; RSTLs describe relaxed skin creases or directions of least resistance in the living patient. They are related concepts but not interchangeable.",
+    "h": "Understand the terminology"
+   },
+   {
+    "q": "What should be assessed before marking an incision?",
+    "a": "The lesion and required margins, patient posture, relaxed and dynamic creases, skin laxity, pinch-test findings, closure vector and nearby free margins.",
+    "h": "Pre-operative marking and incision planning"
+   },
+   {
+    "q": "Why examine facial movement before incision design?",
+    "a": "Dynamic expression reveals creases and shows how a proposed closure vector may distort the brow, eyelid, nose or mouth.",
+    "h": "Pre-operative marking and incision planning"
+   },
+   {
+    "q": "What is the key warning when planning closure near a free margin?",
+    "a": "Even modest tension may distort the eyelid, lip, nostril or brow; reconsider the design or reconstruction if function or position may be compromised.",
+    "h": "Regional planning — practical checks"
+   },
+   {
+    "q": "When should primary closure be reconsidered?",
+    "a": "When the edges cannot meet without excessive tension, functional distortion or unacceptable risk; consider another reconstructive option or referral.",
+    "h": "Ellipse design and closure vectors"
    }
   ],
   "hasChecklist": true
