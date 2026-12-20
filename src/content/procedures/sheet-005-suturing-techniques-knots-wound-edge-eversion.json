@@ -5,6 +5,18 @@
       "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- The aim is the minimum support that lets the wound heal, with edges slightly everted.\n- Needle enters and leaves the skin at 90°, so tension is spread through the full skin thickness.\n\n![Suture patterns](/__l5e/assets-v1/07b1a0fe-5e56-45de-86c0-2ad81e4ce402/fundamentals-05.svg)"
     },
     {
+      "heading": "Four overlapping stages of wound healing",
+      "md": "![Four overlapping stages of wound healing](/images/procedures/wound-healing-four-overlapping-phases.png)\n\nHaemostasis begins within minutes; inflammation clears debris, proliferation rebuilds the defect through granulation, angiogenesis, contraction and epithelialisation, and remodelling reorganises collagen over months or longer. Timing overlaps and varies with wound and patient factors. [RACGP acute lacerations](https://www1.racgp.org.au/getattachment/5ee3a3ff-c415-4a62-b162-da2990b648d3/Acute-lacerations.aspx)."
+    },
+    {
+      "heading": "Primary, secondary and delayed primary intention",
+      "md": "![Primary, secondary and delayed primary intention](/images/procedures/primary-secondary-tertiary-intention.png)\n\nPrimary closure approximates suitable wound edges promptly. Secondary intention allows an open defect to heal via granulation, contraction and epithelialisation. Delayed primary closure is considered after appropriate management and reassessment; size reduction alone does not establish suitability. Assess wound contamination, tissue viability, perfusion, depth, tension and infection risk. [Wound closure techniques](https://www.ncbi.nlm.nih.gov/books/NBK470598/)."
+    },
+    {
+      "heading": "Secondary intention: granulation and contraction",
+      "md": "![Secondary intention: granulation and contraction](/images/procedures/secondary-intention-granulation-contraction.png)\n\nIllustration of an open full-thickness skin defect healing from the base through granulation and contraction, with epithelial migration from wound margins. Assess perfusion, infection, diabetes, pressure and other causes of delayed healing. Choose dressings to maintain appropriate moisture balance; avoid treating poorly perfused or infected wounds as routine healing. [RACGP postoperative wound management](https://www.racgp.org.au/afp/2013/december/post-operative-wound-management/)."
+    },
+    {
       "heading": "Running subcuticular suture: needle path and application",
       "md": "![Running subcuticular suture: needle path and application](/images/procedures/running-subcuticular-needle-path-steps.png)\n\nUse for selected clean linear wounds in which deep closure has already relieved tension. Start with an appropriate secure buried anchor or a removable external end. Take small equal longitudinal intradermal bites on alternating wound faces at consistent depth, gently approximate, and secure the finish. The exposed removable ends in the illustration need securing in actual practice. Avoid relying on this stitch for tension-bearing closure. [DermNet suturing techniques](https://dermnetnz.org/topics/suturing-techniques)."
     },
