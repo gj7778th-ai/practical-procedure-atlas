@@ -5,6 +5,30 @@
       "md": "> Synthesised teaching summary in original wording from two skin-surgery texts and your lecture notes. Not a substitute for supervised training. Check drug doses and local protocols before use.\n\n- The aim is the minimum support that lets the wound heal, with edges slightly everted.\n- Needle enters and leaves the skin at 90°, so tension is spread through the full skin thickness.\n\n![Suture patterns](/__l5e/assets-v1/07b1a0fe-5e56-45de-86c0-2ad81e4ce402/fundamentals-05.svg)"
     },
     {
+      "heading": "Removing simple interrupted sutures",
+      "md": "![Removing simple interrupted sutures](/images/procedures/interrupted-suture-removal-clinical-steps.png)\n\nAssess healing and use aseptic technique. Lift the knot, cut a single limb next to its skin entry, and remove by the knot. Inspect the removed stitch, reassess wound edges after each removal, and stop if separation occurs. Support the wound as indicated. [DermNet](https://dermnetnz.org/topics/suturing-techniques)."
+    },
+    {
+      "heading": "Removing mattress sutures",
+      "md": "![Removing mattress sutures](/images/procedures/mattress-suture-removal-paths.png)\n\nThe dashed curves are schematic projections of concealed passes, not their actual top-view trajectory or depth. Identify both buried passes, divide external limbs close to skin, and withdraw separately as needed; check all thread removed and avoid pulling exposed thread through tissue."
+    },
+    {
+      "heading": "Removing continuous and removable subcuticular sutures",
+      "md": "![Removing continuous and removable subcuticular sutures](/images/procedures/continuous-subcuticular-suture-removal.png)\n\nSchematic cut-site guide, not a literal diagram of the terminal running knot. For external continuous sutures remove in short segments, dividing the thread close to the puncture. For removable nonabsorbable subcuticular closure release one end adjacent to skin and gently draw through from the other. Stop if resistance or separation. [BSDS workshop manual](https://bsds.org.uk/wp-content/uploads/2024/05/BSDS-ASW-Manual-2024.pdf)."
+    },
+    {
+      "heading": "Set-back dermal suture",
+      "md": "![Set-back dermal suture](/images/procedures/set-back-dermal-suture.png)\n\nBoth bites enter and exit the dermal undersurface; the knot lies beneath the wound. Used to transfer tension away from skin edges. This is a schematic, not a prescribed needle depth. Buried absorbable material does not require routine removal."
+    },
+    {
+      "heading": "Tape-reinforced closure of fragile skin",
+      "md": "![Tape-reinforced closure of fragile skin](/images/procedures/tape-reinforced-skin-sutures.png)\n\nAdhesive reinforcement can distribute suture forces in selected vulnerable skin surgical wounds. Many skin tears are better managed with atraumatic dressings. [RACGP: Wound closure involving fragile skin](https://www.racgp.org.au/afp/2015/october/wound-closure-involving-fragile-skin)."
+    },
+    {
+      "heading": "Bolstered horizontal mattress",
+      "md": "![Bolstered horizontal mattress](/images/procedures/bolstered-horizontal-mattress.png)\n\nPadding beneath surface loops helps distribute pressure in selected fragile skin closures. Review early for pressure damage, avoid excessive tension, and remove earlier when clinically indicated. [RACGP](https://www.racgp.org.au/afp/2015/october/wound-closure-involving-fragile-skin)."
+    },
+    {
       "heading": "Half-buried corner stitch",
       "md": "![Half-buried corner stitch](/images/procedures/corner-suture-intradermal-path.png)\n\nFor selected V- or Y-shaped flap wounds, position the two external punctures on intact skin lateral to the apex. Pass through the flap tip within the dermis, avoiding an epidermal puncture, and tie gently on intact skin. Assess flap viability and avoid excessive tension. [Merck Manual: horizontal mattress and corner suture](https://www.merckmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-repair-a-laceration-with-horizontal-mattress-sutures)."
     },
