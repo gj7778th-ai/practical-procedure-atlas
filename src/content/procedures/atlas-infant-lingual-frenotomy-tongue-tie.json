@@ -1,0 +1,35 @@
+{
+  "sections": [
+    {
+      "heading": "Assessment before considering release",
+      "md": "> **Atlas editorial teaching — December 2026.** For trained clinicians with supervised competence, appropriate facilities and a complication plan. These sections are separate from retained source text; they are not a substitute for device instructions or hands-on training.\n\nA visible frenulum alone is not an indication for surgery. Assess tongue movement and observe a feed, maternal nipple pain, latch, milk transfer, weight trajectory and hydration. Address positioning and other causes of poor feeding with skilled lactation support first. Consider frenotomy only for a restrictive frenulum with persistent functional difficulty after appropriate support; improvement is not guaranteed. [1](https://www.healthychildren.org/English/news/Pages/AAP-report-addresses-rise-in-tongue-tie-diagnoses-for-breastfeeding-concerns.aspx)"
+    },
+    {
+      "heading": "Consent, precautions and referral",
+      "md": "Explain alternatives, uncertain benefit, pain, bleeding, infection, oral aversion, injury and possible need for further treatment. Assess vitamin K administration, personal/family bleeding history, medications and oral anatomy. Defer and seek paediatric/ENT advice for significant craniofacial anomaly, concerning airway anatomy, acute illness, unexplained poor growth or bleeding risk.\n\nDo not use an appearance score alone to mandate release or promise prevention of future speech, sleep or dental problems."
+    },
+    {
+      "heading": "Equipment and analgesia planning",
+      "md": "| Equipment | Purpose |\n|---|---|\n| Focused light and appropriate tongue elevator/grooved director | See the restrictive tissue and protected structures |\n| Sterile fine blunt-tipped scissors selected by the trained operator | Controlled superficial release |\n| Gauze and suction if needed | Clear view and haemostasis |\n| Safe infant positioning with trained assistant | Stable access without compromising breathing |\n| Infant resuscitation and escalation equipment | Immediate response to bleeding or airway problems |\n| Feeding support and documentation tools | Compare feeding before/after |\n\nDiscuss analgesia using the service’s age-specific protocol. Do not copy a fixed sucrose or local-anaesthetic volume from an adult or an unrelated procedure. Scissors, laser and electrosurgery have different risks; do not assume an energy device is superior."
+    },
+    {
+      "heading": "Supervised procedural stages",
+      "md": "1. Confirm functional indication, consent, vitamin K/bleeding assessment and emergency arrangements.\n2. Position the infant with a trained assistant; maintain a clear airway and focused view.\n3. Elevate the tongue gently and identify the anterior restrictive tissue, sublingual vessels and salivary duct openings.\n4. A trained operator releases only the clearly identified restriction using the selected protocol. Fixed cut lengths or a “diamond-shaped wound” are not treatment targets; avoid deep floor-of-mouth dissection and stop if anatomy is uncertain.\n5. Apply gentle direct pressure and assess haemostasis. Persistent or brisk bleeding is not normal: summon help and escalate rather than continuing release.\n6. Reassess tongue function and feeding once stable; document tissue released, bleeding and observed feeding response."
+    },
+    {
+      "heading": "Follow-up and warning signs",
+      "md": "Arrange feeding reassessment and weight review. Check latch, maternal comfort, milk transfer and hydration; persistent difficulty merits reassessment of other causes rather than automatic repeat surgery.\n\nSeek urgent care for ongoing bleeding, breathing difficulty, lethargy, inability to feed or dehydration. Review increasing swelling, fever or signs of infection. Do not routinely instruct parents to repeatedly reopen the healing wound: the AAP report does not recommend these stretching exercises. [1](https://www.healthychildren.org/English/news/Pages/AAP-report-addresses-rise-in-tongue-tie-diagnoses-for-breastfeeding-concerns.aspx)"
+    },
+    {
+      "heading": "Reference",
+      "md": "[1](https://www.healthychildren.org/English/news/Pages/AAP-report-addresses-rise-in-tongue-tie-diagnoses-for-breastfeeding-concerns.aspx) AAP guidance on symptomatic tongue-tie and breastfeeding (2024). This chapter is editorial teaching, not supplied handbook text."
+    }
+  ],
+  "checklist": [
+    "Functional feeding assessment and support documented",
+    "Consent, vitamin K and bleeding history checked",
+    "Operator, assistant and emergency plan confirmed",
+    "Anatomy identified and haemostasis confirmed",
+    "Feeding and weight follow-up arranged"
+  ]
+}

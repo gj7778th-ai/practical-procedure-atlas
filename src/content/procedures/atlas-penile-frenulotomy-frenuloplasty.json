@@ -1,0 +1,35 @@
+{
+  "sections": [
+    {
+      "heading": "Indications and alternatives",
+      "md": "> **Atlas editorial teaching — December 2026.** For trained clinicians with supervised competence, appropriate facilities and a complication plan. These sections are separate from retained source text; they are not a substitute for device instructions or hands-on training.\n\nAssess a short ventral frenulum causing painful erections or recurrent tearing. Distinguish it from phimosis, infection, scarring, lichen sclerosus and a suspicious lesion. Options include observation/avoiding painful activity and urological assessment; circumcision may be needed when foreskin disease coexists or symptoms persist. [1](https://www.baus.org.uk/patients/information_leaflets/234/frenuloplasty)\n\nThis is penile surgery, not infant lingual frenotomy."
+    },
+    {
+      "heading": "Preoperative assessment and equipment",
+      "md": "Check anatomy, bleeding risk, medicines, infection and anaesthetic suitability; establish consent and chaperone arrangements. Refer abnormal anatomy, suspected cancer or significant scarring to urology.\n\n| Equipment | Purpose |\n|---|---|\n| Bright light, appropriate antiseptic, drapes and gauze | Exposure, asepsis and pressure |\n| Fine scissors/scalpel and atraumatic forceps | Controlled release |\n| Fine needle holder and absorbable sutures | Tension-free closure |\n| Labelled local anaesthetic, fine needle and syringe | Individually planned anaesthesia |\n| Haemostatic instruments and non-adherent dressing | Bleeding control and wound protection |"
+    },
+    {
+      "heading": "Local anaesthetic planning",
+      "md": "Local or general anaesthesia may be appropriate according to patient, procedure and service. A local infiltration, penile ring block or dorsal penile nerve block must be performed by someone trained in that technique. Use the service-approved preparation and calculate the total dose by weight, including all injections and topical preparations.\n\n[Local anaesthetic dose calculator](/tools/la-calculator) supports dose planning, not a procedural prescription. Do not infer that a syringe capacity or an adult volume is the required dose. Aspirate as appropriate, inject cautiously and confirm anaesthesia before incision; have a toxicity response plan."
+    },
+    {
+      "heading": "Supervised operative stages",
+      "md": "1. Confirm diagnosis, consent, site and anaesthetic effect; expose the ventral frenulum gently without forced traction.\n2. Identify the tight band, glans, meatus and adjacent tissue; plan release under direct vision. Avoid blind clamping or a fixed distance from the corona.\n3. In a conventional frenuloplasty, divide the restrictive tissue transversely under controlled conditions. Protect the underlying urethra and avoid excessive depth.\n4. Control bleeding. Close the resulting defect longitudinally with fine absorbable sutures to lengthen the frenulum without tension. Do not sacrifice tissue merely to achieve a particular wound shape.\n5. Check haemostasis, perfusion, meatus and adequate mobility, then apply a suitable light dressing. [2](https://www.brisbaneurologyclinic.com.au/wp-content/uploads/2025/03/Frenuloplasty-procedure-information-0824.pdf)\n\nTechnique and suture choice depend on the individual anatomy and operator training; energy-based variants need their own competence and safeguards."
+    },
+    {
+      "heading": "Complications and aftercare",
+      "md": "Explain bleeding, infection, bruising/swelling, wound separation, changed sensation, scarring, persistent tightness and possible later circumcision. Deep injury may involve the urethra.\n\nGive written cleansing, dressing and analgesia advice. Avoid intercourse and masturbation until healed and cleared by the treating surgeon; the cited Australian information recommends four to six weeks without sex. Arrange review, especially for persistent symptoms. [2](https://www.brisbaneurologyclinic.com.au/wp-content/uploads/2025/03/Frenuloplasty-procedure-information-0824.pdf)\n\nUrgent assessment is needed for persistent bleeding, urinary retention, fever, progressive severe pain or dark/pale glans. Do not use a tight circumferential dressing."
+    },
+    {
+      "heading": "Related chapters and references",
+      "md": "[Circumcision — main adult and child overview](/procedures/det-006-circumcision-adult-child) · [Infant lingual frenotomy](/procedures/atlas-infant-lingual-frenotomy-tongue-tie)\n\n[1](https://www.baus.org.uk/patients/information_leaflets/234/frenuloplasty) BAUS frenuloplasty information.\n\n[2](https://www.brisbaneurologyclinic.com.au/wp-content/uploads/2025/03/Frenuloplasty-procedure-information-0824.pdf) Brisbane Urology procedure information (2024)."
+    }
+  ],
+  "checklist": [
+    "Frenulum breve distinguished from foreskin disease",
+    "Consent, chaperone and bleeding risks checked",
+    "Individual anaesthetic dose and effect confirmed",
+    "Protected anatomy, tension-free closure and haemostasis checked",
+    "Written aftercare and follow-up arranged"
+  ]
+}

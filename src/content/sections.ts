@@ -10,6 +10,7 @@ export const SECTIONS: SectionDef[] = [
   { id: "special-sites", label: "Special anatomical sites", group: "skin", blurb: "Ear, lip and nose reconstruction", tone: "sec-5" },
   { id: "grafts", label: "Grafts & complex closures", group: "skin", blurb: "Skin grafts, Z-plasty, keystone flap, flap salvage", tone: "sec-6" },
   { id: "minor-surgery", label: "Minor skin procedures", group: "skin", blurb: "Cysts, toenails, abscesses, cryotherapy, ulcers, foreign bodies", tone: "sec-1" },
+  { id: "aesthetics", label: "Skin treatments, aesthetics & body contouring", group: "skin", blurb: "Radiofrequency, resurfacing, rejuvenation and aesthetic treatment safety", tone: "sec-6" },
   { id: "emergency", label: "Emergencies & resuscitation", group: "procedures", blurb: "Airway, chest drain, lines, trauma survey, transfusion, wound care", tone: "sec-1" },
   { id: "orthopaedics", label: "Orthopaedics & joint injections", group: "procedures", blurb: "Shoulder, elbow, wrist, knee, ankle, casts, reductions", tone: "sec-4" },
   { id: "surgery-gp", label: "General practice surgery", group: "procedures", blurb: "Vasectomy, circumcision, catheter, proctoscopy, biopsy, debridement", tone: "sec-5" },

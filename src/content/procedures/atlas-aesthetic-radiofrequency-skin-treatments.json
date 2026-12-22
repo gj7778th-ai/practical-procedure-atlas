@@ -1,0 +1,35 @@
+{
+  "sections": [
+    {
+      "heading": "Scope and evidence",
+      "md": "> **Atlas editorial teaching — December 2026.** For trained clinicians with supervised competence, appropriate facilities and a complication plan. These sections are separate from retained source text; they are not a substitute for device instructions or hands-on training.\n\nAesthetic radiofrequency delivers energy to produce tissue heating. Surface non-invasive devices and RF microneedling devices differ in energy delivery and depth. They are not interchangeable with Surgitron cutting electrodes or ordinary mechanical microneedling. Benefits, indications and protocols are device-specific; this is not a weight-loss treatment.\n\n**Safety alert:** The FDA reported serious RF microneedling complications including burns, scarring, fat loss, disfigurement and nerve damage. That alert is not Australian device authorisation; verify local registration, intended use and current instructions separately. [1](https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication)"
+    },
+    {
+      "heading": "Assessment and suitability",
+      "md": "Assess the treatment goal, skin type, scars, active infection/inflammation, pigmentation history, wound healing, prior treatments and medications. Evaluate whether a suspicious lesion needs diagnosis instead. Screen for pregnancy and implanted devices according to the chosen device instructions; do not assume every device has identical exclusions.\n\nExplain realistic benefit, uncertainty, downtime, alternatives and possibility of permanent injury. Invasive treatment requires trained clinical assessment, asepsis and an escalation pathway."
+    },
+    {
+      "heading": "Equipment and preparation",
+      "md": "| Item | Purpose |\n|---|---|\n| Named device and current instructions | Verify indication, compatible applicator and servicing |\n| Approved single-use microneedle cartridge when applicable | Check integrity, expiry and patient-only use |\n| Required return electrode / coupling / cooling system | Use only the model’s specified combination |\n| Skin assessment, photographs and treatment map | Record baseline and planned areas |\n| Appropriate antiseptic and sterile supplies for invasive use | Reduce infection risk |\n| Analgesia plan and emergency supplies | Avoid masking signs of harmful treatment without a monitoring plan |"
+    },
+    {
+      "heading": "Supervised treatment stages",
+      "md": "1. Confirm indication, device suitability and informed consent; record baseline findings and photographs.\n2. Map the permitted treatment area and vulnerable structures. Use only approved sites, depths and accessories.\n3. Prepare the skin, check cartridge/return circuit/cooling as applicable and choose the manufacturer-supported protocol for this patient.\n4. Monitor skin response and discomfort continuously. Needle depth, energy, pulse duration, pass overlap and contact/cooling act together: there is no universal safe recipe in millimetres or joules.\n5. Stop for unexpected pain, blistering, marked discoloration, equipment fault or an abnormal response. Do not layer extra passes to chase an immediate cosmetic endpoint.\n6. Inspect and document the treated field, all device parameters and any adverse response; provide aftercare and follow-up."
+    },
+    {
+      "heading": "Aftercare, complications and escalation",
+      "md": "Provide device-specific cleansing, moisturising, sun protection and activity advice. Avoid applying unapproved drugs, exosomes or injectables through treatment channels.\n\nTransient redness or swelling may occur, but progressive pain, blistering, spreading redness, fever, numbness, weakness or contour loss requires prompt clinical review. Suspected deep burn, nerve injury or significant disfigurement needs specialist assessment; document/report device incidents through the applicable local process."
+    },
+    {
+      "heading": "Related teaching and reference",
+      "md": "[Electrosurgery and Surgitron](/procedures/atlas-electrosurgery-radiosurgery-hyfrecator-vs-surgitron)\n\n[1](https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication) FDA RF microneedling safety communication, 15 October 2025."
+    }
+  ],
+  "checklist": [
+    "Indication, expectations and consent documented",
+    "Device-specific suitability and contraindications checked",
+    "Approved applicator and infection-control supplies checked",
+    "Treatment parameters and tissue response documented",
+    "Aftercare and complication review arranged"
+  ]
+}
