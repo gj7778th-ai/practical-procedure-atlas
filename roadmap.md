@@ -5,8 +5,8 @@
 - [x] Expand electrosurgery and Surgitron with model-specific safety, equipment, supervised stages and aftercare; preserve earlier text.
 - [x] Add aesthetic radiofrequency, infant lingual frenotomy and penile frenuloplasty chapters.
 - [x] Connect circumcision source, adult and paediatric teaching; retain supplied illustration and checklist indexes.
-- [ ] Verify focused additions in tests and desktop/phone previews; commit verified changes.
-- [ ] GitHub delivery: no GitHub remote verified; waits on a connected repository in Project Settings → Git.
+- [x] Verify focused additions: 17 tests passed; seven chapters checked at desktop/phone sizes, diagram scrolling, search, links, checklist persistence and retained illustration verified; commit verified changes.
+- [ ] GitHub delivery: the agent cannot inspect Git sync status; waits on user confirmation in Project Settings → Git.
 
 - [ ] Import full Clinical Procedures Colour Handbook (100 chapters): all text kept and tidied, figures kept
 - [ ] Add skin surgery sheets 012-015 extended text

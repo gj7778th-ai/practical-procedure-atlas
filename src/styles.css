@@ -147,6 +147,7 @@
 }
 
 .prose-atlas { line-height: 1.65; }
+.prose-atlas pre { max-width: 100%; overflow-x: auto; }
 .prose-atlas p { margin: 0.6rem 0; }
 .prose-atlas h3, .prose-atlas h4 { font-family: var(--font-sans); font-weight: 600; margin: 1rem 0 0.4rem; }
 .prose-atlas ul { list-style: disc; padding-left: 1.25rem; margin: 0.5rem 0; }
